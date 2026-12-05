@@ -19,7 +19,8 @@ const f = [
 'Feder',  //  Feder: 
 'fegen, auf-',    
 'feilbieten',  // feilbieten:  
-'feilschen, Gefeilsche',  // duplicated  
+'feilschen, Gefeilsche',  // duplicated
+'feist',  // feist:  
 'fesch',  // fesch: 
 'festfressen',  // festfressen: 
 'festzurren, zurren', //  duplicated  

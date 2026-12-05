@@ -69,6 +69,7 @@ const e = [
 'entwenden',  // entwenden:  
 'entwinden',  // entwinden:
 'entwischen',  // entwischen: 
+'entzünden, Entzündung',
 'erbosen, erbost',
 'erbrechen',  // erbrechen:    
 'erdreisten', // erdreisten:     
@@ -84,6 +85,7 @@ const e = [
 'erstehen',  // erstehen:  
 'eruieren',  // eruieren: 
 'erzittern, zittern, zittrig',  // dup 
+'exponieren',    // exponieren:
 ];
 
 export default e;

@@ -1,6 +1,6 @@
 const h = [
 'Habgier',  // Habgier:
-'Hacke, hacken; Hacken ablaufen, zusammenschlagen',
+'Hacke, hacken, zer-; Hacken ablaufen, zusammenschlagen',
 'hadern',  // hadern:  
 'Häkchen',  // Häkchen: 
 'haken, nachhaken, Haken, H. schlagen',  

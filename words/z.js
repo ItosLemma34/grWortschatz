@@ -13,7 +13,7 @@ const z = [
 'Zaunlatte, Dachlatte',  // duplicated 
 'Zaunpfahlwink',  // Zaunpfahlwink:  duplicated 
 'zechen',     // zechen: 
-'Zeh, Zehenspitze',   
+'Zeh, Zehenspitze, Zehennagel',   
 'Zeltplane' ,   // Zeltplane: 
 'zerdeppern',   // zerdeppern: 
 'zerfleddert',  // zerfleddert:

@@ -95,7 +95,7 @@ const a = [
 'apportieren', // apportieren: 
 'Areal' ,  // Areal:  
 'Arm (auf den A. nehmen)',  //  dup 
-'Armaturenbrett; Brett, Bretter -wand, -verschlag, -bude',  // dup
+'Armaturenbrett, Brett, Bretter -bude,-stapel,-verschlag,-wand',  // dup
 'Armbeuge',    // Armbeuge:   
 'arme Ritter', //   dup 
 'armer Schlucker', //  dup 

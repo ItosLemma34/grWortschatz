@@ -106,7 +106,7 @@ const k = [
 'knutschen',  // knutschen:  
 'Köder',   // Köder: 
 'Kolben',  // Kolben:
-'Kommisskopp',  // Kommisskopp:
+'Kommiss, Kommisskopp',  
 'Kommode', // Kommode:
 'komplimentieren, hinaus-',  
 'Konkurs, -masse',

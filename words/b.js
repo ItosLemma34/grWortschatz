@@ -98,7 +98,7 @@ const b = [
 'Brei, um den heißen B. herumreden', // dup 
 'breitschlagen',  // breitschlagen:  
 'brenzlig', // brenzlig: 
-'Brett, Armaturen-, Bretter -wand, -verschlag, -bude',  // dup  
+'Brett, Armaturenbrett, Bretter -bude,-stapel,-verschlag,-wand',  // dup  
 'Brimborium',   // Brimborium:  
 'bröckeln',  // bröckeln: 
 'Brocken',  // Brocken: 

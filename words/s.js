@@ -45,13 +45,13 @@ const s = [
 'Schieblehre', // Schieblehre:  
 'Schiefertafel', // Schiefertafel: 
 'schielen',  // schielen:
-//   'Schienenstrang, Strang', // duplicated 
+//   'Schienenstrang, Strang', // dup
 'schikanieren', // schikanieren: 
-'Schilde (im S. führen)', //  duplicated  
-'Schimmel, schimmeln, verschimmeln',  // duplicated
-'schimmern, Schimmer, keinen blassen Schimmer', // duplicated
+'Schilde (im S. führen)', //  dup  
+'Schimmel, schimmeln, verschimmeln',  // dup
+'schimmern, Schimmer, keinen blassen Schimmer', // dup
 'Schinken',  // Schinken:
-'Schippe (von der S. springen)',  // duplicated
+'Schippe (von der S. springen)',  // dup
 'schlabbern', // schlabbern: 
 'Schlacke',  // Schlacke: 
 'Schlafittchen',

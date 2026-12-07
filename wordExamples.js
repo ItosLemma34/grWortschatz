@@ -84,7 +84,7 @@ export const wordExamples = {
     // geknickt Der stumme Tod 536
 
 
-zzz: [  
+zzz: [ 
     '<b>zzz</b>: '+
     '<br>Deutsch:&nbsp;&nbsp;'+
         '<a href=""target="target1">zzz</a>&nbsp;&nbsp;'+
@@ -112,7 +112,7 @@ zzz: [
     ' (<i>Olympia</i>, 000)',
 ],
 */
-'stinken, Gestank': [  // xxx  FINISH
+'stinken, Gestank': [  // FINISH
 
     '<b>stinken</b>: stink, smell ripe, reek of sth.'+
     '<br>der <b>Gestank</b>,-: stink, stench, fetidness'+
@@ -146,6 +146,34 @@ zzz: [
     // Olympia
     '<span class="bookTitle"><u>Olympia</u></span>',  
     ' (<i>Olympia</i>, 000)',
+],
+Schilderhaus: [ // FINISH   // Schilderhaus sentry box.  Grünschnabel:
+    'das <b>Schilderhaus (Schilderhäuschen)</b>, <b>-häuser</b>; : sentry box'+
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href=""target="target1">Schilderhaus</a>&nbsp;&nbsp;'+
+        '<a href=""target="target2">Schilderhaus</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href=""target="target3">Schilderhaus</a>&nbsp;&nbsp;'+
+        '<a href=""target="target4">Schilderhaus</a>',
+    // Der nasse Fisch
+    '<span class="bookTitle"><u>Der nasse Fisch</u></span>',   
+    '   (<i>Der nasse Fisch</i>, 000)',
+    // Der stumme Tod
+    '<span class="bookTitle"><u>Der stumme Tod</u></span>',
+    '   (<i>Der stumme Tod</i>, 000)',	
+    // Märzgefallene 
+    '<span class="bookTitle"><u>Märzgefallene</u></span>',    
+    '   (<i>Märzgefallene</i>, 000)',
+    // Lunapark
+    '<span class="bookTitle"><u>Lunapark</u></span>',   
+    '   (<i>Lunapark</i>, 000)',	
+    // Marlow
+    '<span class="bookTitle"><u>Marlow</u></span>',  
+    '    (<i>Marlow</i>, 000)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',  
+    'Der Kamerad auf dem anderen Posten, Fähnrich Drechsler, war ein Grünschnabel, seit wenigen Wochen erst dabei. Stand da stolz wie Oskar in seinem schwarz-weiß-roten <b>Schilderhäuschen<b>. Na, der würde auch noch merken, dass man sich nicht allzuviel darauf einbilden durfte, sich hier die Beine in den Bauch zu stehen. (<i>Olympia</i>, 285)',
+     // The comrade at the other post, Officer Cadet Drechsler, was a greenhorn who had only been there a few weeks. He stood there proud as a peacock in his black-white-and-red    Schilderhaus sentry box.   Well, he’d soon figure out that standing around here waiting for nothing wasn't all that much to brag about.
 ],
 exponieren: [  
     '<b>exponieren</b>: expose (to)'+
@@ -961,20 +989,22 @@ mogeln: [
     '<span class="bookTitle"><u>Olympia</u></span>',  
     'Bis drei Uhr hatten sie (<i>Charly und Gereon</i>) im <i>Delphi</i> getanzt und dann eine Kraftdroschke nach Moabit genommen. Und sich schon im Taxi geküsst. Es hatte sich fast wie früher angefühlt, als sie noch nicht verheiratet gewesen waren. Als es noch prickelte. Als der Alltagstrott sie noch nicht eingeholt hatte. Als die Nazis <b>sich</b> noch nicht in ihr Leben <b>gemogelt</b> hatten. (<i>Olympia</i>, 174)',
 ],
-Kommisskopp: [  
-    'der <b>Kommisskopp</b>, die <b>Kommissköppe</b> oder <b>Kommissköpfe</b>: drill-sergeant type'+
+'Kommiss, Kommisskopp': [  
+    'der <b>Kommiss</b>: army, military; <b>beim Kommiss</b>: in the army'+
+    '<br>der <b>Kommisskopp</b>, <b>-köppe</b> oder <b>-köpfe</b>: drill-sergeant type'+
     '<br>Deutsch:&nbsp;&nbsp;'+
-        '<a href="https://www.redensarten-index.de/suche.php?suchbegriff=ein%2BKommisskopf&gawoe=an&sp0=rart_ou&sp1=rart_varianten_ou"target="target1">Kommisskopp</a>&nbsp;&nbsp;'+
-        '<a href="https://www.dwds.de/wb/Kommisskopf?o=Kommisskopp"target="target2">Kommisskopp</a>'+
+        '<a href="https://www.dwds.de/wb/Kommiss"target="target1">Kommiss</a>&nbsp;&nbsp;'+
+        '<a href="https://www.redensarten-index.de/suche.php?suchbegriff=ein%2BKommisskopf&gawoe=an&sp0=rart_ou&sp1=rart_varianten_ou"target="target2">Kommisskopp</a>'+
     '<br>English:&nbsp;&nbsp;&nbsp;'+
-        '<a href="https://www.dict.cc/?s=Kommisskopp"target="target3">Kommisskopp</a>&nbsp;&nbsp;'+
-        '<a href="https://www.wordreference.com/deen/Kommisskopp"target="target4">Kommisskopp</a>',
+        '<a href="https://www.verbformen.com/?w=Kommiss&id=substantiv%3AKommiss"target="target3">Kommiss</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dict.cc/?s=Kommisskopp"target="target4">Kommisskopp</a>',
     // Märzgefallene 
     '<span class="bookTitle"><u>Märzgefallene</u></span>',    
     'Levetzow hatte mit der Faust auf den Tisch gedonnert, doch von so etwas ließ Böhm sich nicht einschüchtern, da hatte er, damals im Krieg, weiß Gott schon schlimmere <b>Kommissköppe</b> erlebt. (<i>Märzgefallene</i>, 139)',
     // Olympia
     '<span class="bookTitle"><u>Olympia</u></span>',  
     'Wenn er diesem <b>Kommisskopp</b> (<i>einem Wehrmachtoberleutnant</i>) verraten würde, was die Polizei in einem Vermisstenfall als erstes unternahm, dachte Lohmann..- der Oberleutnant würde ihn wahrscheinlich standrechtlich erschießen lassen. (<i>Olympia</i>, 170)',
+    'Doch Oberstleutnant Jakoby hatte es beliebt, Kramp in die neue Kaserne des Regiments General Göring in Reinickendorf zu schicken, Ohnsorg hingegen zur Fallschirmjägerausbildung nach Döberitz. Da wäre Kramp auch gerne hingegangen, doch da wollten alle hin, und sie nahmen nur wenige. So war das eben beim <b>Kommiss</b>: Man konnte es sich nicht aussuchen. Befehl war Befehl. (<i>Olympia</i>, 284)',
 ],
 'auf den Arm nehmen': [  
     '<b>auf den Arm nehmen</b>: tease/kid so., pull someone\'s leg; pull a fast one'+
@@ -8091,14 +8121,24 @@ einheimsen: [
 ],
 eintrichtern: [ 
     '<b>eintrichtern</b>: drum sth. into one\'s head'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/eintrichtern"target="target1">eintrichtern</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/eintrichtern"target="target2">eintrichtern</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://en.langenscheidt.com/german-english/eintrichtern"target="target3">eintrichtern</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=eintrichtern&id=verb%3Aeintrichtern"target="target4">eintrichtern</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/eintrichtern"target="target1">eintrichtern</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/eintrichtern"target="target2">eintrichtern</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://en.langenscheidt.com/german-english/eintrichtern"target="target3">eintrichtern</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=eintrichtern&id=verb%3Aeintrichtern"target="target4">eintrichtern</a>',
+    // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
     'Das Unternehmen Alberich war als Rückzug eine taktisch genial durchdachte Operation gewesen, in der Art und Weise aber, wie ihre Truppen das Rückzugsgebiet als völlig verwüstetes, mit zahllosen Todesfallen gespicktes Terrain hinterlassen hatten, eine Schande für die deutsche Armee. Eines der vielen Ereignisse im Krieg, die seinen (<i>Raths</i>) naiven Glauben an den aufrechten heldenhaften Kampf Mann gegen Mann, wie er ihnen auf der Schulbank und auch zu Hause <b>eingetrichtert</b> worden war, erschüttert hatten. (<i>Märzgefallene</i>, 134)',
+    // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
     'Und dann hatte er (<i>Rath</i>) den Beamten seine Geschichte erzählt. Dieselbe Geschichte, die er später auch Charly erzählt hatte und die sie ihm nicht glaubte... Dieselbe Geschichte, die er Fritze <b>eingetrichtert</b> hatte, noch in derselben Nacht. (<i>Lunapark</i>, 539)',
+    // Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',
     'Eine Viertelstunde später saß Rath bei Aschinger am Alex und brütete bei einer Tasse Kaffee über den beiden staubigen Mappen. Charly, hatte Böhm ihm <b>eingetrichtert</b>, dürfe um keinen Preis davon erfahren, weder von den Akten noch von ihrer Verabredung. (<i>Marlow</i>, 190)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Manchmal fragte sich Ludwig Kramp, warum er diese Ausbildung genossen hatte, wenn er dann doch nur zum Wacheschieben eingesetzt wurde. Immer wieder war ihnen <b>eingetrichtert</b> worden, welche Ehre es sei, diesem Regiment anzugehören, dass sie die Besten der Besten seien, nicht einmal die SS lege so einen hohen Maßstab bei der Rekrutierung ihrer Männer an. (<i>Olympia</i>, 283)',
 ],
 'erbosen, erbost': [
     '<b>erbosen</b>: anger, infuriate'+
@@ -15080,10 +15120,20 @@ beikommen: [
 ],
 'Beine in den Bauch': [
     '<b>sich die Beine in den Bauch stehen</b>: cool one\'s heels'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.redensarten-index.de/suche.php?suchbegriff=Beine+in+den+Bauch&bool=relevanz&gawoe=an&sp0=rart_ou&sp1=rart_varianten_ou"target="target1">Beine in den Bauch</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/sich%20die%20Beine%20in%20den%20Bauch%20stehen"target="target2">Beine in den Bauch</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.dict.cc/?s=sich++die+Beine+in+den+Bauch+stehen"target="target3">Beine in den Bauch</a> &nbsp;&nbsp;<a href="https://en.bab.la/dictionary/german-english/sich-die-beine-in-den-bauch-stehen"target="target4">Beine in den Bauch</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.redensarten-index.de/suche.php?suchbegriff=Beine+in+den+Bauch&bool=relevanz&gawoe=an&sp0=rart_ou&sp1=rart_varianten_ou"target="target1">Beine in den Bauch</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/sich%20die%20Beine%20in%20den%20Bauch%20stehen"target="target2">Beine in den Bauch</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.dict.cc/?s=sich++die+Beine+in+den+Bauch+stehen"target="target3">Beine in den Bauch</a> &nbsp;&nbsp;'+
+        '<a href="https://en.bab.la/dictionary/german-english/sich-die-beine-in-den-bauch-stehen"target="target4">Beine in den Bauch</a>',
+    // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
     'An der Saaltür (<i>im Hotel Adlon</i>) hatten sie Rath nicht hineinlassen wollen, bis er seine Dienstmarke zeigte. "Ach, Ihre Kollegen sind schon da. Dort hinten neben dem Podium." Und tatsächlich <b>standen sich</b> dort Reinhold Gräf, Kommissaranwärter Steinke und ein paar andere Zivilbeamte der Inspektionen A und H <b>die Beine in den Bauch</b>. (<i>Märzgefallene</i>, 475-76)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    '.. er (<i>Ludwig Kramp</i>) hatte auch schon die Reichskanzlei bewacht, aber meist lief es doch darauf hinaus, sich mitten in der Schorfheide vor der Adjutantur von Carinhall die <b>Beine in den Bauch zu stehen</b> oder vor dem Reichsluftfahrtministerium und der Villa Göring. (<i>Olympia</i>, 284)',
+    'Der Kamerad auf dem anderen Posten, Fähnrich Drechsler, war ein Grünschnabel, seit wenigen Wochen erst dabei. Stand da stolz wie Oskar in seinem schwarz-weiß-roten Schilderhäuschen. Na, der würde auch noch merken, dass man sich nicht allzuviel darauf einbilden durfte, <b>sich hier die Beine in den Bauch zu stehen</b>. (<i>Olympia</i>, 285)',
+     //The comrade at the other post, Officer Cadet Drechsler, was a greenhorn who had only been there a few weeks. He stood there proud as a peacock in his black-white-and-red sentry box. Well, he’d soon figure out that standing around here waiting for nothing wasn't all that much to brag about.
 ],
 blinzeln: [
     '<b>blinzeln</b>: blink, wink, squint'+
@@ -15262,32 +15312,35 @@ Bohle: [
     'Doch auch der Alexanderplatz war eine einzige Baustelle. Schwere Dampframmen trieben den U-Bahn-Bau voran und hatten den Platz fast komplett ausgehöhlt. Der Verkehr wurde über dicke Holz<b>bohlen</b> geleitet, Bauzäune bildeten enge Gassen, durch die sich die Fußgängermassen schoben. (<i>Der nasse Fisch</i>, 33)',
 ],
 //  (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Gräf</i>) (<i>Fritze</i>) ä Ä ö Ö ü Ü ß Böhm Tür Straße für über überhaupt schön zurück können würde <b> Böhm ä Ä ö Ö ü Ü ß Böhm für Tür über überhaupt schön zurück können würde traße Böhm <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) Böhm ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>) Böhm    ä  Ä  ö  Ö  ü  Ü   ß <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
-'Brett, Armaturen-, Bretter -wand, -verschlag, -bude': [
+'Brett, Armaturenbrett, Bretter -bude,-stapel,-verschlag,-wand': [
     'das <b>Brett</b>,-<b>er</b>: board, plank; shelf, tray'+
     '<br>das <b>Armaturenbrett</b>,-<b>er</b>: car dashboard; instrument/control panel'+
-    '<br>die <b>Bretterwand</b>,-<b>wände</b>: wooden wall, billboard'+
-    '<br>der <b>Verschlag</b>,-<b>schläge</b>: crate, shed, shack'+
-    '<br>der <b>Bretterverschlag</b>,-<b>schläge</b> wooden shed, crate'+
     '<br>die <b>Bretterbude</b>,-<b>n</b>: booth, shack, shed'+
+    '<br>der <b>Bretterstapel</b>,-: stack of boards, planks'+
+    '<br>der <b>Verschlag</b>,-<b>schläge</b>: crate, shed, shack'+
+    '<br>der <b>Bretterverschlag</b>,-<b>schläge</b>: wooden shed, crate'+
+    '<br>die <b>Bretterwand</b>,-<b>wände</b>: wooden wall, billboard'+
     '<br>Deutsch:&nbsp;&nbsp;'+
         '<a href="https://www.duden.de/rechtschreibung/Brett"target="target1">Brett</a>&nbsp;&nbsp;'+
         '<a href="https://www.gettyimages.com/photos/armaturenbrett"target="target2">Armaturenbrett</a>&nbsp;&nbsp;'+
-        '<a href="https://www.dwds.de/wb/Bretterwand"target="target3">Bretterwand</a>&nbsp;&nbsp;'+
-        '<a href="https://www.duden.de/rechtschreibung/Verschlag"target="target4">Verschlag</a>&nbsp;&nbsp;'+
-        '<a href="https://www.dwds.de/wb/Bretterverschlag"target="target5">Bretterverschlag</a>&nbsp;&nbsp;'+
-        '<a href="https://www.dwds.de/wb/Bretterbude"target="target6">Bretterbude</a>'+
+        '<a href="https://www.dwds.de/wb/Bretterbude"target="target3">Bretterbude</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Bretterstapel"target="target4">Bretterstapel</a>&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/Verschlag"target="target5">Verschlag</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Bretterverschlag"target="target6">Bretterverschlag</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Bretterwand"target="target7">Bretterwand</a>&nbsp;&nbsp;'+
     '<br>English:&nbsp;&nbsp;&nbsp;'+
-        '<a href="https://www.verbformen.com/?w=Brett&id=substantiv%3ABrett"target="target7">Brett</a>&nbsp;&nbsp;'+
-        '<a href="https://www.verbformen.com/?w=Armaturenbrett&id=substantiv%3AArmaturenbrett"target="target8">Armaturenbrett</a>&nbsp;&nbsp;'+
-        '<a href="https://www.collinsdictionary.com/dictionary/german-english/bretterwand"target="target9">Bretterwand</a>&nbsp;&nbsp;'+
-        '<a href="https://www.collinsdictionary.com/dictionary/german-english/verschlag"target="target10">Verschlag</a>&nbsp;&nbsp;'+
-        '<a href="https://en.langenscheidt.com/german-english/bretterverschlag"target="target11">Bretterverschlag</a>&nbsp;&nbsp;'+
-        '<a href="https://de.bab.la/woerterbuch/deutsch-englisch/bretterbude"target="target12">Bretterbude</a>',
+        '<a href="https://www.verbformen.com/?w=Brett&id=substantiv%3ABrett"target="target8">Brett</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=Armaturenbrett&id=substantiv%3AArmaturenbrett"target="target9">Armaturenbrett</a>&nbsp;&nbsp;'+
+        '<a href="https://de.bab.la/woerterbuch/deutsch-englisch/bretterbude"target="target10">Bretterbude</a>&nbsp;&nbsp;'+
+        '<a href="https://context.reverso.net/translation/german-english/Bretterstapel"target="target11">Bretterstapel</a>&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/verschlag"target="target12">Verschlag</a>&nbsp;&nbsp;'+
+        '<a href="https://en.langenscheidt.com/german-english/bretterverschlag"target="target13">Bretterverschlag</a>&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/bretterwand"target="target14">Bretterwand</a>',
     // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     'Rath kletterte fluchend über einen Stapel <b>Bretter</b>, und da sah er den Pornokaiser.... (<i>Der nasse Fisch</i>, 22)',
-    '"In die U-Bahn hat er es jedenfalls nicht geschafft", meinte Wolter. "So viel Zeit hatte er nicht." Aber <i>dafür</i> hatte er Zeit", sagte Rath und deutete auf den Bauzaun. Eine mit Plakaten tapezierte <b>Bretter</b>wand... riegelte die gesamte Kaufhausbaustelle vom Menschengewimmel auf dem Hermannplatz ab. (<i>Der nasse Fisch</i>, 23)',
-    'Wolter machte Räuberleiter, Rath zog sich an dem glitschig nassen Holz hoch und lugte über die <b>Bretter</b>wand. (<i>Der nasse Fisch</i>, 23)',
+    '"In die U-Bahn hat er es jedenfalls nicht geschafft", meinte Wolter. "So viel Zeit hatte er nicht." Aber <i>dafür</i> hatte er Zeit", sagte Rath und deutete auf den Bauzaun. Eine mit Plakaten tapezierte <b>Bretterwand</b>... riegelte die gesamte Kaufhausbaustelle vom Menschengewimmel auf dem Hermannplatz ab. (<i>Der nasse Fisch</i>, 23)',
+    'Wolter machte Räuberleiter, Rath zog sich an dem glitschig nassen Holz hoch und lugte über die <b>Bretterwand</b>. (<i>Der nasse Fisch</i>, 23)',
     'Der falsche Kaiser guckte entsetzt und vergaß seine Gegenwehr für einen Moment. Wolter nutzte seine Chance und schlug die Schusshand mit aller Gewalt gegen einen Stahträger. Ein Schmerzensschrei, die Waffe polterte auf die Holzbohlen. Der Onkel (<i>Wolter</i>) drehte sich den Ganoven zurecht und rammte ihm seine Rechte in den Magen. Der Mann klappte augenblicklich zusammen, dennoch ließ der bullige Polizist einen linken Haken folgen, der den Kaiser endgültig auf die <b>Bretter</b> schickte. (<i>Der nasse Fisch</i>, 26)',
     'Die Nürnberger Straße lag menschenleer, durch die Bäume rauschte der Wind. Auf dem Fenster<b>brett</b> lagen drei, vier kleine Steinchen. Also doch: Jemand hatte versucht, ihn (<i>Gereon</i>) zu wecken. (<i>Der nasse Fisch</i>, 37)',
     'Rath rammte dem Mann das Knie in den Unterleib. Der Fremde klappte zusammen, hatte sich aber schnell wieder aufgerichtete... Der Fremde polterte gegen den riesigen Kleiderschrank und schlug ein <b>Brett</b> aus dessen neugotisch gestalteter Seitenwand. (<i>Der nasse Fisch</i>, 39)',
@@ -15303,7 +15356,7 @@ Bohle: [
     'Der Regen wurde stärker, als er (<i>Rath</i>) den überraschend schweren Körper zum Bauzaun schleifte und dort nach einer Lücke suchte... Auch hier hatte er das lose <b>Brett</b> schnell gefunden. Er half noch etwas nach bei einem Nachbar<b>brett</b>, bis die Lücke groß genug war, um die Leiche hindurchzuziehen. (<i>Der nasse Fisch</i>, 216)',
     'Dann brachte er (<i>Rath</i>) die Schaufel wieder zurück in den Bauwagen und wischte auch den Griff mit dem Taschentuch ab. Alles, was er angefasst hatte, wischte er ab, selbst die lockeren <b>Bretter</b> im Bauzaun, nachdem er sie wieder gerade gerückt hatte. So, das war\'s. (<i>Der nasse Fisch</i>, 216-17)',
     'Eine große Tafel verriet, dass die gemeinnützige Wohnungsbaugenossenschaft <i>Nova</i> hier einen hellen und modernen Mietshauskomplex hochzog. Ein <b>Bretter</b>zaun (<i>wooden fence</i>) versperrte die Sicht auf die Baustelle. (<i>Der nasse Fisch</i>, 280)',
-    'Die Uniformierten salutierten, als die Kriminalbeamten aus dem schwarzen Wagen stiegen. Einer blieb stehen, der andere führte die Kriminalen auf die Baustelle.. Einige Arbeiter hatten sich auf einem sonnenbeschienenen <b>Bretter</b>stapel (<i>stack of boards</i>) niedergelassen, einige standen einfach in der Gegend herum.. Auch die Südseite der Baustelle war mit einem <b>Bretter</b>zaun abgesperrt. (<i>Der nasse Fisch</i>, 281-82)',
+    'Die Uniformierten salutierten, als die Kriminalbeamten aus dem schwarzen Wagen stiegen. Einer blieb stehen, der andere führte die Kriminalen auf die Baustelle.. Einige Arbeiter hatten sich auf einem sonnenbeschienenen <b>Bretterstapel</b> niedergelassen, einige standen einfach in der Gegend herum.. Auch die Südseite der Baustelle war mit einem <b>Bretter</b>zaun abgesperrt. (<i>Der nasse Fisch</i>, 281-82)',
     'Zwei Schupos schoben vor der <b>Bretterbude</b> Wache. (<i>Der nasse Fisch</i>, 319)',
     'Ein großes Aufgebot an Uniformierten bewachte die Stelle, an der sie Jänickes Leiche gefunden hatten, eine schäbige <b>Bretterbude</b>. (<i>Der nasse Fisch</i>, 322)',
     'Rath behielt seine Gedanken für sich, als er Böhm in den <b>Bretterverschlag</b> folgte. (<i>Der nasse Fisch</i>, 323)',
@@ -15322,33 +15375,39 @@ Bohle: [
     // Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',
     'Das hatte er (<i>Marlow</i>) schon an jenem Abend auf der Baustelle gewusst, als er sich durch ein loses <b>Brett</b> im Bauzaun zur Prinz-Albrecht-Straße hatte durchschlagen können: Dass er überall hingehen konnte, nur nicht nach Hause, nicht in seine Wohnungen, nicht zu seinen Leuten. Dort würden sie schon auf ihn warten. (<i>Marlow</i>, 496)',
-],
-'Armaturenbrett; Brett, Bretter -wand, -verschlag, -bude': [
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Denn neben der alten kaiserlichen Kaserne wuchsen hier gerade inmitten einer grünen Landschaft zig Gebäude in die Höhe, alles für ihr Regiment, die modernste Kaserne Deutschlands. Überall Sandhaufen, <b>Bretterstapel</b>, Betonmischer, Steinberge, Gerüste; manchmal wusste Kramp selbst nicht, ob sie hier eine Kaserne bewachten oder eine Baustelle. (<i>Olympia</i>, 284-85)',
+],  
+'Armaturenbrett, Brett, Bretter -bude,-stapel,-verschlag,-wand': [
     'das <b>Brett</b>,-<b>er</b>: board, plank; shelf, tray'+
     '<br>das <b>Armaturenbrett</b>,-<b>er</b>: car dashboard; instrument/control panel'+
-    '<br>die <b>Bretterwand</b>,-<b>wände</b>: wooden wall, billboard'+
-    '<br>der <b>Verschlag</b>,-<b>schläge</b>: crate, shed, shack'+
-    '<br>der <b>Bretterverschlag</b>,-<b>schläge</b> wooden shed, crate'+
     '<br>die <b>Bretterbude</b>,-<b>n</b>: booth, shack, shed'+
+    '<br>der <b>Bretterstapel</b>,-: stack of boards, planks'+
+    '<br>der <b>Verschlag</b>,-<b>schläge</b>: crate, shed, shack'+
+    '<br>der <b>Bretterverschlag</b>,-<b>schläge</b>: wooden shed, crate'+
+    '<br>die <b>Bretterwand</b>,-<b>wände</b>: wooden wall, billboard'+
     '<br>Deutsch:&nbsp;&nbsp;'+
         '<a href="https://www.duden.de/rechtschreibung/Brett"target="target1">Brett</a>&nbsp;&nbsp;'+
         '<a href="https://www.gettyimages.com/photos/armaturenbrett"target="target2">Armaturenbrett</a>&nbsp;&nbsp;'+
-        '<a href="https://www.dwds.de/wb/Bretterwand"target="target3">Bretterwand</a>&nbsp;&nbsp;'+
-        '<a href="https://www.duden.de/rechtschreibung/Verschlag"target="target4">Verschlag</a>&nbsp;&nbsp;'+
-        '<a href="https://www.dwds.de/wb/Bretterverschlag"target="target5">Bretterverschlag</a>&nbsp;&nbsp;'+
-        '<a href="https://www.dwds.de/wb/Bretterbude"target="target6">Bretterbude</a>'+
+        '<a href="https://www.dwds.de/wb/Bretterbude"target="target3">Bretterbude</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Bretterstapel"target="target4">Bretterstapel</a>&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/Verschlag"target="target5">Verschlag</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Bretterverschlag"target="target6">Bretterverschlag</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Bretterwand"target="target7">Bretterwand</a>&nbsp;&nbsp;'+
     '<br>English:&nbsp;&nbsp;&nbsp;'+
-        '<a href="https://www.verbformen.com/?w=Brett&id=substantiv%3ABrett"target="target7">Brett</a>&nbsp;&nbsp;'+
-        '<a href="https://www.verbformen.com/?w=Armaturenbrett&id=substantiv%3AArmaturenbrett"target="target8">Armaturenbrett</a>&nbsp;&nbsp;'+
-        '<a href="https://www.collinsdictionary.com/dictionary/german-english/bretterwand"target="target9">Bretterwand</a>&nbsp;&nbsp;'+
-        '<a href="https://www.collinsdictionary.com/dictionary/german-english/verschlag"target="target10">Verschlag</a>&nbsp;&nbsp;'+
-        '<a href="https://en.langenscheidt.com/german-english/bretterverschlag"target="target11">Bretterverschlag</a>&nbsp;&nbsp;'+
-        '<a href="https://de.bab.la/woerterbuch/deutsch-englisch/bretterbude"target="target12">Bretterbude</a>',
+        '<a href="https://www.verbformen.com/?w=Brett&id=substantiv%3ABrett"target="target8">Brett</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=Armaturenbrett&id=substantiv%3AArmaturenbrett"target="target9">Armaturenbrett</a>&nbsp;&nbsp;'+
+        '<a href="https://de.bab.la/woerterbuch/deutsch-englisch/bretterbude"target="target10">Bretterbude</a>&nbsp;&nbsp;'+
+        '<a href="https://context.reverso.net/translation/german-english/Bretterstapel"target="target11">Bretterstapel</a>&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/verschlag"target="target12">Verschlag</a>&nbsp;&nbsp;'+
+        '<a href="https://en.langenscheidt.com/german-english/bretterverschlag"target="target13">Bretterverschlag</a>&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/bretterwand"target="target14">Bretterwand</a>',
     // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     'Rath kletterte fluchend über einen Stapel <b>Bretter</b>, und da sah er den Pornokaiser.... (<i>Der nasse Fisch</i>, 22)',
-    '"In die U-Bahn hat er es jedenfalls nicht geschafft", meinte Wolter. "So viel Zeit hatte er nicht." Aber <i>dafür</i> hatte er Zeit", sagte Rath und deutete auf den Bauzaun. Eine mit Plakaten tapezierte <b>Bretter</b>wand... riegelte die gesamte Kaufhausbaustelle vom Menschengewimmel auf dem Hermannplatz ab. (<i>Der nasse Fisch</i>, 23)',
-    'Wolter machte Räuberleiter, Rath zog sich an dem glitschig nassen Holz hoch und lugte über die <b>Bretter</b>wand. (<i>Der nasse Fisch</i>, 23)',
+    '"In die U-Bahn hat er es jedenfalls nicht geschafft", meinte Wolter. "So viel Zeit hatte er nicht." Aber <i>dafür</i> hatte er Zeit", sagte Rath und deutete auf den Bauzaun. Eine mit Plakaten tapezierte <b>Bretterwand</b>... riegelte die gesamte Kaufhausbaustelle vom Menschengewimmel auf dem Hermannplatz ab. (<i>Der nasse Fisch</i>, 23)',
+    'Wolter machte Räuberleiter, Rath zog sich an dem glitschig nassen Holz hoch und lugte über die <b>Bretterwand</b>. (<i>Der nasse Fisch</i>, 23)',
     'Der falsche Kaiser guckte entsetzt und vergaß seine Gegenwehr für einen Moment. Wolter nutzte seine Chance und schlug die Schusshand mit aller Gewalt gegen einen Stahträger. Ein Schmerzensschrei, die Waffe polterte auf die Holzbohlen. Der Onkel (<i>Wolter</i>) drehte sich den Ganoven zurecht und rammte ihm seine Rechte in den Magen. Der Mann klappte augenblicklich zusammen, dennoch ließ der bullige Polizist einen linken Haken folgen, der den Kaiser endgültig auf die <b>Bretter</b> schickte. (<i>Der nasse Fisch</i>, 26)',
     'Die Nürnberger Straße lag menschenleer, durch die Bäume rauschte der Wind. Auf dem Fenster<b>brett</b> lagen drei, vier kleine Steinchen. Also doch: Jemand hatte versucht, ihn (<i>Gereon</i>) zu wecken. (<i>Der nasse Fisch</i>, 37)',
     'Rath rammte dem Mann das Knie in den Unterleib. Der Fremde klappte zusammen, hatte sich aber schnell wieder aufgerichtete... Der Fremde polterte gegen den riesigen Kleiderschrank und schlug ein <b>Brett</b> aus dessen neugotisch gestalteter Seitenwand. (<i>Der nasse Fisch</i>, 39)',
@@ -15364,7 +15423,7 @@ Bohle: [
     'Der Regen wurde stärker, als er (<i>Rath</i>) den überraschend schweren Körper zum Bauzaun schleifte und dort nach einer Lücke suchte... Auch hier hatte er das lose <b>Brett</b> schnell gefunden. Er half noch etwas nach bei einem Nachbar<b>brett</b>, bis die Lücke groß genug war, um die Leiche hindurchzuziehen. (<i>Der nasse Fisch</i>, 216)',
     'Dann brachte er (<i>Rath</i>) die Schaufel wieder zurück in den Bauwagen und wischte auch den Griff mit dem Taschentuch ab. Alles, was er angefasst hatte, wischte er ab, selbst die lockeren <b>Bretter</b> im Bauzaun, nachdem er sie wieder gerade gerückt hatte. So, das war\'s. (<i>Der nasse Fisch</i>, 216-17)',
     'Eine große Tafel verriet, dass die gemeinnützige Wohnungsbaugenossenschaft <i>Nova</i> hier einen hellen und modernen Mietshauskomplex hochzog. Ein <b>Bretter</b>zaun (<i>wooden fence</i>) versperrte die Sicht auf die Baustelle. (<i>Der nasse Fisch</i>, 280)',
-    'Die Uniformierten salutierten, als die Kriminalbeamten aus dem schwarzen Wagen stiegen. Einer blieb stehen, der andere führte die Kriminalen auf die Baustelle.. Einige Arbeiter hatten sich auf einem sonnenbeschienenen <b>Bretter</b>stapel (<i>stack of boards</i>) niedergelassen, einige standen einfach in der Gegend herum.. Auch die Südseite der Baustelle war mit einem <b>Bretter</b>zaun abgesperrt. (<i>Der nasse Fisch</i>, 281-82)',
+    'Die Uniformierten salutierten, als die Kriminalbeamten aus dem schwarzen Wagen stiegen. Einer blieb stehen, der andere führte die Kriminalen auf die Baustelle.. Einige Arbeiter hatten sich auf einem sonnenbeschienenen <b>Bretterstapel</b> niedergelassen, einige standen einfach in der Gegend herum.. Auch die Südseite der Baustelle war mit einem <b>Bretter</b>zaun abgesperrt. (<i>Der nasse Fisch</i>, 281-82)',
     'Zwei Schupos schoben vor der <b>Bretterbude</b> Wache. (<i>Der nasse Fisch</i>, 319)',
     'Ein großes Aufgebot an Uniformierten bewachte die Stelle, an der sie Jänickes Leiche gefunden hatten, eine schäbige <b>Bretterbude</b>. (<i>Der nasse Fisch</i>, 322)',
     'Rath behielt seine Gedanken für sich, als er Böhm in den <b>Bretterverschlag</b> folgte. (<i>Der nasse Fisch</i>, 323)',
@@ -15383,7 +15442,10 @@ Bohle: [
     // Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',
     'Das hatte er (<i>Marlow</i>) schon an jenem Abend auf der Baustelle gewusst, als er sich durch ein loses <b>Brett</b> im Bauzaun zur Prinz-Albrecht-Straße hatte durchschlagen können: Dass er überall hingehen konnte, nur nicht nach Hause, nicht in seine Wohnungen, nicht zu seinen Leuten. Dort würden sie schon auf ihn warten. (<i>Marlow</i>, 496)',
-],
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Denn neben der alten kaiserlichen Kaserne wuchsen hier gerade inmitten einer grünen Landschaft zig Gebäude in die Höhe, alles für ihr Regiment, die modernste Kaserne Deutschlands. Überall Sandhaufen, <b>Bretterstapel</b>, Betonmischer, Steinberge, Gerüste; manchmal wusste Kramp selbst nicht, ob sie hier eine Kaserne bewachten oder eine Baustelle. (<i>Olympia</i>, 284-85)',
+],  
 Blase: [
     'die <b>Blase</b>,-<b>n</b>: bubble, blister; bladder'+
     '<br>das <b>Bläschen</b>,-: small bubble'+
@@ -16915,8 +16977,12 @@ Floskel: [
 'Fliese, fliesen': [
     'die <b>Fliese</b>,-<b>n</b>: (floor) tile, slab'+
     '<br><b>fliesen</b>: to tile'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/Fliese"target="target1">Fliese</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/fliesen"target="target2">fliesen</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://dictionary.cambridge.org/dictionary/german-english/fliese?q=Fliese"target="target3">Fliese</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=fliesen"target="target4">fliesen</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/Fliese"target="target1">Fliese</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/fliesen"target="target2">fliesen</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://dictionary.cambridge.org/dictionary/german-english/fliese?q=Fliese"target="target3">Fliese</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=fliesen"target="target4">fliesen</a>',
     // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     'Während der Ofen langsam heiß wurde, zog er (<i>Rath</i>) sich aus. Dann rollte er das Handtuch auseinander, und seine verschmutzten Sachen fielen auf die Boden<b>fliesen</b>. (<i>Der nasse Fisch</i>, 230)',
@@ -16929,6 +16995,7 @@ Floskel: [
     '<span class="bookTitle"><u>Olympia</u></span>',
     'Gräf schloss den Wagen ab und ging wortlos voran. Nicht in den Bettentrakt, sondern hinab in die Katakomben des Krankenhauses,.. in einen dunklen, <b>gefliesten</b> Raum, an dessen Längswand vier mit Leinentüchern abgedeckte Rollbahren standen. (<i>Olympia</i>, 32)',
     '"Müsste ich den Chef fragen", sagte der Spüler. "Kann ich ja nicht entscheiden so was. Wüsste auch gar nicht, was er mit den alten Dienstplänen macht; die neuen hängen hier aus, sehen Se." Er wies mit dem Kopf zu einem Schwarzen Brett, das an der <b>gefliesten</b> Wand angebracht war. (<i>Olympia</i>, 59)',
+    'So standen sie (<i>Kramp und Drechsler</i>) da, die Gewehre geschultert, den Blick geradeaus, und wie immer passierte nicht viel. Ein Elektriker und ein <b>Fliesen</b>leger, die die nötigen Passierscheine besaßen, waren die einzigen, die bislang Einlass begehrt hatten. (<i>Olympia</i>, 285)',
 ],
 festfressen: [
     '<b>sich festfressen</b>: jam, seize up'+
@@ -18109,7 +18176,6 @@ Geschwafel: [
         '...mit dem nötigen Kleingeld in der Tasche konnte man sich hier (<i>in der Kadadu-Bar</i>) prima von der Welt da draußen ablenken. Und genau das hatte er (<i>Gereon</i>) auch vorgehabt, hatte ein paar neue Drinks ausprobiert, der Musik gelauscht und dem einlullenden <b>Geplapper</b> der Barbesucher.  (<i>Märzgefallene</i>, 401-02)',
         'Rath suchte sich einen Platz in der vorletzten Reihe hinter einer dicken Dame und versteckte sein Gesicht hinter der Verlagsbroschüre, die sie am Eingang verteilt hatten. Am leiser werdenden <b>Geplapper</b> konnte er erkennen, dass es losging.   (<i>Märzgefallene</i>, 476-77)',
     ],
-//   (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  ä  Ä  ö  Ö  ü  Ü   ß  Tür Straße  für über überhaupt  schön  zurück können   würde   <b>     ä  Ä  ö  Ö  ü  Ü   ß     für Tür über überhaupt  schön  zurück können  würde Straße   <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß   für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß      <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
 Gewese: [
     'das <b>Gewese</b>,-: fuss, to-do; &nbsp;estate, property'+
     '<br>Deutsch:&nbsp;&nbsp;'+
@@ -18300,8 +18366,13 @@ Gerümpel: [
 'Gerüst, einrüsten': [
     'das <b>Gerüst</b>,-<b>e</b>: scaffolding; framework, structure'+
     '<br><b>einrüsten</b>: put scaffolding around'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.gettyimages.de/fotos/ger%C3%BCst"target="target1">Gerüst</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/einr%C3%BCsten"target="target2">einrüsten</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://en.langenscheidt.com/german-english/geruest#Ger%C3%BCst"target="target3">Gerüst</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=einr%C3%BCsten"target="target4">einrüsten</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.gettyimages.de/fotos/ger%C3%BCst"target="target1">Gerüst</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/einr%C3%BCsten"target="target2">einrüsten</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://en.langenscheidt.com/german-english/geruest#Ger%C3%BCst"target="target3">Gerüst</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=einr%C3%BCsten"target="target4">einrüsten</a>',
+    // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     'Das neue Kaufhas sollte dem biederen Hermannplatz einen Hauch von New York verleihen. Für diesen Sommer war die Einweihung geplant, jetzt aber war da nur ein riesiges Bau<b>gerüst</b> zu sehen, flankiert von Lastenaufzügen und Kränen. (<i>Der nasse Fisch</i>, 22)',
     'Er (<i>Wilhelm zwo, der Pornokaiser</i>) machte kehrt und verschwand hinter dem Stah<b>gerüst</b> des Aufzugs - und dann sah Rath ihn an den Stahstreben nach oben klettern, flink wie eine Ratte.... Rath überlegte nicht lange, er musste hinterher. Unmöglich auf demselben Weg.... Rath entschied sich für das <b>Gerüst</b> und schwang sich auf die nächstbeste Leiter. (<i>Der nasse Fisch</i>, 24)',
@@ -18310,18 +18381,21 @@ Gerümpel: [
     'Er (<i>Wolter</i>) kettete den Mann (<i>den Pornokaiser</i>) mit Handschellen ans <b>Gerüst</b> und sammelte dessen Pistole auf. (<i>Der nasse Fisch</i>, 27)',
     'Der falsche Kaiser hatte geplaudert wie ein Radio. Noch auf dem <b>Gerüst</b> hatten sie ihn ausgequetscht, bevor sie ihn laufen ließen.... Rath war klar, dass die Nummer auf dem <b>Gerüst</b> auch eine Lektion hatte sein sollen, eine Lektion für den Neuen aus der Rheinprovinz. (<i>Der nasse Fisch</i>, 29)',
     '<i>Rath träumt</i>: Rath hetzte nach oben, seine Höhenangst vergessend. Plötzlich war das Haus von einem Bau<b>gerüst</b> umgeben, über Leitern musste er weiterklettern. (<i>Der nasse Fisch</i>, 36)',
-    'Erst Brunos Gewaltausbruch auf dem Karstadt<b>gerüst</b>, und nun die Lektion im Wahrheitverbiegen. Aber vielleicht musste man das ja draufhaben, um in dieser Stadt zu überleben. Vielleicht war er schon für eine Provinzstadt wie Köln viel zu naiv gewesen. Vielleicht hatte LeClerk ihn mit seiner Pressekampagne nur deshalb so <b>in die Mangel nehmen</b> können. (<i>Der nasse Fisch</i>, 102)',
+    'Erst Brunos Gewaltausbruch auf dem Karstadt<b>gerüst</b>, und nun die Lektion im Wahrheitverbiegen. Aber vielleicht musste man das ja draufhaben, um in dieser Stadt zu überleben. Vielleicht war er schon für eine Provinzstadt wie Köln viel zu naiv gewesen. Vielleicht hatte LeClerk ihn mit seiner Pressekampagne nur deshalb so in die Mangel nehmen können. (<i>Der nasse Fisch</i>, 102)',
     'Rath hatte seinen Eltern nicht gewinkt, als der Zug sich in Bewegung setzte, stumm hatte er gesehen, wie sich der Bahnsteig mit den winkenden Menchen entfernte, bis sich das stählerne <b>Gerüst</b> der Hohenzollernbrücke in sein Blickfeld schob. (<i>Der nasse Fisch</i>, 103)',
     'Rath fühlte sich etwas unwohl, als er Felten durch den riesigen Saal folgte, der tatsächlich wie ein Palast wirkte, üppig und schwülstig dekoriert. Eine leichte Staubschicht hatte sich auf die Pracht gelegt, kaum wahrnehmbar, aber den Eindruck von Verfall vermittelnd. Felten schien seine Gedanken erraten zu haben. "Bald werden wir wieder Leben in der Bude haben", sagte er und deutete auf ein <b>Gerüst</b> an der Längswand, "die Arbeiten haben schon begonnen." (<i>Der nasse Fisch</i>, 134-35)',
     'Das Karstadtgebäude schien Rath ein passender Treffpunkt zu sein. Vielleicht weil die ganze Geschichte hier begonnen hatte. Als dieses Kaufhaus noch Baustelle war. Eine Baustelle, auf deren <b>Gerüst</b> er einst Franz Krajewski (<i>der Pornokaiser</i>) gejagt hatte. (<i>Der nasse Fisch</i>, 537)',
+    // Der stumme Tod
     '<span class="bookTitle"><u>Der stumme Tod</u></span>',
     'Sie (<i>Betty</i>) sah die Tücher und Stahl<b>gerüste</b> an der Studiodecke, Victors entsetztes Gesicht, das sie anstarrte, bevor es aus ihrem Blickfeld verschwand. (<i>Der stumme Tod</i>, 13)',
     '"Ein Unfall", sagte er (<i>Rath</i>). "Hört sich ja spannend an. Was für ein Atelier war das gleich noch?" <i>Böhm</i>: "Terra. Filmfritzen. Irgendjemand vom <b>Gerüst</b> gefallen oder so..." (<i>Der stumme Tod</i>, 19)',
     'Rath legte den Kopf in den Nacken. Unter der Decke hing ein stählernes <b>Gerüst</b>, ein Netz von Laufgittern, an denen ganze Batterien von unterschiedlich großen Scheinwerfern angebracht waren... (<i>Der stumme Tod</i>, 24)',
     '"Dann zeigen Sie mir doch mal die Stelle, wo der Fluter gehangen hat", sagte er (<i>Rath</i>), und Lüdenbach steuerte auf eine schmale Stahlleiter zu, die geradewegs in den Himmel zu führen schien. Rath fragte sich, ob man so dünn sein musste wie Hans Lüdenback, damit die <b>Gerüste</b> hielten. (<i>Der stumme Tod</i>, 31)',
     'Rath zwang seinen Blick nach vorn. Der Oberbeleuchter war verschwunden. "Hey!", rief Rath über das <b>Gerüst</b>. "Wo stecken Sie denn?" (<i>Der stumme Tod</i>, 31)',
+    // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
     '...der Mann hatte ihn (<i>Rath</i>) in die erste Etage geführt, in eine Art Salon, und ihn gebeten zu warten. Seitdem stand Rath hier, rauchte und schaute hinaus in den beginnenden Tag. Nach Norden hin versperrte ein moderner, noch <b>eingerüsteter</b> Neubau die Sicht, direkt vor dem Haus Heinen aber war das Rheinpanorama unverbaut. (<i>Märzgefallene</i>, 283)',
+    // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
     'Unter der Bahnbrücke klebte noch immer die Nacht, es war duster und wurde auch ein paar Grad kälter, kaum war Rath in den Schatten des stählernen <b>Gerüsts</b> getreten. (<i>Lunapark</i>, 16)',
     '<i>Helmut Reinhold</i>: "Ab und zu helfe ich in einer Malerkolonne aus. Wir streichen Fassaden. Un da habe ich ihn (<i>Karl Reinhold</i>) gesehen. Ging unten auf dem Trottoir.. Konnte ihm ja schlecht hinterherbrüllen. Ich hab dem Vorarbeiter irgendwas erzählt und bin runter vom <b>Gerüst</b>." (<i>Lunapark</i>, 102)',
@@ -18330,6 +18404,7 @@ Gerümpel: [
     'Rath überlegte. Wo sollte er seine Suche fortsetzen? Er betrat die Zustiegsrampe der Berg- und Talbahn und tastete sich vorsichtig voran in die dunklen Eingeweide. Er konnte sich kaum vorstellen, dass das <b>Gerüst</b> der hözernen Berglandschaft ein ideales Versteck war, vermutlich nicht einmal regendicht. (<i>Lunapark</i>, 373)',
     'Rath schloss die Augen, um sich an die Dunkelheit zu gewöhnen. Dann tastete er sich langsam voran, zwischen den soliden Balken des <b>Gerüsts</b> hindurch. (<i>Lunapark</i>, 524)',
     'aus Raths Protokoll: ".. <i>Der Angreifer floh auf das <b>Gerüst</b> der Achterbahn</i>..." (<i>Lunapark</i>, 546)',
+    // Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',
     'Der Mann (<i>der SS-Jungspund</i>) stakste so schnell durch die Halle und die Treppen hoch, dass Rath kaum folgen konnte. Als sie den ersten Stock erreichten, mussten sie einen Umweg nehmen, weil ein Bau<b>gerüst</b> den Weg versperrte. (<i>Marlow</i>, 119)',
     'Als Rath an Sowa vorbei aus dem Fenster schaute, erspähte er auf dem Bau<b>gerüst</b> auf der anderen Seite der Prinz-Albrecht-Straße einen weiß uniformierten dicken Mann, in Begleitung eines weiteren Uniformierten und mehrerer Handwerker und Bauarbeiter. Ein seltsames Bild, die saubere weiße Uniform auf dem dreckigen Bau<b>gerüst</b>. (<i>Marlow</i>, 126)',
@@ -18337,12 +18412,20 @@ Gerümpel: [
     'Auf der anderen Seite der Wilhelmstraße ragte der Koloss des halbfertigen Reichsluftfahrtministeriums in die Nacht. Berlins größte Baustelle, größer noch als der S-Bahntunnel. Der Rohbau war teils noch <b>eingerüstet</b>, viele Fenster rahmenlos und ohne Glas, die ganze Fassade wirkte wie eine einzige schwarze Wand, die sämtliches Licht verschluckte. (<i>Marlow</i>, 473)',
     'Also stapften sie (<i>Marlow und Liang</i>) wieder über die Baustelle, vorbei an <b>Gerüsten</b>, an Holzstapeln, Sandhaufen und Stahlstreben, um auf die andere Seite des Rohbaus zu gelangen, und mussten sich mit dem spärlichen Licht begnügen, das von ein paar funzligen Baustellenlampen am Bauzaun erzeugt wurde, und dem Rest, der von der Straßenbeleuchtung an Wilhelm- und Prinz-Albrecht-Straße bis zu ihnen reichte. (<i>Marlow</i>, 475)',
     'Sie (<i>Marlow und Liang</i>) hatten die Gartenseite erreicht. An den Bau<b>gerüsten</b> waren dicht an dicht Fahnen geflaggt, deren weiße Kreise und schwarze Hakenkreuze selbst in diesem matten Licht gut zu erkennen waren. In einigem Abstand stand ein Rednerpodest, das aus den gleichen Balken gezimmert war wie die <b>Gerüste</b>... (<i>Marlow</i>, 476)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Denn neben der alten kaiserlichen Kaserne wuchsen hier gerade inmitten einer grünen Landschaft zig Gebäude in die Höhe, alles für ihr Regiment, die modernste Kaserne Deutschlands. Überall Sandhaufen, Bretterstapel, Betonmischer, Steinberge, <b>Gerüste</b>; manchmal wusste Kramp selbst nicht, ob sie hier eine Kaserne bewachten oder eine Baustelle. (<i>Olympia</i>, 284-85)',
 ],
 'einrüsten, Gerüst': [
     'das <b>Gerüst</b>,-<b>e</b>: scaffolding; framework, structure'+
     '<br><b>einrüsten</b>: put scaffolding around'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.gettyimages.de/fotos/ger%C3%BCst"target="target1">Gerüst</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/einr%C3%BCsten"target="target2">einrüsten</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://en.langenscheidt.com/german-english/geruest#Ger%C3%BCst"target="target3">Gerüst</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=einr%C3%BCsten"target="target4">einrüsten</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.gettyimages.de/fotos/ger%C3%BCst"target="target1">Gerüst</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/einr%C3%BCsten"target="target2">einrüsten</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://en.langenscheidt.com/german-english/geruest#Ger%C3%BCst"target="target3">Gerüst</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=einr%C3%BCsten"target="target4">einrüsten</a>',
+    // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     'Das neue Kaufhas sollte dem biederen Hermannplatz einen Hauch von New York verleihen. Für diesen Sommer war die Einweihung geplant, jetzt aber war da nur ein riesiges Bau<b>gerüst</b> zu sehen, flankiert von Lastenaufzügen und Kränen. (<i>Der nasse Fisch</i>, 22)',
     'Er (<i>Wilhelm zwo, der Pornokaiser</i>) machte kehrt und verschwand hinter dem Stah<b>gerüst</b> des Aufzugs - und dann sah Rath ihn an den Stahstreben nach oben klettern, flink wie eine Ratte.... Rath überlegte nicht lange, er musste hinterher. Unmöglich auf demselben Weg.... Rath entschied sich für das <b>Gerüst</b> und schwang sich auf die nächstbeste Leiter. (<i>Der nasse Fisch</i>, 24)',
@@ -18351,18 +18434,21 @@ Gerümpel: [
     'Er (<i>Wolter</i>) kettete den Mann (<i>den Pornokaiser</i>) mit Handschellen ans <b>Gerüst</b> und sammelte dessen Pistole auf. (<i>Der nasse Fisch</i>, 27)',
     'Der falsche Kaiser hatte geplaudert wie ein Radio. Noch auf dem <b>Gerüst</b> hatten sie ihn ausgequetscht, bevor sie ihn laufen ließen.... Rath war klar, dass die Nummer auf dem <b>Gerüst</b> auch eine Lektion hatte sein sollen, eine Lektion für den Neuen aus der Rheinprovinz. (<i>Der nasse Fisch</i>, 29)',
     '<i>Rath träumt</i>: Rath hetzte nach oben, seine Höhenangst vergessend. Plötzlich war das Haus von einem Bau<b>gerüst</b> umgeben, über Leitern musste er weiterklettern. (<i>Der nasse Fisch</i>, 36)',
-    'Erst Brunos Gewaltausbruch auf dem Karstadt<b>gerüst</b>, und nun die Lektion im Wahrheitverbiegen. Aber vielleicht musste man das ja draufhaben, um in dieser Stadt zu überleben. Vielleicht war er schon für eine Provinzstadt wie Köln viel zu naiv gewesen. Vielleicht hatte LeClerk ihn mit seiner Pressekampagne nur deshalb so <b>in die Mangel nehmen</b> können. (<i>Der nasse Fisch</i>, 102)',
+    'Erst Brunos Gewaltausbruch auf dem Karstadt<b>gerüst</b>, und nun die Lektion im Wahrheitverbiegen. Aber vielleicht musste man das ja draufhaben, um in dieser Stadt zu überleben. Vielleicht war er schon für eine Provinzstadt wie Köln viel zu naiv gewesen. Vielleicht hatte LeClerk ihn mit seiner Pressekampagne nur deshalb so in die Mangel nehmen können. (<i>Der nasse Fisch</i>, 102)',
     'Rath hatte seinen Eltern nicht gewinkt, als der Zug sich in Bewegung setzte, stumm hatte er gesehen, wie sich der Bahnsteig mit den winkenden Menchen entfernte, bis sich das stählerne <b>Gerüst</b> der Hohenzollernbrücke in sein Blickfeld schob. (<i>Der nasse Fisch</i>, 103)',
     'Rath fühlte sich etwas unwohl, als er Felten durch den riesigen Saal folgte, der tatsächlich wie ein Palast wirkte, üppig und schwülstig dekoriert. Eine leichte Staubschicht hatte sich auf die Pracht gelegt, kaum wahrnehmbar, aber den Eindruck von Verfall vermittelnd. Felten schien seine Gedanken erraten zu haben. "Bald werden wir wieder Leben in der Bude haben", sagte er und deutete auf ein <b>Gerüst</b> an der Längswand, "die Arbeiten haben schon begonnen." (<i>Der nasse Fisch</i>, 134-35)',
     'Das Karstadtgebäude schien Rath ein passender Treffpunkt zu sein. Vielleicht weil die ganze Geschichte hier begonnen hatte. Als dieses Kaufhaus noch Baustelle war. Eine Baustelle, auf deren <b>Gerüst</b> er einst Franz Krajewski (<i>der Pornokaiser</i>) gejagt hatte. (<i>Der nasse Fisch</i>, 537)',
+    // Der stumme Tod
     '<span class="bookTitle"><u>Der stumme Tod</u></span>',
     'Sie (<i>Betty</i>) sah die Tücher und Stahl<b>gerüste</b> an der Studiodecke, Victors entsetztes Gesicht, das sie anstarrte, bevor es aus ihrem Blickfeld verschwand. (<i>Der stumme Tod</i>, 13)',
     '"Ein Unfall", sagte er (<i>Rath</i>). "Hört sich ja spannend an. Was für ein Atelier war das gleich noch?" <i>Böhm</i>: "Terra. Filmfritzen. Irgendjemand vom <b>Gerüst</b> gefallen oder so..." (<i>Der stumme Tod</i>, 19)',
     'Rath legte den Kopf in den Nacken. Unter der Decke hing ein stählernes <b>Gerüst</b>, ein Netz von Laufgittern, an denen ganze Batterien von unterschiedlich großen Scheinwerfern angebracht waren... (<i>Der stumme Tod</i>, 24)',
     '"Dann zeigen Sie mir doch mal die Stelle, wo der Fluter gehangen hat", sagte er (<i>Rath</i>), und Lüdenbach steuerte auf eine schmale Stahlleiter zu, die geradewegs in den Himmel zu führen schien. Rath fragte sich, ob man so dünn sein musste wie Hans Lüdenback, damit die <b>Gerüste</b> hielten. (<i>Der stumme Tod</i>, 31)',
     'Rath zwang seinen Blick nach vorn. Der Oberbeleuchter war verschwunden. "Hey!", rief Rath über das <b>Gerüst</b>. "Wo stecken Sie denn?" (<i>Der stumme Tod</i>, 31)',
+    // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
     '...der Mann hatte ihn (<i>Rath</i>) in die erste Etage geführt, in eine Art Salon, und ihn gebeten zu warten. Seitdem stand Rath hier, rauchte und schaute hinaus in den beginnenden Tag. Nach Norden hin versperrte ein moderner, noch <b>eingerüsteter</b> Neubau die Sicht, direkt vor dem Haus Heinen aber war das Rheinpanorama unverbaut. (<i>Märzgefallene</i>, 283)',
+    // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
     'Unter der Bahnbrücke klebte noch immer die Nacht, es war duster und wurde auch ein paar Grad kälter, kaum war Rath in den Schatten des stählernen <b>Gerüsts</b> getreten. (<i>Lunapark</i>, 16)',
     '<i>Helmut Reinhold</i>: "Ab und zu helfe ich in einer Malerkolonne aus. Wir streichen Fassaden. Un da habe ich ihn (<i>Karl Reinhold</i>) gesehen. Ging unten auf dem Trottoir.. Konnte ihm ja schlecht hinterherbrüllen. Ich hab dem Vorarbeiter irgendwas erzählt und bin runter vom <b>Gerüst</b>." (<i>Lunapark</i>, 102)',
@@ -18371,6 +18457,7 @@ Gerümpel: [
     'Rath überlegte. Wo sollte er seine Suche fortsetzen? Er betrat die Zustiegsrampe der Berg- und Talbahn und tastete sich vorsichtig voran in die dunklen Eingeweide. Er konnte sich kaum vorstellen, dass das <b>Gerüst</b> der hözernen Berglandschaft ein ideales Versteck war, vermutlich nicht einmal regendicht. (<i>Lunapark</i>, 373)',
     'Rath schloss die Augen, um sich an die Dunkelheit zu gewöhnen. Dann tastete er sich langsam voran, zwischen den soliden Balken des <b>Gerüsts</b> hindurch. (<i>Lunapark</i>, 524)',
     'aus Raths Protokoll: ".. <i>Der Angreifer floh auf das <b>Gerüst</b> der Achterbahn</i>..." (<i>Lunapark</i>, 546)',
+    // Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',
     'Der Mann (<i>der SS-Jungspund</i>) stakste so schnell durch die Halle und die Treppen hoch, dass Rath kaum folgen konnte. Als sie den ersten Stock erreichten, mussten sie einen Umweg nehmen, weil ein Bau<b>gerüst</b> den Weg versperrte. (<i>Marlow</i>, 119)',
     'Als Rath an Sowa vorbei aus dem Fenster schaute, erspähte er auf dem Bau<b>gerüst</b> auf der anderen Seite der Prinz-Albrecht-Straße einen weiß uniformierten dicken Mann, in Begleitung eines weiteren Uniformierten und mehrerer Handwerker und Bauarbeiter. Ein seltsames Bild, die saubere weiße Uniform auf dem dreckigen Bau<b>gerüst</b>. (<i>Marlow</i>, 126)',
@@ -18378,6 +18465,9 @@ Gerümpel: [
     'Auf der anderen Seite der Wilhelmstraße ragte der Koloss des halbfertigen Reichsluftfahrtministeriums in die Nacht. Berlins größte Baustelle, größer noch als der S-Bahntunnel. Der Rohbau war teils noch <b>eingerüstet</b>, viele Fenster rahmenlos und ohne Glas, die ganze Fassade wirkte wie eine einzige schwarze Wand, die sämtliches Licht verschluckte. (<i>Marlow</i>, 473)',
     'Also stapften sie (<i>Marlow und Liang</i>) wieder über die Baustelle, vorbei an <b>Gerüsten</b>, an Holzstapeln, Sandhaufen und Stahlstreben, um auf die andere Seite des Rohbaus zu gelangen, und mussten sich mit dem spärlichen Licht begnügen, das von ein paar funzligen Baustellenlampen am Bauzaun erzeugt wurde, und dem Rest, der von der Straßenbeleuchtung an Wilhelm- und Prinz-Albrecht-Straße bis zu ihnen reichte. (<i>Marlow</i>, 475)',
     'Sie (<i>Marlow und Liang</i>) hatten die Gartenseite erreicht. An den Bau<b>gerüsten</b> waren dicht an dicht Fahnen geflaggt, deren weiße Kreise und schwarze Hakenkreuze selbst in diesem matten Licht gut zu erkennen waren. In einigem Abstand stand ein Rednerpodest, das aus den gleichen Balken gezimmert war wie die <b>Gerüste</b>... (<i>Marlow</i>, 476)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Denn neben der alten kaiserlichen Kaserne wuchsen hier gerade inmitten einer grünen Landschaft zig Gebäude in die Höhe, alles für ihr Regiment, die modernste Kaserne Deutschlands. Überall Sandhaufen, Bretterstapel, Betonmischer, Steinberge, <b>Gerüste</b>; manchmal wusste Kramp selbst nicht, ob sie hier eine Kaserne bewachten oder eine Baustelle. (<i>Olympia</i>, 284-85)',
 ],
 //  (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) ä  Ä  ö  Ö  ü  Ü   ß Böhm Tür Straße  für über überhaupt  schön  zurück können   würde   <b>  Böhm   ä  Ä  ö  Ö  ü  Ü   ß  Böhm   für Tür über überhaupt  schön  zurück können  würde Straße Böhm  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Böhm   ä  Ä  ö  Ö  ü  Ü   ß  <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>) Böhm    ä  Ä  ö  Ö  ü  Ü   ß <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
 'Geplänkel, Vorgeplänkel': [ 
@@ -18615,10 +18705,11 @@ Gelände: [
     'Franke stand auf und legte die Mappe auf den Schreibtisch. Rath zündete sich eine Zigarette an und überflog das Anzeigenprotokoll... Wenigstens etwas zu tun. Und ein Vorwand, sich ein wenig auf dem <b>Gelände</b> des Olympischen Dorfs umzuschauen. (<i>Olympia</i>, 94)',
     'Er (<i>Rath</i>) stellte sich auf die Terrasse vor dem Speisesaal und ließ seinen Blick über das Dorf schweifen. Links säumten die Wohnhäuser der Amerikaner den Weg, gekrönt vom Sternenbanner, das im Abendwind knatterte, direkt vor ihm senkte sich das <b>Gelände</b> zur Dorfaue. (<i>Olympia</i>, 99)',
     'Er (<i>Rath</i>) ging erst gar nicht ins Büro, sondern direkt auf das <b>Gelände</b>. Das Abendessen war beendet, auf den Wegen in der Unteren Dorfaue.. war viel los. Rath hatte das Gefühl, dass heute, am Vorabend der Eröffnungsfeier, alle einen Hauch nervöser wirkten als sonst... (<i>Olympia</i>, 151)',
-    'Rath nickte. "Ist es denn üblich, dass Besucher das Außen<b>gelände</b> betreten?" <i>Wilms</i>: "Normalerweise natürlich nicht. Dazu brauchen sie schon einen Ausweis." "Und Sie glauben, der Besucher hatte so einen?" "Wird er wohl. Sonst hätte er ja nicht aufs <b>Gelände</b> gedurft."(<i>Olympia</i>, 201)',
+    'Rath nickte. "Ist es denn üblich, dass Besucher das Außen<b>gelände</b> betreten?" <i>Wilms</i>: "Normalerweise natürlich nicht. Dazu brauchen sie schon einen Ausweis." "Und Sie glauben, der Besucher hatte so einen?" "Wird er wohl. Sonst hätte er ja nicht aufs <b>Gelände</b> gedurft." (<i>Olympia</i>, 201)',
     'In der Kriminalwache angekommen, hängte er (<i>Rath</i>) nur seinen Mantel an die Garderobe, damit die Kollegen Bescheid wussten, dann ging er hinaus aufs Dorf<b>gelände</b> und setzte sich ans Ufer des kleinen Sees. (<i>Olympia</i>, 215-16)',
     'Am Sonntag hatte auf dem weiten Geläuf des Truppenübungsplatzes ihrer Kaserne der olympische Reitwettbewerb im Modernen Fünfkampf stattgefunden: Fünftausend Meter <b>Gelände</b>ritt, bis zu drei Meter hohe Hindernisse. Tausende Zivilisten hatten sich auf dem Militär<b>gelände</b> getummelt, alle, die eine Einstrittskarte hatten ergattern können. (<i>Olympia</i>, 242-43)',
     'Angesichts der Umstände im Lager versuchte er (<i>Ehlers</i>), sich möglichst unauffällig zu verhalten. Immerhin hatten sie (<i>die SS</i>) ihm eine Häftlingsuniform gegönnt, doch die war nach wenigen Tagen im Rodungs<b>gelände</b> schon derart durchnässt, verschmutzt und zerschlissen, dass sie aussah, als trage er sie seit Jahren und habe sie nie gewaschen. (<i>Olympia</i>, 270-71)',
+    'Die Bauarbeiter wohnten in einer kleinen Barackenstadt auf dem ummauerten Kasernen<b>gelände</b>. (<i>Olympia</i>, 285)',
 ],
 Geländer: [
     'das <b>Geländer</b>,-: handrail, balustrade, bannister, guardrail'+
@@ -18930,13 +19021,21 @@ grapschen: [
 ],
 Grünschnabel: [
     'der <b>Grünschnabel</b>,-<b>schnäbel</b>: rookie, greenhorn'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/Gruenschnabel"target="target1">Grünschnabel</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/Gr%C3%BCnschnabel"target="target2">Grünschnabel</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.collinsdictionary.com/dictionary/german-english/grunschnabel"target="target3">Grünschnabel</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=Gr%C3%BCnschnabel"target="target4">Grünschnabel</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/Gruenschnabel"target="target1">Grünschnabel</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Gr%C3%BCnschnabel"target="target2">Grünschnabel</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/grunschnabel"target="target3">Grünschnabel</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=Gr%C3%BCnschnabel"target="target4">Grünschnabel</a>',
     // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
     'Kurt Daluege, ein geschniegelter <b>Grünschnabel</b> mit hoher Stirn und arrogant geschwungenen Lippen, kaum älter als dreißig, saß hinter einem Schreibtisch... (<i>Märzgefallene</i>, 141)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Der Kamerad auf dem anderen Posten, Fähnrich Drechsler, war ein <b>Grünschnabel</b>, seit wenigen Wochen erst dabei. Stand da stolz wie Oskar in seinem schwarz-weiß-roten Schilderhäuschen. Na, der würde auch noch merken, dass man sich nicht allzuviel darauf einbilden durfte, sich hier die Beine in den Bauch zu stehen. (<i>Olympia</i>, 285)',
+     // The comrade at the other post, Officer Cadet Drechsler, was a greenhorn who had only been there a few weeks. He stood there proud as a peacock in his black-white-and-red    Schilderhaus sentry box.   Well, he’d soon figure out that standing around here waiting for nothing wasn't all that much to brag about.
 ],
-// (<i>Charly</i>)  (<i>Gereon</i>) (<i>Rath</i>) (i>Hannah</i>)  ä  Ä  ö  Ö  ü  Ü   ß  Tür Straße  für über überhaupt  schön  zurück können   würde   <b>     ä  Ä  ö  Ö  ü  Ü   ß     für Tür über überhaupt  schön  zurück können  würde Straße   <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß  <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß      <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
+// (<i>Charly</i>)  (<i>Gereon</i>) (<i>Rath</i>) (i>Hannah</i>)  ä  Ä  ö  Ö  ü  Ü   ß  Tür Straße  für über überhaupt  schön  zurück können   würde   <b>     ä  Ä  ö  Ö  ü  Ü   ß Schilderhäuschen sentry box    für Tür über überhaupt  schön  zurück können  würde Straße   <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß  <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß      <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
 grunzen: [
     '<b>grunzen</b>: grunt'+
     '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/grunzen"target="target1">grunzen</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/grunzen"target="target2">grunzen</a>'+

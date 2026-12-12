@@ -40,7 +40,7 @@ const t = [
    'trollen',   // trollen: 
    'Tropen',  // Tropen: 
    'Tropf',  // Tropf:  
-   'Tropfen, tropfen, tröpfeln',      
+   'Tropfen, tropfen, ab-, tröpfeln',      
    'Tross/Troß', 
    'trösten, Trost, nicht bei T. sein', 
    'Trott, trotten',   

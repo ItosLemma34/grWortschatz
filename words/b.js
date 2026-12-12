@@ -94,7 +94,7 @@ const b = [
 'Brache',  // Brache: 
 'branden, auf-',       
 'brandschatzen',  // brandschatzen: 
-'brausen, Brause',  // 
+'brausen, Brause',   
 'Brei, um den heißen B. herumreden', // dup 
 'breitschlagen',  // breitschlagen:  
 'brenzlig', // brenzlig: 

@@ -1,6 +1,6 @@
 const h = [
 'Habgier',  // Habgier:
-'Hacke, hacken, zer-; Hacken ablaufen, zusammenschlagen',
+'Hacke, hacken zer-; Hacken -ablaufen,-knallen,-schlagen,-zusammenschlagen',
 'hadern',  // hadern:  
 'Häkchen',  // Häkchen: 
 'haken, nachhaken, Haken, H. schlagen',  
@@ -25,11 +25,11 @@ const h = [
 'harren',  // harren: 
 'hart im Nehmen sein',   
 'Hatz',  // Hatz: 
-'Haube, Kühler-',  
+'Haube, Kühler-', // dup 
 'Haue, hauen, ab-',
-'Häuschen (aus dem H.)', // duplicated
+'Häuschen (aus dem H.)', // dup
 'Hausierer, hausieren', 
-'Haut (aus der H. fahren)',  // duplicated  
+'Haut (aus der H. fahren)',  // dup  
 'Hautausschlag' , // Hautausschlag: 
 'hecheln', // hecheln: 
 'hechten, Hechtsprung',
@@ -80,19 +80,19 @@ const h = [
 'hopsnehmen', // hopsnehmen: 
 'horchen, -auf, -aus',  
 'Hornochse',  // Hornochse:  
-'Hose (in die H. machen/gehen)', // duplicated     
+'Hose (in die H. machen/gehen)', // dup     
 'Hosenmatz',  // Hosenmatz:  
 'Hosennaht',  // Hosennaht:  
-'Hudelei, Lobhudelei, lobhudeln', //  duplicated
+'Hudelei, Lobhudelei, lobhudeln', //  dup
 'Hufeisen',  // Hufeisen: 
-'Hühnchen rupfen, rupfen',  // duplicated
+'Hühnchen rupfen, rupfen',  // dup
 'Hühnerauge', // Hühnerauge: 
 'Hülle',  // Hülle: 
 'Hülse',  // Hülse: 
 'humpeln',  // humpeln:  
-'Hunde (vor die H. gehen)',  // duplicated 
+'Hunde (vor die H. gehen)',  // dup
 'Hüne',  // Hüne:
-'hüpfen, Hüpfer, Gehüpfe',  // duplicated 
+'hüpfen, Hüpfer, Gehüpfe',  // dup 
 'huschen',  // huschen: 
 'husten, hüsteln',
  ];

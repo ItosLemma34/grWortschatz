@@ -1,17 +1,17 @@
 const z = [
 'Zack (auf Z. sein)',
 'zackig, zacken',    
-'zahm, handzahm', //   duplicated  
-'Zahn (auf den Z. fühlen)', //  duplicated 
-'Zange (in die Z. nehmen)', //  duplicated 
+'zahm, handzahm', //   dup  
+'Zahn (auf den Z. fühlen)', //  dup 
+'Zange (in die Z. nehmen)', //  dup 
 'zanken',  // zanken: 
-'Zapfen, zapfen, an-', // duplicated 
+'Zapfen, zapfen, an-', // dup 
 'zappeln', // zappeln:  
 'Zarge' , // Zarge:  
-'zartbesaitet, besaitet',  // duplicated
+'zartbesaitet, besaitet',  // dup
 'zaudern', // zaudern: 
-'Zaunlatte, Dachlatte',  // duplicated 
-'Zaunpfahlwink',  // Zaunpfahlwink:  duplicated 
+'Zaunlatte, Dachlatte',  // dup 
+'Zaunpfahlwink',  // Zaunpfahlwink:  dup 
 'zechen',     // zechen: 
 'Zeh, Zehenspitze, Zehennagel',   
 'Zeltplane' ,   // Zeltplane: 
@@ -20,7 +20,7 @@ const z = [
 'zerfurchen, zerfurcht', 
 'zerknicken' ,  // zerknicken:  
 'zerknirscht',  // zerknirscht: 
-'zerknittern, verknittern',  // duplicated 
+'zerknittern, verknittern',  // dup 
 'zerlumpt',    // zerlumpt:  
 'zermatschen',  // zermatschen: 
 'zerpflücken',  // zerpflücken: 
@@ -32,7 +32,7 @@ const z = [
 'zerwühlen',    // zerwühlen:   
 'zerzausen',    // zerzausen:  
 'Zeter und Mordio schreien',
-'Zeug (was das Z. hält)', //  duplicated 
+'Zeug (was das Z. hält)', //  dup 
 'Zicke, Zicken machen',  // 
 'zickig',  // zickig:  
 'Ziegelwand', // Ziegelwand: 
@@ -58,15 +58,15 @@ const z = [
 'zünftig',  // zünftig: 
 'zupasskommen',  // zupasskommen: 
 'zuprosten',  // zuprosten: 
-'zurren, festzurren',  //  duplicated 
+'zurren, festzurren',  //  dup 
 'zuschanzen',  // zuschanzen: 
 'Zuspruch',  // Zuspruch: 
 'zuwanken',   // zuwanken: 
-'Zwang (keinen Z. antun)', // duplicated 
+'Zwang (keinen Z. antun)', // dup 
 'zwinkern, an-, zu-',  
 'zwirbeln',  // zwirbeln:  
 'Zwirn',  // Zwirn: 
-'zwitschern, Gezwitscher',  // duplicated 
+'zwitschern, Gezwitscher',  // dup 
 ];
 
 export default z;         

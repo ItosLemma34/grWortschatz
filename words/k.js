@@ -152,6 +152,7 @@ const k = [
 'Krücke', // Krücke:
 'Krümel',  // Krümel: 
 'krümmen', // krümmen:
+'Kühlerhaube, Haube',  // dup
 'kullern', // kullern: 
 'Kumpel', // Kumpel: 
 'kundschaften', // kundschaften: 

@@ -45,6 +45,7 @@ const g = [
 'gelinde',   // gelinde:  
 'Gemächt',  // Gemächt: 
 'Gemaule, maulen',  // dup
+'Gemenge',  // Gemenge:
 'Gemetzel', // Gemetzel: 
 'Gemurmel',  // Gemurmel:  
 'gepfeffert, pfeffern', // dup  

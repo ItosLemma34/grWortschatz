@@ -16,7 +16,7 @@ const r = [
 'rascheln', // rascheln: 
 'rasen, Rasen',   
 'Rasenmäher, mähen',  // dup 
-'rasseln', 
+'rasseln, weiter-, zusammen-',  
 'Ratsch', // Ratsch: 
 'Rätselraten', // Rätselraten: 
 'rattern',  // rattern:              

@@ -20,7 +20,7 @@ const l = [
 'latschen',  // latschen:
 'Latte',  // Latte:
 'lau',   // lau:
-'Laub, Laube, Lauben -gang, -kolonie, -pieper', 
+'Laub, Laube; Lauben -gang,-kolonie,-pieper', 
 'lauern, auf-',    
 'Lauf',    // Lauf: 
 'Laufgitter; Gitter, Gitterrost',

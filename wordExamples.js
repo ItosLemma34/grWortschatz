@@ -1,5 +1,4 @@
 export const wordExamples = {
-//format:  a b c d e f g h i j k l m n o p q r s t u v 
 // next: 'auf dem Trockenen sitzen', //  dup 
 //    ≈  ≈   ≈  FIX 'Geleit, geleiten, hinaus-' ≈  ≈   ≈        
 // Check if all the "auf die Nase binden" captured
@@ -179,6 +178,50 @@ Schilderhaus: [ // FINISH
     'Dann ging er (<i>Rath</i>) zu Gräf hinüber, der mit einem anderen Mann, den Rath zu kennen glaubte, an der Zufahrt zum Kasernengelände stand. Die war flankiert von zwei <b>Schilderhäuschen</b>, einem intakten und einem, das völlig zerborsten war und dessen Bretter schwarz, weiß und rot überall verstreut herumlagen. (<i>Olympia</i>, 289)',
     '"Was ist denn überhaupt passiert?" Rath zeigte auf den Lieferwagen, der mit zusammengestauchter Kühlerhaube vor der Kasernenmauer stand. <i>Gräf</i>: "Den genauen Hergang kennen wir noch nicht. Aber es hat zwei Tote gegeben. Den Wachsoldaten, der im <b>Schilderhäuschen</b> stand, und den Fahrer des Lieferwagens..." "Wollte der Fahrer die Wache durchbrechen und in das Kasernengelände eindringen?" "So sieht es aus. Aber wir sollten erst einmal den Zeugen befragen." "Es gibt einen Zeugen?" "Den zweiten Wachmann. Den von der anderen Seite." Gräf zeigte auf das unversehrte <b>Schilderhäuschen</b>. "Fähnrich Drechsler. Der wartet bereits drüben in der Kaserne darauf, dass wir ihn vernehmen..." (<i>Olympia</i>, 290)',
     '<i>Gräf</i>: "Hat der Wagen seine Richtung geändert, nachdem der Fahrer getroffen worden war?" <i>Drechsler</i>: "Nein, der ist stur weitergerast." "Das heißt also, der Fahrer hat von Anfang an nicht die Schranke angesteuert, sondern das <b>Schilderhäuschen</b> von Oberfeldwebel Kramp." (<i>Olympia</i>, 292)',
+],
+stemmen: [ // FINISH
+    '<b>stemmen</b>: lift, press; handle/manage; chisel'+
+    '<br><b>sich stemmen</b> (gegen): resist, push back, brace oneself against'+
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/stemmen"target="target1">stemmen</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/stemmen"target="target2">stemmen</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/stemmen"target="target3">stemmen</a>&nbsp;&nbsp;'+
+        '<a href="https://www.wordreference.com/deen/stemmen"target="target4">stemmen</a>',
+    // Der nasse Fisch
+    '<span class="bookTitle"><u>Der nasse Fisch</u></span>',   
+    '   (<i>Der nasse Fisch</i>, 000)',
+    // Der stumme Tod
+    '<span class="bookTitle"><u>Der stumme Tod</u></span>',
+    '   (<i>Der stumme Tod</i>, 000)',	
+    // Märzgefallene 
+    '<span class="bookTitle"><u>Märzgefallene</u></span>',    
+    '   (<i>Märzgefallene</i>, 000)',
+    // Lunapark
+    '<span class="bookTitle"><u>Lunapark</u></span>',   
+    '   (<i>Lunapark</i>, 000)',	
+    // Marlow
+    '<span class="bookTitle"><u>Marlow</u></span>',  
+    '    (<i>Marlow</i>, 000)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',  
+    'Fritzes Blick wanderte nach oben, und er erstarrte. Da hing ein Mensch, das Gesicht blaurot angelaufen, die Zunge quoll aus dem halbgeöffneten Mund. Ein Gesicht, zur Fratze entstellt, und dennoch erkannte er, wer es war. Doktor Schmidt, jener Arzt, der ihm so dringlich eingeschärft hatte, über die Todesumstände von Walter Morgan zu schweigen.. Fritze reagierte instinktiv, er fasste den Mann bei den Beinen und <b>stemmte</b> ihn nach oben, um den Druck von der Schlinge zu nehmen. Das Röcheln wurde für einen kleinen Moment lauter, es klang schrecklich, doch Fritze <b>stemmte sich</b> weiter gegen die unerbittliche Schwerkraft, versuchte, des Doktors Füße auf seine Schultern zu stellen. (<i>Olympia</i>, 300)',
+],
+schal: [ 
+    '<b>schal</b>: stale, flat, dull, insipid, boring'+
+    '<br><i>very different</i>: <i>der <b>Schal</b></i> = <i>scarf</i>, <i>shawl</i>, <i>curtain<i/>'+
+    '<br>Deutsch:&nbsp;&nbsp;'+  
+        '<a href="https://www.duden.de/rechtschreibung/schal"target="target1">schal</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/schal"target="target2">schal</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/schal"target="target3">schal</a>&nbsp;&nbsp;'+
+        '<a href="https://www.wordreference.com/deen/schal"target="target4">schal</a>',
+    // Der stumme Tod
+    '<span class="bookTitle"><u>Der stumme Tod</u></span>',
+    'Auch einer von denen, die es nötig haben, dachte Rath, als er in das lippenstiftverschmierte Gesicht sah, und prostete seinem Tischnachbarn zu. Der griff nach einem <b>schalen</b> Bier und prostete zurück. (<i>Der stumme Tod</i>, 100)',	
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',  
+    '(<i>Fritze</i>) Dachte an den Sonntag an der Seite von Dave Albritton, den Höhepunkt seines Jugendehrendienstes. Besser würde es nicht mehr werden. Zumal der Tag bei aller Freude über die Medaille auch einen <b>schalen</b> Geschmack hinterlassen hatte. Deutschlands Führer, sein Führer, verachtete die schwarzen Sportler, und dafür verachteten die schwarzen Sportler den Führer. (<i>Olympia</i>, 299)',
 ],
 Gemenge: [ 
     'das <b>Gemenge</b>,-: mix, mixture, batch, conglomerate; scuffle, tussle, melee'+
@@ -5470,17 +5513,28 @@ versifft: [
 ],
 einschärfen: [
     'jmdm. etwas <b>einschärfen</b>: inculcate so. with sth., impress sth. on so.'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/einschaerfen"target="target1">einschärfen</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/einsch%C3%A4rfen"target="target2">einschärfen</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.collinsdictionary.com/dictionary/german-english/einscharfen"target="target3">einschärfen</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=einsch%C3%A4rfen&id=verb%3Aeinscha3rfen"target="target4">einschärfen</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/einschaerfen"target="target1">einschärfen</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/einsch%C3%A4rfen"target="target2">einschärfen</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/einscharfen"target="target3">einschärfen</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=einsch%C3%A4rfen&id=verb%3Aeinscha3rfen"target="target4">einschärfen</a>',
+    // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     'Wolter hatte auf Ergebnisse gedrängt, weil die Zeit knapp wurde. "Wir müssen uns beeilen mit den Verhören", hatte er ihnen <b>eingeschärft</b>. "Die IA bracht morgen jede Menge Platz im Zellentrakt, am ersten Mai werden unsere Freunde nach Moabit verlegt, bis dahin sollten wir endlich etwas Verwertbares aus ihnen herausbekommen haben." (<i>Der nasse Fisch</i>, 51)',
+    // Der stumme Tod
     '<span class="bookTitle"><u>Der stumme Tod</u></span>',
     '<i>Meisner</i>: ".. Der Eimer stand ganz in der Nähe hinter den Kulissen, alle paar Meter steht da einer. Der Chef hat uns doch immer <b>eingeschärft</b>, wie wichtig die sind, einmal im Monat haben wir Feuerschutzübung..." (<i>Der stumme Tod</i>, 174)',
     //	'   (<i>Der stumme Tod</i>,  296, 304, 358)',	
+    // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
     'Rath musste nicht lange überlegen, er tauschte die Magazine: Das volle aus seiner alten Walther PP, die er dem sterbenden Juretzka aus der Hand wand, gegen das aus Fritzes Pistole. "Bring sie dahin zurück, wo du sie herhast", hatte er ihm <b>eingeschärft</b>, "aus dieser Pistole ist nie geschossen worden." Der Junge nickte. (<i>Lunapark</i>, 538)',
+    // Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',
     'Du kannst schon gar nicht mehr zählen, wie oft du die gut 140 Kilometer nach Marlow gefahren bist... Du bist dennoch gefahren. Hast dem Jungen beigebracht, wie man eine Morphinspritze verabreicht, und ihm <b>eingeschärft</b>, wie wichtig, wie überlebenswichtig die richtige Dosierung ist. (<i>Marlow</i>, 161)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Er (<i>Fritze</i>) blieb stehen und verstand zunächst gar nicht, was da vor seiner Nase baumelte... Fritzes Blick wanderte nach oben, und er erstarrte. Da hing ein Mensch, das Gesicht blaurot angelaufen, die Zunge quoll aus dem halbgeöffneten Mund. Ein Gesicht, zur Fratze entstellt, und dennoch erkannte er, wer es war. Doktor Schmidt, jener Arzt, der ihm so dringlich <b>eingeschärft</b> hatte, über die Todesumstände von Walter Morgan zu schweigen. (<i>Olympia</i>, 300)',
 ],
 // ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß      C Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß   ä Ä ö Ö ü Ü ß herumärgern    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß  
 // (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Fritze</i>) ä Ä ö Ö ü Ü ß Böhm Tür Straße für über überhaupt schön zurück können würde <b> Böhm ä Ä ö Ö ü Ü ß Böhm für Tür über überhaupt schön zurück können würde traße Böhm <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) Böhm ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>) Böhm    ä  Ä  ö  Ö  ü  Ü   ß <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
@@ -6567,6 +6621,7 @@ aufbäumen: [
     // Olympia
     '<span class="bookTitle"><u>Olympia</u></span>',
     'Fritze fühlte sich in diesem riesigen Stadion, obwohl es voller Menschen war, plötzlich unendlich allein. Ihm war zum <b>Heulen</b> zumute, aber <b>Heulen</b> ging natürlich nicht. Ein deutscher Junge weint nicht. (<i>Olympia</i>, 194)',
+    'Ihm (<i>Fritze</i>) war im wahrsten Sinne des Wortes zum <b>Heulen</b> zumute, und er wusste nicht einmal warum. Er wusste nur: Ein deutscher Junge weint nicht. Und deswegen weinte Friedrich Thormann nicht. Aber in ihm schrie und <b>heulte</b> und wimmerte es und riss und zerrte an seiner Seele. (<i>Olympia</i>, 299)',
 ],
 flennen: [
     '<b>flennen</b>: blubber, howl, wail'+
@@ -7110,7 +7165,7 @@ schleudern: [
     'Wolters Durchwahl konnte er (<i>Rath</i>) im Schlaf runterbeten. Der Onkel nahm ab, und Rath murmelte eine Entschuldigung in die Sprechmuschel. Am anderen Ende der Leitung hörte er ein Lachen. "Du hörst dich nicht gerade gesund an, alter Junge. Wohl ein wenig <b>über die Stränge geschlagen</b>!" (<i>Der nasse Fisch</i>, 43)',
 ],
 'Saum, säumen': [
-    'der <b>Saum</b>, die <b>Säume</b>: seam, hemline; edge, border'+
+    'der <b>Saum</b>, die <b>Säume</b>: seam, hem, hemline; edge, border'+
     '<br><b>säumen</b>: hem, trim, edge, line sth.; border sth.'+
     '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/Saum_Kante"target="target1">Saum</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/s%C3%A4umen"target="target2">säumen</a>'+
     '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://en.langenscheidt.com/german-english/saum"target="target3">Saum</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=s%C3%A4umen"target="target4">säumen</a>',
@@ -7137,6 +7192,7 @@ schleudern: [
     // Olympia
     '<span class="bookTitle"><u>Olympia</u></span>',
     'Er (<i>Rath</i>) stellte sich auf die Terrasse vor dem Speisesaal und ließ seinen Blick über das Dorf schweifen. Links <b>säumten</b> die Wohnhäuser der Amerikaner den Weg, gekrönt vom Sternenbanner, das im Abendwind knatterte, direkt vor ihm senkte sich das Gelände zur Dorfaue. (<i>Olympia</i>, 99)',
+    'Fritze wollte sich wie immer nach rechts wenden, zum See hinunter, doch etwas versperrte ihm den Weg. Er blieb stehen und verstand zunächst gar nicht, was da vor seiner Nase baumelte. Zwei Hosenbeine, der <b>Saum</b> eines weißen Kittels. Fritzes Blick wanderte nach oben, und er erstarrte. Da hing ein Mensch, das Gesicht blaurot angelaufen, die Zunge quoll aus dem halbgeöffneten Mund. (<i>Olympia</i>, 300)',
 ],
 planschen: [
     '<b>planschen</b>: paddle/splash/flounder about'+
@@ -14060,7 +14116,7 @@ anbrechen: [
     'Und sie (<i>Charly, Gereon und Fritze</i>) hatten verdammt viel gemacht, sie waren im Kino gewesen, hatten auf dem Wannsee eine Bötchentour gemacht, einen Ausflug ins Grüne mit dem Auto – Gereon hatte ihn sogar mal hinters Steuer gelassen –, und dann hatten sie vorhin, als die letzte halbe Stunde <b>angebrochen</b> war, schweigend bei Kaffee und Kuchen im Wohnzimmer gesessen und kaum einen Bissen hinunter und kaum ein Wort hinaus bekommen. (<i>Marlow</i>, 489)',
     // Olympia
     //'<span class="bookTitle"><u>Olympia</u></span>',
-    // anbrechen Olympia 478   xxx
+    // anbrechen Olympia 478   
 ],
 anecken: [
     'an etwas <b>anecken</b>: hit something'+
@@ -14746,37 +14802,15 @@ aufstieben: [
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
     'Niemand beachtete ihn (<i>Weinert</i>), die Männer hatten mehr als genug mit den Löscharbeiten (<i>für den Reichstagbrand</i>) zu tun. Es krachte laut, als ein Teil der Holzverkleidung nach unten stürzte und Tausende Funken <b>aufstieben</b> ließ wie eine Armee angriffslustiger Glühwürmchen. (<i>Märzgefallene</i>, 57)',
 ],
-aufstöbern: [
-    '<b>stöbern</b>: hunt, search, rummage, forage for sth.'+
-    '<br><b>aufstöbern</b>: root/ferret out, hunt/track down'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/stoebern"target="target1">stöbern</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/aufst%C3%B6bern"target="target2">aufstöbern</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://en.langenscheidt.com/german-english/stoebern#st%C3%B6bern"target="target3">stöbern</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=aufst%C3%B6bern"target="target4">aufstöbern</a>',
-    // Der nasse Fisch
-    '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
-    'Alles wurde durchsucht, nicht nur die Wohnungen, auch Dachböden und Keller. Selbst in den Müllkästen <b>stöberten</b> die Beamten nach Waffen. (<i>Der nasse Fisch</i>, 65)',
-    'Während sie (<i>Charly</i>) schon zum Präsidium hinüberlief, <b>stöberte</b> er (<i>Rath</i>) noch ein bisschen am Zeitungskiosk. Ein paar Blätter hatten über Nacht reagiert und waren auf den Zug aufgesprungen, den Weiner in Gang gesetzt hatte. (<i>Der nasse Fisch</i>, 358)',
-    'Ein komisches Gefühl: allein am helllichten Tag in dieser Wohnung.. Was, wenn Emmi Wolter plötzlich in der Tür stehen sollte?.. Noch könnte er (<i>Rath</i>) ihr erzählen, er habe etwas vergessen, das würde sie ihm wahrscheinlich sogar glauben. Und wenn er erst einmal begonnen hatte, in ihren Sachen zu <b>stöbern</b>? Wie sollte er das erklären? (<i>Der nasse Fisch</i>, 377)',
-    // Märzgefallene
-    '<span class="bookTitle"><u>Märzgefallene</u></span>',
-    'Ich (<i>von Roddeck</i>) drehe mich um und sehe Hauptmann Engel am Fuße der Treppe stehen und die Stirn runzeln....Er schaut sich um. "Ich dachte, Ihre Männer präparieren das Haus für die Sprengung?" <i>von Roddeck</i>: "Melde gehorsamst, Herr Hauptmann: Haben Goldmenge beachtlicher Größe in Geheimkeller <b>aufgestöbert.</b>" (<i>Märzgefallene</i>, 162-163)',
-    // Lunapark
-    '<span class="bookTitle"><u>Lunapark</u></span>',
-    'Für einen kurzen Moment fragte sich Rath, ob er so dämlich gewesen war, sich in der Tür zu irren, doch das war unmöglich. Ein Anwesen mit solchen Türmen und Zinnen gab es kein zweites Mal in Freienwalde. Außerdem hatte er den Garten wiedererkannt, und trotz der verdeckten Möbel auch den Salon und die Bibliothek, wo der Alte ihn <b>aufgestöbert</b> hatte. (<i>Lunapark</i>, 124)',
-    'Nun schon wieder neue Eskapaden (<i>von Rath</i>): mitten in der Nacht im Lunapark unterwegs. Die Gruppe Wolff <b>aufgestöbert</b>. Auf eigene Faust. Per Zufall. An einem Sonntag. Aber die Dienstwaffe in der Tasche. Wer zum Teufel sollte das glauben? (<i>Lunapark</i>, 387)',
-    '<i>Rath</i>: "Haben wir denn schon Neuigkeiten aus dem Lunapark?" <i>Fräulein Mettmann</i>: "Wie man\'s nimmt. Einen Kommunisten haben wir jedenfalls noch nicht <b>aufgestöbert</b>." (<i>Lunapark</i>, 392)',
-    'Was hatte er (<i>Rath</i>) eigentlich erreicht? Er hatte einen Mord aufgeklärt, den er niemals zur Anklage bringen wollte, er hatte einen gesuchten Kommunisten <b>aufgestöbert</b>, den er niemals ausliefern würde. Aber eine Spur von Leo Juretzka, die hatte er immer noch nicht. (<i>Lunapark</i>, 440)',
-    'Der Stadtpark Lichtenberg gleich neben Zeyens Wohnhaus. Dort würde Jeretzka kaum gezeltet oder auf einer Parkbank genächtigt haben. Aber nur ein Stückchen weiter nördlich, direkt am Bahndamm, lag eine Laubenkolonie - immer noch das beliebteste Versteck für alle, die in Berlin schnell untertauchen mussten. Wie viele Kommunisten hatten sie im Frühjahr 33 in Laubenkolonien <b>aufgestöbert</b>? (<i>Lunapark</i>, 449)',
-    'Das ungute Gefühl in Leos Magengrube wurde stärker, als der Buick (<i>Raths Buick</i>) unmittelbar hinter der Lichtenberger Bahnunterführung links abbog. Und als der Wagen dann den Stadtpark passierte und rechts ranfuhr, wurde das ungute Gefühl erst zur bösen Ahnung und dann zur Gewissheit: Der verdammte Scheißbulle war dabei, Leos Versteck <b>aufzustöbern</b>! (<i>Lunapark</i>, 454)',
-    'Er (<i>Gereon</i>) hatte ihr (<i>Charly</i>) stattdessen eine wirre Geschichte aufgetischt: vom Lunapark und seiner Arbeit für die Staatspolizei, die ihn in der vergangenen Nacht dort hingeführt habe, und dass er da einen lang gesuchten Berufsverbrecher <b>aufgestöbert</b> - und erschossen habe. (<i>Lunapark</i>, 536)',
-    // Olympia
-    '<span class="bookTitle"><u>Olympia</u></span>',
-    'Er (<i>Willhelm Kessler</i>) glaubte nicht, dass sie ihn <b>aufgestöbert</b> hatten, so einfach war das nicht, dennoch nahm er die Weinflasche in seine Rechte und umfasste mit festem Griff ihren Hals. Sollten sie ihn tatsächlich gefunden haben, würde er sich wehren, ganz gleich wie aussichtslos es sein mochte. (<i>Olympia</i>, 11)',
-],
 'stöbern, auf-': [
     '<b>stöbern</b>: hunt, search, rummage, forage for sth.'+
     '<br><b>aufstöbern</b>: root/ferret out, hunt/track down'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/stoebern"target="target1">stöbern</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/aufst%C3%B6bern"target="target2">aufstöbern</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://en.langenscheidt.com/german-english/stoebern#st%C3%B6bern"target="target3">stöbern</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=aufst%C3%B6bern"target="target4">aufstöbern</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/stoebern"target="target1">stöbern</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/aufst%C3%B6bern"target="target2">aufstöbern</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://en.langenscheidt.com/german-english/stoebern#st%C3%B6bern"target="target3">stöbern</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=aufst%C3%B6bern"target="target4">aufstöbern</a>',
     // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     'Alles wurde durchsucht, nicht nur die Wohnungen, auch Dachböden und Keller. Selbst in den Müllkästen <b>stöberten</b> die Beamten nach Waffen. (<i>Der nasse Fisch</i>, 65)',
@@ -17325,14 +17359,23 @@ fleddern: [
 ],
 Fratze: [
     'die <b>Fratze</b>,-<b>n</b>: grimace, grotesque face'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/Fratze_Grimasse"target="target1">Fratze</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/Fratze"target="target2">Fratze</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://dictionary.cambridge.org/dictionary/german-english/fratze?q=Fratze"target="target3">Fratze</a>&nbsp;&nbsp;<a href="https://www.collinsdictionary.com/dictionary/german-english/fratze"target="target4">Fratze</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/Fratze_Grimasse"target="target1">Fratze</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Fratze"target="target2">Fratze</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://dictionary.cambridge.org/dictionary/german-english/fratze?q=Fratze"target="target3">Fratze</a>&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/fratze"target="target4">Fratze</a>',
+    // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     'Lankes rotes Gesicht dagegen war eine einzige sadistisch grinsende <b>Fratze</b>. (<i>Der nasse Fisch</i>, 36)',
     'Das Gesicht des Toten trat trotz der Betonspuren nun schon deutlich hervor, aber der Beton hatte der Physiognomie übel mitgespielt, und das fehlende linke Auge tat ein Übriges, um es mehr wie eine <b>Fratze</b> aussehen zu lassen. (<i>Der nasse Fisch</i>, 286)',
     'Nach ein paar Wasserduschen ließ das Dampfen nach, doch der Anblick des geschundenen Mannes war umso schrecklicher. Die Kleidung hing nur noch in Fetzen an Wolters Körper. Seine Haut war stark gerötet, zum Teil hatten sich Blasen gebildet, an vielen Stellen hatte sie sich gelöst, und man konnte das rohe Fleisch sehen. Das Gesicht war zu einer einzigen <b>Fratze</b> entstellt... (<i>Der nasse Fisch</i>, 526-27)',
+    // Der stumme Tod
     '<span class="bookTitle"><u>Der stumme Tod</u></span>',
     '<i>Rath träumt</i>: "Liebst du mich noch?", fragte sie (<i>Charly</i>) und wandte ihm ihr Gesicht zu. Er wollte ihr antworten, doch er konnte nicht mehr, als er sah, was für eine entstellte <b>Fratze</b> ihn da anstarrte, er fuhr erschrocken zurück. Ihre bislang verborgene Gesichtshälfte war eine einzige entsetzliche, verbrannte Wunde, sämtliche Haare fehlten, ihre Gesichtszüge waren nicht mehr zu erkennen. (<i>Der nasse Fisch</i>, 113)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Er (<i>Fritze</i>) blieb stehen und verstand zunächst gar nicht, was da vor seiner Nase baumelte... Fritzes Blick wanderte nach oben, und er erstarrte. Da hing ein Mensch, das Gesicht blaurot angelaufen, die Zunge quoll aus dem halbgeöffneten Mund. Ein Gesicht, zur <b>Fratze</b> entstellt, und dennoch erkannte er, wer es war. Doktor Schmidt, jener Arzt, der ihm so dringlich eingeschärft hatte, über die Todesumstände von Walter Morgan zu schweigen. (<i>Olympia</i>, 300)',
 ],
 fuhrwerken: [
     '<b>fuhrwerken</b>: be busy, bustle around'+
@@ -17696,31 +17739,53 @@ flink: [
     'der <b>Busch</b>, die <b>Büsche</b>: bush, scrub'+
     '<br>etwas <b>im Busch sein</b>: something\'s brewing'+
     '<br>das <b>Gebüsch</b>,-<b>e</b>: copse, bushes, shrubbery'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/Busch_Strauch_Dickicht"target="target1">Busch</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/Geb%C3%BCsch"target="target2">Gebüsch</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://en.langenscheidt.com/german-english/busch"target="target3">Busch</a>&nbsp;&nbsp;<a href="https://context.reverso.net/translation/german-english/Geb%C3%BCsch"target="target4">Gebüsch</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/Busch_Strauch_Dickicht"target="target1">Busch</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Geb%C3%BCsch"target="target2">Gebüsch</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://en.langenscheidt.com/german-english/busch"target="target3">Busch</a>&nbsp;&nbsp;'+
+        '<a href="https://context.reverso.net/translation/german-english/Geb%C3%BCsch"target="target4">Gebüsch</a>',
+    // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     '"Schon beim Frühstück?", fragte er (<i>Rath</i>). Krajewski lächelte gequält. "Immer humorvoll, dein Freund und Helfer!" Er schwieg einen Moment, bevor er fortfuhr. "Sie können mir \'nen jefallen tun", sagte er. Rath sagte nichts. Sein Schweigen machte Krajewski nervös. Er redete weiter. "Man hört, det da irjendwat <b>im Busch</b> is. Ihr plant irjendwat Jroßet, hab ick recht?" (<i>Der nasse Fisch</i>, 177)',
+    // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
-    '"Der frühe Vogel trinkt die Milch", sagte Fritze, nachdem sie die Pullen in einem <b>Gebüsch</b> an der Immanuelkirche geleert hatten, und grinste unter seinem Milchbart. Gar nicht so doof, der Knirps.  (<i>Märzgefallene</i>, 174)',
+    '"Der frühe Vogel trinkt die Milch", sagte Fritze, nachdem sie die Pullen in einem <b>Gebüsch</b> an der Immanuelkirche geleert hatten, und grinste unter seinem Milchbart. Gar nicht so doof, der Knirps. (<i>Märzgefallene</i>, 174)',
     '"Entschuldigen Sie", sagte er (<i>Rath</i>) und räusperte sich noch einmal, "ich wollte Sie (<i>Eva Heinen</i>) nicht erschrecken.".. "Was machen Sie hier?" "Sprechen Sie nicht so laut. Sonst bekommen meine Bonner Kollegen noch mit, dass Sie sich hier unterhalten." Sie drehte ihren Kopf, als vermute sie die Bonner Kollengen hinter dem nächsten <b>Busch</b>. (<i>Märzgefallene</i>, 441-42)',
     '<i>Thelen</i>: "Wir sind ausgestiegen, und Grimberg hat sich ein Stückchen entfernt von meinem Wagen vor einem <b>Busch</b> auf den Boden gehockt. Ich dachte damals, was stellt der sich so an wie \'ne keusche Jungfrau, nur weil er sich die Schuhe bindet, zuerst hatte es so ausgesehen, als wollte er da pinkeln... Mittlerweile weiß ich natürlich.., warum er sich auf den Boden gehockt hat: Weil da in diesem <b>Gebüsch</b> der Zünder versteckt war." (<i>Märzgefallene</i>, 521)',
+    // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
     'Das Gestrüpp wirkte undurchdringlich. Sein Ämel verfing sich in wilden Brombeeren, als er (<i>Rath</i>) nach einem Durchgang suchte. Der Zugang war gut getarnt. Man musste genau wissen, wo, sonst hatte man keine Chance, überhaupt durch das <b>Gebüsch</b> zu kommen. (<i>Lunapark</i>, 368)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Hinter dem Kommandantenhaus fühlte er (<i>Fritze</i>) sich sicher. Vor den Blicken und Worten der anderen. Er mochte den kleinen Wald, links zum Zaun hin wuchs undurchdringliches <b>Gebüsch</b> zwischen den Bäumen, rechts den See entlang ein freundlicher Mischwald aus Kiefern, Buchen, Eichen, Birken und Ahorn. (<i>Olympia</i>, 300)',
+    '"Hilfe", rief er (<i>Fritze</i>), obwohl er kaum Luft übrig hatte, "zu Hilfe, verdammt! Hier hängt jemand!" Durch das Geäst des kleinen Waldes sah er ein paar weiße Uniformen leuchten, da am Seeufer mussten Kameraden sein, doch die reagierten nicht... Da hörte er einen Ast knacken, da war ein Mann im Wald, der seinen Schritt beschleunigte und nun aus dem <b>Gebüsch</b> trat. (<i>Olympia</i>, 300-01)',
 ],
 'Busch, Gebüsch': [
     'der <b>Busch</b>, die <b>Büsche</b>: bush, scrub'+
     '<br>etwas <b>im Busch sein</b>: something\'s brewing'+
     '<br>das <b>Gebüsch</b>,-<b>e</b>: copse, bushes, shrubbery'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/Busch_Strauch_Dickicht"target="target1">Busch</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/Geb%C3%BCsch"target="target2">Gebüsch</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://en.langenscheidt.com/german-english/busch"target="target3">Busch</a>&nbsp;&nbsp;<a href="https://context.reverso.net/translation/german-english/Geb%C3%BCsch"target="target4">Gebüsch</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/Busch_Strauch_Dickicht"target="target1">Busch</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Geb%C3%BCsch"target="target2">Gebüsch</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://en.langenscheidt.com/german-english/busch"target="target3">Busch</a>&nbsp;&nbsp;'+
+        '<a href="https://context.reverso.net/translation/german-english/Geb%C3%BCsch"target="target4">Gebüsch</a>',
+    // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     '"Schon beim Frühstück?", fragte er (<i>Rath</i>). Krajewski lächelte gequält. "Immer humorvoll, dein Freund und Helfer!" Er schwieg einen Moment, bevor er fortfuhr. "Sie können mir \'nen jefallen tun", sagte er. Rath sagte nichts. Sein Schweigen machte Krajewski nervös. Er redete weiter. "Man hört, det da irjendwat <b>im Busch</b> is. Ihr plant irjendwat Jroßet, hab ick recht?" (<i>Der nasse Fisch</i>, 177)',
+    // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
-    '"Der frühe Vogel trinkt die Milch", sagte Fritze, nachdem sie die Pullen in einem <b>Gebüsch</b> an der Immanuelkirche geleert hatten, und grinste unter seinem Milchbart. Gar nicht so doof, der Knirps.  (<i>Märzgefallene</i>, 174)',
+    '"Der frühe Vogel trinkt die Milch", sagte Fritze, nachdem sie die Pullen in einem <b>Gebüsch</b> an der Immanuelkirche geleert hatten, und grinste unter seinem Milchbart. Gar nicht so doof, der Knirps. (<i>Märzgefallene</i>, 174)',
     '"Entschuldigen Sie", sagte er (<i>Rath</i>) und räusperte sich noch einmal, "ich wollte Sie (<i>Eva Heinen</i>) nicht erschrecken.".. "Was machen Sie hier?" "Sprechen Sie nicht so laut. Sonst bekommen meine Bonner Kollegen noch mit, dass Sie sich hier unterhalten." Sie drehte ihren Kopf, als vermute sie die Bonner Kollengen hinter dem nächsten <b>Busch</b>. (<i>Märzgefallene</i>, 441-42)',
     '<i>Thelen</i>: "Wir sind ausgestiegen, und Grimberg hat sich ein Stückchen entfernt von meinem Wagen vor einem <b>Busch</b> auf den Boden gehockt. Ich dachte damals, was stellt der sich so an wie \'ne keusche Jungfrau, nur weil er sich die Schuhe bindet, zuerst hatte es so ausgesehen, als wollte er da pinkeln... Mittlerweile weiß ich natürlich.., warum er sich auf den Boden gehockt hat: Weil da in diesem <b>Gebüsch</b> der Zünder versteckt war." (<i>Märzgefallene</i>, 521)',
+    // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
     'Das Gestrüpp wirkte undurchdringlich. Sein Ämel verfing sich in wilden Brombeeren, als er (<i>Rath</i>) nach einem Durchgang suchte. Der Zugang war gut getarnt. Man musste genau wissen, wo, sonst hatte man keine Chance, überhaupt durch das <b>Gebüsch</b> zu kommen. (<i>Lunapark</i>, 368)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Hinter dem Kommandantenhaus fühlte er (<i>Fritze</i>) sich sicher. Vor den Blicken und Worten der anderen. Er mochte den kleinen Wald, links zum Zaun hin wuchs undurchdringliches <b>Gebüsch</b> zwischen den Bäumen, rechts den See entlang ein freundlicher Mischwald aus Kiefern, Buchen, Eichen, Birken und Ahorn. (<i>Olympia</i>, 300)',
+    '"Hilfe", rief er (<i>Fritze</i>), obwohl er kaum Luft übrig hatte, "zu Hilfe, verdammt! Hier hängt jemand!" Durch das Geäst des kleinen Waldes sah er ein paar weiße Uniformen leuchten, da am Seeufer mussten Kameraden sein, doch die reagierten nicht... Da hörte er einen Ast knacken, da war ein Mann im Wald, der seinen Schritt beschleunigte und nun aus dem <b>Gebüsch</b> trat. (<i>Olympia</i>, 300-01)',
 ],
 // ä Ä ö Ö ü Ü ß           ä Ä ö Ö ü Ü ß            ä Ä ö Ö ü Ü ß          ä Ä ö Ö ü Ü ß           ä Ä ö Ö ü Ü ß          ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß         ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß         ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß
 //  (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Gräf</i>) (<i>Fritze</i>)  Tür Straße für über überhaupt schön zurück können würde <b>  für Tür über überhaupt schön zurück können würde Straße <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön zurück können würde Straße <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) <b> (<i>Charly</i>) (<i>Gereon</i>)            
@@ -18199,6 +18264,7 @@ gesittet: [
     // Olympia
     '<span class="bookTitle"><u>Olympia</u></span>',
     '"Was machen wir hier eigentlich?", hatter er (<i>Ehlers</i>) irgendwann einen Leidensgenossen gefragt, als die Wachen gerade nicht hinschauten. "Na, dreimal darfste raten: Wir dürfen uns unser eigenes KL bauen..." Der Häftling deutete auf die halbgerodete Lichtung, ein wildes Durcheinander aus Baumstämmen, Schlamm und <b>Geäst</b>. (<i>Olympia</i>, 271)',
+    '"Hilfe", rief er (<i>Fritze</i>), obwohl er kaum Luft übrig hatte, "zu Hilfe, verdammt! Hier hängt jemand!" Durch das <b>Geäst</b> des kleinen Waldes sah er ein paar weiße Uniformen leuchten, da am Seeufer mussten Kameraden sein, doch die reagierten nicht... Da hörte er einen <b>Ast</b> knacken, da war ein Mann im Wald, der seinen Schritt beschleunigte und nun aus dem Gebüsch trat. (<i>Olympia</i>, 300-01)',
 ],
 'Ast, Geäst': [
     'der <b>Ast</b>, die <b>Äste</b>: branch, limb'+
@@ -18226,6 +18292,7 @@ gesittet: [
     // Olympia
     '<span class="bookTitle"><u>Olympia</u></span>',
     '"Was machen wir hier eigentlich?", hatter er (<i>Ehlers</i>) irgendwann einen Leidensgenossen gefragt, als die Wachen gerade nicht hinschauten. "Na, dreimal darfste raten: Wir dürfen uns unser eigenes KL bauen..." Der Häftling deutete auf die halbgerodete Lichtung, ein wildes Durcheinander aus Baumstämmen, Schlamm und <b>Geäst</b>. (<i>Olympia</i>, 271)',
+    '"Hilfe", rief er (<i>Fritze</i>), obwohl er kaum Luft übrig hatte, "zu Hilfe, verdammt! Hier hängt jemand!" Durch das <b>Geäst</b> des kleinen Waldes sah er ein paar weiße Uniformen leuchten, da am Seeufer mussten Kameraden sein, doch die reagierten nicht... Da hörte er einen <b>Ast</b> knacken, da war ein Mann im Wald, der seinen Schritt beschleunigte und nun aus dem Gebüsch trat. (<i>Olympia</i>, 300-01)',
 ],
 gerädert: [
     '<b>gerädert</b>: be knocked out, feel absolutely whacked'+
@@ -19095,6 +19162,7 @@ glotzen: [
     '<span class="bookTitle"><u>Olympia</u></span>',
     'Er (<i>Fritze</i>) hatte sie (<i>Charly</i>) gleich entdeckt und kam an ihren Tisch.. Sie drückte ihn nur kurz, weil sie wusste, dass er das nicht mehr so mochte. "Was <b>glotzen</b> die (<i>die anderen im Café</i>) denn alle so?", flüsterte er, als er sich zu ihr setzte. "Bist eben ein Paradiesvogel hier. Müsst ihr die Uniformen nicht ausziehen, wenn ihr das Olympische Dorf verlasst?" (<i>Olympia</i>, 147)',
     'Adolf Hitler mochte den besten Platz im Stadion haben,...doch hätte Fritze für kein Geld in der Welt mit ihm tauschen wollen. Nicht nur, weil er beim Hochsprung hautnah dabei war, viel näher als jeder Zuschauer, sondern weil er nun im ganzen Stadion umherlaufen und sich alles anschauen konnte, während der Führer in seiner Loge festsaß und sich von allen <b>anglotzen</b> lassen musste. (<i>Olympia</i>, 187)',
+    '<i>Fritze</i>: Ich brauche ein Messer, schnell!" "Was sind denn das hier für Sitten?", fragte der Steward, an dem er sich vorbeigedrängt hatte. War keiner von denen, die Fritze kannte, überhaupt sah er heute nur fremde Gesichter. Auch den Mann an der Essensausgabe kannte er nicht. Der <b>glotzte</b> nur verständnislos. (<i>Olympia</i>, 301)',
 ],
 //   (<i>Charly</i>)  (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>)  ä  Ä  ö  Ö  ü  Ü   ß  Tür Straße  für über überhaupt  schön  zurück können   würde   <b>     ä  Ä  ö  Ö  ü  Ü   ß     für Tür über überhaupt  schön  zurück können  würde Straße   <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß  <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß      <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
 gluckern: [
@@ -21173,6 +21241,7 @@ Kittel: [
     '"..Noch während des Mittagsmahls ist Morgan plötzlich zusammengebrochen.. Kollege Schmidt.." - Grawitz deutete auf den zweiten Weiß<b>kittel</b> - "..attestierte vor Ort Herzversagen als Todesursache und..." "Danke, Oberführer!", unterbrach Tornow. "Ich denke, es ist nicht nötig, dass Sie sich in Einzelheiten verlieren..." (<i>Olympia</i>, 33)',
     'Kurz darauf öffnete sich die Tür, und Goldstein stand einem grauhaarigen Mann gegenüber. Kein Diener in Livree oder Frack, wie man ihn in solch einem Anwesen erwartet hätte, sondern ein hagerer Mann in einem weißen Labor<b>kittel</b>, der die sechzig schon lange überschritten haben durfte. (<i>Olympia</i>, 129)',
     'Ein Glöckchen klingelte hell, als sie (<i>Charly</i>) den Laden betrat. Hier drinnen war alles dunkel und holzgetäfelt. Bis zur Decke reichende Regale voller Braunglasflaschen, in der Luft Mentholgeruch. Aus einer Tür inmitten der Regalwand kam ein Herr mit grauem Schnurrbart und weißem <b>Kittel</b>, der sie missbilligend anschaute. (<i>Olympia</i>, 263)',
+    'Fritze wollte sich wie immer nach rechts wenden, zum See hinunter, doch etwas versperrte ihm den Weg. Er blieb stehen und verstand zunächst gar nicht, was da vor seiner Nase baumelte. Zwei Hosenbeine, der Saum eines weißen <b>Kittels</b>. Fritzes Blick wanderte nach oben, und er erstarrte. Da hing ein Mensch, das Gesicht blaurot angelaufen, die Zunge quoll aus dem halbgeöffneten Mund. (<i>Olympia</i>, 300)',
 ],
 // (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Gräf</i>) (<i>Fritze</i>) ä Ä ö Ö ü Ü ß Böhm Tür Straße für über überhaupt schön zurück können würde <b> Böhm ä Ä ö Ö ü Ü ß Böhm für Tür über überhaupt schön zurück können würde traße Böhm  (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) Böhm ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>) Böhm    ä  Ä  ö  Ö  ü  Ü   ß <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
 klamm: [
@@ -22121,22 +22190,24 @@ Lache: [
     '<span class="bookTitle"><u>Lunapark</u></span>',
     'Eingetrocknete Bier<b>lachen</b> auf dem Boden ließen die Schuhsohlen bei jedem Schritt kleben. (<i>Lunapark</i>, 35)',
 ],
-'Laub, Laube, Lauben -gang, -kolonie, -pieper': [
+'Laub, Laube; Lauben -gang,-kolonie,-pieper': [
     'das <b>Laub</b>: foliage, leaves'+
     '<br>die <b>Laube</b>,-<b>n</b>: arbor, summer house'+
     '<br>der <b>Laubengang</b>,-<b>gänge</b>: arbor, pergola'+
     '<br>die <b>Laubenkolonie</b>,-<b>n</b>: allotment gardens'+
     '<br>der <b>Laubenpieper</b>,-: allotment gardener'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/Laub"target="target1">Laub</a>'+
-        '&nbsp;&nbsp;<a href="https://www.dwds.de/wb/Laube"target="target2">Laube</a>'+
-        '&nbsp;&nbsp;<a href="https://www.bing.com/search?q=Bilder+von+Laubengang&cvid=50441c3d1b754e43ac2aad0a9c0db213&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOdIBCDYyNDRqMGozqAIIsAIB&FORM=ANAB01&PC=SCOODB"target="target3">Laubengang</a>'+
-        '&nbsp;&nbsp;<a href="https://www.dwds.de/wb/Laubenkolonie"target="target4">Laubenkolonie</a>'+
-        '&nbsp;&nbsp;<a href="https://www.dwds.de/wb/Laubenpieper"target="target5">Laubenpieper</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://en.langenscheidt.com/german-english/laub"target="target6">Laub</a>'+
-        '&nbsp;&nbsp;<a href="https://de.bab.la/woerterbuch/deutsch-englisch/laube"target="target7">Laube</a>'+
-        '&nbsp;&nbsp;<a href="https://www.mydict.io/translation/german-english/laubengang"target="target8">Laubengang</a>'+
-        '&nbsp;&nbsp;<a href="https://de.bab.la/woerterbuch/deutsch-englisch/laubenkolonie"target="target9">Laubenkolonie</a>'+
-        '&nbsp;&nbsp;<a href="https://www.collinsdictionary.com/dictionary/german-english/laubenpieper"target="target10">Laubenpieper</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+    '<a href="https://www.duden.de/rechtschreibung/Laub"target="target1">Laub</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Laube"target="target2">Laube</a>&nbsp;&nbsp;'+
+        '<a href="https://www.bing.com/search?q=Bilder+von+Laubengang&cvid=50441c3d1b754e43ac2aad0a9c0db213&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOdIBCDYyNDRqMGozqAIIsAIB&FORM=ANAB01&PC=SCOODB"target="target3">Laubengang</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Laubenkolonie"target="target4">Laubenkolonie</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Laubenpieper"target="target5">Laubenpieper</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+    '<a href="https://en.langenscheidt.com/german-english/laub"target="target6">Laub</a>&nbsp;&nbsp;'+
+        '<a href="https://de.bab.la/woerterbuch/deutsch-englisch/laube"target="target7">Laube</a>&nbsp;&nbsp;'+
+        '<a href="https://www.mydict.io/translation/german-english/laubengang"target="target8">Laubengang</a>&nbsp;&nbsp;'+
+        '<a href="https://de.bab.la/woerterbuch/deutsch-englisch/laubenkolonie"target="target9">Laubenkolonie</a>&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/laubenpieper"target="target10">Laubenpieper</a>',
     // Der stumme Tod
     '<span class="bookTitle"><u>Der stumme Tod</u></span>',
     '<i>Rath</i>: "Wo bleibt denn Gräf? Der war doch gerade noch auf der Besprechung." "Schon wieder weg", sagte die Sekretärin. "Mit Lange raus zum Grunewald. <b>Laubenkolonien</b> abklappern, soviel ich weiß. Böhm glaubt, dass dieser Krempin sich dort irendwo versteckt." (<i>Der stumme Tod</i>, 201)',
@@ -22171,6 +22242,7 @@ Lache: [
     'Fritze Thormann, der die meisten Jahre seines jungen Lebens auf der Straße und in Waisenhäusern verbracht hatte. Der vor wenigen Jahren noch vor den Berliner Bahnhöfen Passanten angeschnorrt und in aufgebrochenen <b>Laubenpieper</b>hütten (<i>Gartenlauben</i>) geschlafen hatte, um irgendwie über die Runden zu kommen. (<i>Olympia</i>, 18)',
     'Rath stand draußen auf einer Art <b>Laubengang</b>. Im Innenhof hatte das zentrale Speisehaus ebensolche umlaufenden Balkone wie an seiner Front, nur dass sie hier konvex gebogen waren. Sozusagen die nichtöffentliche Kehrseite von Haus Berlin. (<i>Olympia</i>, 59)',
     '"Wenn ich noch etwas für Sie tun kann, Oberkommissar?", sagte er (<i>Pütz</i>), als sie wieder auf dem <b>Laubengang</b> waren. "Danke. Gehen Sie ruhig wieder an Ihre Arbeit." Rath wedelte mit den Papieren. "Ich habe erst mal genug zu tun." (<i>Olympia</i>, 70)',
+    'Die Menschen, die zur finnischen Sauna wollten, kamen von der anderen Seite des kleinen Sees, den man durch das <b>Laub</b> der Bäume glitzern sah. (<i>Olympia</i>, 300)',
 ],
 'Lappen, durch die L. gehen': [
     'der <b>Lappen</b>,-: rag, cloth; note, bill (money); <i>informal (dismissive)</i>: identification paper, card'+
@@ -24373,13 +24445,22 @@ Querschläger: [
     '<br><b>überquellen</b>: overflow'+
     '<br><b>herausquellen</b>: pour/gush out; bulge, protrude'+
     '<br><b>gequollen</b>: swollen'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/quellen_quillt"target="target1">quellen</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/quellen"target="target2">quellen</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.collinsdictionary.com/dictionary/german-english/quellen"target="target3">quellen</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=quellen"target="target4">quellen</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/quellen_quillt"target="target1">quellen</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/quellen"target="target2">quellen</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/quellen"target="target3">quellen</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=quellen"target="target4">quellen</a>',
+    // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     'Auf seinem Schreibtisch fand Rath ein Paket vor. Als er die fremden Aufkleber erkannte, wusste er sofort Bescheid. Es gab nur einen, von dem er Post aus Übersee bekam... Für einen Moment vergaß Rath sogar Charly, als er die Kordel aufschnitt und das Paket öffnete. Zeitungsseiten <b>quollen heraus</b>, englishsprachige Zeitungsseiten. Das Paket war gut gepolstert. (<i>Der nasse Fisch</i>, 195)',
     'Er (<i>Rath</i>) zündete sich noch eine Zigarette an, um wach zu bleiben, der Aschenbecher vor ihm auf dem kleinen Wohnzimmertisch in Gennats Büro <b>quoll</b> bereits <b>über</b>. (<i>Der nasse Fisch</i>, 418)',
+    // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
     'Horst Kaczmarek sah genauso aus (<i>im Obduktionssaal</i>), wie Rath ihn in Erinnerung hatte, vielleicht etwas bleicher. Der Gesischtsausdruck war derselbe wie gestern Morgen, die vor Entsetzen fast aus den Höhlen <b>gequollenen</b> Augen. (<i>Lunapark</i>, 108)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Fritze wollte sich wie immer nach rechts wenden, zum See hinunter, doch etwas versperrte ihm den Weg. Er blieb stehen und verstand zunächst gar nicht, was da vor seiner Nase baumelte. Zwei Hosenbeine, der Saum eines weißen Kittels. Fritzes Blick wanderte nach oben, und er erstarrte. Da hing ein Mensch, das Gesicht blaurot angelaufen, die Zunge <b>quoll</b> aus dem halbgeöffneten Mund. (<i>Olympia</i>, 300)',
 ],
 'quetschen, heraus-, zer-': [
     '<b>quetschen</b>: squeeze, squash, mash'+
@@ -25121,16 +25202,22 @@ Ritze: [
 //  (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Osterberg</i>) ä  Ä  ö  Ö  ü  Ü   ß Böhm Tür Straße  für über überhaupt  schön  zurück können würde <b> Böhm   ä  Ä  ö  Ö  ü  Ü   ß  Böhm   für Tür über überhaupt  schön  zurück können  würde Straße Böhm  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Böhm   ä  Ä  ö  Ö  ü  Ü   ß  <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>) Böhm    ä  Ä  ö  Ö  ü  Ü   ß <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
 röcheln: [
     '<b>röcheln</b>: rattle, breathe stertorously (labored)'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/roecheln"target="target1">röcheln</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/r%C3%B6cheln"target="target2">röcheln</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.collinsdictionary.com/dictionary/german-english/rocheln"target="target3">röcheln</a>&nbsp;&nbsp;<a href="https://en.langenscheidt.com/german-english/roecheln#r%C3%B6cheln"target="target4">röcheln</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/roecheln"target="target1">röcheln</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/r%C3%B6cheln"target="target2">röcheln</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/rocheln"target="target3">röcheln</a>&nbsp;&nbsp;'+
+        '<a href="https://en.langenscheidt.com/german-english/roecheln#r%C3%B6cheln"target="target4">röcheln</a>',
+    // Der stumme Tod
     '<span class="bookTitle"><u>Der stumme Tod</u></span>',
+    '<i>Rath träumt</i>: Rath wollte widersprechen, wollte seinen eigenen Namen nennen, doch er konnte nicht, kein Laut drang aus seiner Kehle, nicht einmal ein heiseres <b>Röcheln</b>, nichts. (<i>Der stumme Tod</i>, 111)',
     'Vorher schon hat er Eiswasser bereitgestellt, das er ihr jetzt gibt. Ihr Schluckreflex setzt ein, sie trinkt und muss sofort husten, für einen Moment befürchtet er, sie kommt schon zu Bewusstsein, doch dann beruhigt sie sich wieder. Ihr Husten ein gurgelndes <b>Röcheln</b>. (<i>Der stumme Tod</i>, 221-22)',
     'Und obwohl sie keine Stimme mehr hat, will sie wieder anfangen zu lachen, es rasselt und <b>röchelt</b> und gurgelt, Speichel sprüht aus ihrem Mund und Blut. (<i>Der stumme Tod</i>, 223)',
+    // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
     'Am Rand der Lichtung sah ich sie stehen, einen hageren Jungen, vielleicht sechzehn, das Mädchen eher jünger.... "Que faites-vous ici?", fragte ich (<i>Roddeck</i>). Bevor einer der beiden antworten konnte, fiel ein Schuß, und auf der Stirn des Jungen prangte ein dunkles Mal.... Und während ich mich noch fragte, wer zum Teufel da geschossen hatte, donnerte ein zweiter Schuß durch die nächtliche Stille.... Das Mädchen war neben dem Jungen zusammengebrochen, <b>röchelte</b> aber noch. Engel trat zu ihr und verpaßte ihr einen Schuß aus nächster Nähe in den Kopf. (<i>Märzgefallene</i>, 168)',
     '"Hier ist keine Menshenseele", sagte er (<i>Huckebein</i>). "Spar dir deine Luft, du wirst sie noch brauchen." Un dann griffen seine Hände um ihren Hals, und Hannah konnte nur noch <b>röcheln</b>. (<i>Märzgefallene</i>, 400)',
-    '<span class="bookTitle"><u>Der stumme Tod</u></span>',
-    '<i>Rath träumt</i>: Rath wollte widersprechen, wollte seinen eigenen Namen nennen, doch er konnte nicht, kein Laut drang aus seiner Kehle, nicht einmal ein heiseres <b>Röcheln</b>, nichts. (<i>Der stumme Tod</i>, 111)',
+    // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
     'Langsam kniete sich der bullige Kerl auf den boden und beugte sich über sein blutüberströmtes Opfer (<i>Schulze</i>), das reglos und <b>röchelnd</b> am Boden lag.... (<i>Lunapark</i>, 11)',
     'Und Leo.. war aus seiner Deckung getreten, den Schläger in der Hand, bereit, Horst Kaczmaek von dem Alten herunterzuprügeln. Doch bevor er nah genug herankommen konnte, griff Katsche sich plötzlich an die Gurgel und stand auf, taumelte hin und her, <b>röchelte</b> und würgte. (<i>Lunapark</i>, 249)',
@@ -25140,10 +25227,15 @@ röcheln: [
     'Er (<i>Gereon</i>) sah ihm hinterher, bis Fritze die Achterbahn verlassen hatte, erst dann war er zurück zu Juretzka. Der immer noch am Boden lag, <b>röchelte</b> und stöhnte. (<i>Lunapark</i>, 538)',
     'Gereon hatte ihn (<i>Fritze</i>) getröstet. Der Kerl da sei ein Gangster, hatte er gesagt, und Fritze habe ihm das Leben gerettet, er stehe jetzt in seiner Schuld. Der Gangster hatte noch <b>geröchelt</b>, als Gereon ihn weggeschickt hatte, die Pistole zurückbringen.  (<i>Lunapark</i>, 541)',
     'Er (<i>Gereon</i>) hatte ihm (<i>Fritze</i>) den Ruhm und die Ehre für seine Taten genommen, aber die schlimmen Träume hatte er ihm nicht genommen. Das <b>Röcheln</b> des Mannes, dem Fritze in die Brust geschossen hatte, die roten Blasen, die beim Atmen aus dessen Mund kamen, dieses schreckliche Pfeifen bei jedem Atemzug, das Fritze seither beim Einschlafen hörte. (<i>Lunapark</i>, 543)',
+    // Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',
     '"Was hast du mit mir gemacht, Larsen?", fragt er (<i>Leutnant von Bülow</i>), seine Stimme klingt brüchig und heiser. "Was hast .. du mit mir gemacht?" Und dann so schnell hast du das noch nie erlebt, setzt die Atmung aus, mit einem Mal; kein Hecheln, kein <b>Röcheln</b> geht dem Exitus voraus. Die Dosis war reichlich bemessen, du musstest auf Nummer sicher gehen. (<i>Marlow</i>, 355)',
     'Er (<i>der Nordpirat</i>) redet weiter, doch du (<i>Marlow</i>) verstehst ihn nicht. Bis du merkst, dass es gar kein Reden ist, das aus seinem Mund kommt, sondern ein <b>Röcheln</b>. Der Druck um deinen Hals lässt nach, die Hände verschwinden, das Gewicht auf deinen Oberarmen ist weg. (<i>Marlow</i>, 520)',
     '(<i>Du, Marlow</i>) Siehst den Nordpiraten vor dir hocken und dich anstarren, beide Hände nun an seinem eigenen Hals. Und hinter ihm steht Kuen-Yao, der irgendetwas in seiner blutigen Faust hält, einen harten, spitzen Gegenstand, mit dem er immer wieder auf den Hals des Nordpiraten einsticht, .. hellrot sprudelt das Blut zwischen den Fingern des Nordpiraten hervor, der keinen Ton mehr hervorbringt außer einem hässlichen Gurgeln und <b>Röcheln</b>. (<i>Marlow</i>, 521)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Fritzes Blick wanderte nach oben, und er erstarrte. Da hing ein Mensch, das Gesicht blaurot angelaufen, die Zunge quoll aus dem halbgeöffneten Mund. Ein Gesicht, zur Fratze entstellt, und dennoch erkannte er, wer es war. Doktor Schmidt, jener Arzt, der ihm so dringlich eingeschärft hatte, über die Todesumstände von Walter Morgan zu schweigen. Der Doktor war nicht tot, er <b>röchelte</b> leise. Fritze reagierte instinktiv, er fasste den Mann bei den Beinen und stemmte ihn nach oben, um den Druck von der Schlinge zu nehmen. Das <b>Röcheln</b> wurde für einen kleinen Moment lauter, es klang schrecklich... (<i>Olympia</i>, 300)',
+    'Der Soldat, der noch ziemlich jung war, aber groß und sehr kräftig, nahm die Knie des Doktors und legte sie auf seine Schultern. Wieder <b>röchelte</b> Doktor Schmidt bei jeder Bewegung. (<i>Olympia</i>, 301)',
 ],
 'roden, Rodung': [
     '<b>roden</b>: uproot, dig up; clear, harvest'+
@@ -28100,9 +28192,13 @@ stibitzen: [
 //   (<i>Charly</i>)  (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>)  ä  Ä  ö  Ö  ü  Ü   ß  Tür Straße  für über überhaupt  schön  zurück können   würde   <b>     ä  Ä  ö  Ö  ü  Ü   ß     für Tür über überhaupt  schön  zurück können  würde Straße   <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß  <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß      <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
 'stieren, an-': [
     '<b>stieren</b>: stare &nbsp;&nbsp;similar: <i>starren</i>'+
-    '<b>anstieren</b>: stare at'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/stieren_glotzen"target="target1">stieren</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/stieren"target="target2">stieren</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://dictionary.cambridge.org/dictionary/german-english/stieren"target="target3">stieren</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=stieren"target="target4">stieren</a>',
+    '<br><b>anstieren</b>: stare at'+
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/stieren_glotzen"target="target1">stieren</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/stieren"target="target2">stieren</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://dictionary.cambridge.org/dictionary/german-english/stieren"target="target3">stieren</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=stieren"target="target4">stieren</a>',
     // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     '(<i>Doktor</i>) Schwartz hatte die Schädeldecke fein rund ausgesägt, um an das Gehirn zu kommen.. Wenigstens hatte er Rath das Geräusch der Knochensäge nicht zugemutet, das hatte er immer am schlimmsten empfunden, viel schlimmer als all das Blut beispielsweise oder der Anblick eines gehäuteten Gesichts, aus dessen Augenhöhlen die Augäpfel wie zwei Glasmurmeln <b>stierten</b>. (<i>Der nasse Fisch</i>, 294)',
@@ -28128,11 +28224,13 @@ stibitzen: [
     '<span class="bookTitle"><u>Marlow</u></span>',
     'Er (<i>Rath</i>) holte die beiden grünen Mappen aus dem aufgerissenen Umschlag. Eigentlich hatte er die beiden Akten nur in den neuen Umschlag legen und den dann zukleben wollen, doch er konnte nicht. Die beiden dunkelgrünen Hefter lagen auf seinem Schoß, und er <b>stierte</b> sie <b>an</b>. Die bettelten doch förmlich darum, aufgeschlagen zu werden. (<i>Marlow</i>, 39-40)',
      // Olympia
+    // Olympia
     '<span class="bookTitle"><u>Olympia</u></span>',
     'Ein lautes Scheppern riss ihn (<i>Fritze</i>) aus seinen Gedanken. An einem Tische musste ein Teller zu Boden gegangen sein. Ein dicker Mann im dunklen Zweireiher.. war aufgestanden. Es sah aus, als wolle er eine Rede halten, doch das tat er nicht. Er stand einfach da und <b>stierte</b> in die Ferne, als könne er dort etwas sehen, was sonst niemand sah. (<i>Olympia</i>, 22-23)',
     'Doch bevor es dazu kam, erbrach sich der Unglückliche in einem großen Schwall quer über den Tisch, über Teller, Gläser, Servietten und die Trainingsanzüge der in seiner Reichweite Sitzenden... Der Dicke schien davon nichts mitzubekommen, immer noch <b>stierte</b> er die Wand <b>an</b>, dann ließ er das Tischtuch los und kippte wie ein gefällter Baum nach vorne auf den besudelten Tisch... (<i>Olympia</i>, 23)',
     '<i>Schröder</i>: "Sag mal, du warst dabei, erzählt man sich?" <i>Fritze</i>: "Was erzählt man sich?" "Na, der dicke Ami. Du hast gesehen, wie er krepiert ist, oder?" Fritze stockte. Schröder <b>stierte</b> ihn neugierig <b>an</b>. (<i>Olympia</i>, 39)',
     'Krause, der Kollege gegenüber, nahm ein Papier aus dem Posteingangskorb und <b>stierte</b> es <b>an</b>, als wolle er es hypnotisieren. (<i>Olympia</i>, 56)',
+    'Der Soldat war weg. Und der Doktor, das sah Fritze auf den ersten Blick, war tot. Die Augen <b>stierten</b> aus ihren Höhlen ins Leere, der leblose Körper schwankte leise im Wind. (<i>Olympia</i>, 302)',
 ],
 Strebe: [
     'die <b>Strebe</b>,-<b>n</b>: brace, strut, joist'+
@@ -29262,10 +29360,18 @@ vermasseln: [
 ],
 vergackeiern: [
     '<b>vergackeiern</b>: pull sb’s leg'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/vergackeiern"target="target1">vergackeiern</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/vergackeiern"target="target2">vergackeiern</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://tureng.com/en/german-english/vergackeiern"target="target3">vergackeiern</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=vergackeiern"target="target4">vergackeiern</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/vergackeiern"target="target1">vergackeiern</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/vergackeiern"target="target2">vergackeiern</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://tureng.com/en/german-english/vergackeiern"target="target3">vergackeiern</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=vergackeiern"target="target4">vergackeiern</a>',
+    // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
     'Dann setzte er (<i>Rath</i>) sich neben den Mann (<i>den Bettler</i>) auf die Stufen und versuchte die Körperausdünstungen zu ignorieren. "Schöner Platz hier, nicht wahr?", sagte er. "Wollen Se mir (<i>mich</i>) <b>vergackeiern</b>?", fragte der Bettler. <i>Rath</i>: "Nichts läge mir ferner. Aber hier kommen doch jeden Tag viele Leute vorbei, oder? Also ein schöner Platz zum Betteln.... Sie sehen aus wie jemand, der hier \'ne ganze Menge mitkriegt." "Also doch: Se wollen mir (<i>mich</i>) <b>vergackeiern</b>!" (<i>Märzgefallene</i>, 473)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    '<i>Fritze</i>: "Ein Messer, verdammt, ich brauche ein Messer! Ein scharfes, da hat sich jemand aufgehängt, unten im Wald, den müssen wir losschneiden, der lebt noch! Und holen Sie einen Arzt!" "Sag mal Junge, willst du mich <b>vergackeiern</b>?" "Seh ich so aus?" "Du meinst das wirklich ernst?" "Ja, verdammt!" (<i>Olympia</i>, 301)',
 ],
 verdruckst: [
     '<b>verdruckst</b>: timid, shy, awkward, inhibited, reserved'+
@@ -30892,6 +30998,7 @@ wimmern: [
     // Olympia
     '<span class="bookTitle"><u>Olympia</u></span>',
     'Viele Türen wurden auf- und wieder abgeschlossen, es ging mal rechts, mal links durch ein Labyrinth von Gängen, dann ein paar Treppen hinab und dann weiter durch düstere Kellergewölbe, und immer wieder waren von irgendwoher Schreie zu hören, hinter irgendeiner Tür ein <b>Wimmern</b>, hinter einer anderen ein lautes Schluchzen, doch seinen (<i>Raths</i>) SS-Begleiter ließ das alles kalt. (<i>Olympia</i>, 114)',
+    'Ihm (<i>Fritze</i>) war im wahrsten Sinne des Wortes zum Heulen zumute, und er wusste nicht einmal warum. Er wusste nur: Ein deutscher Junge weint nicht. Und deswegen weinte Friedrich Thormann nicht. Aber in ihm schrie und heulte und <b>wimmerte</b> es und riss und zerrte an seiner Seele. (<i>Olympia</i>, 299)',
 ],
 //  (<i>Charly</i>)  (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>)  ä  Ä  ö  Ö  ü  Ü   ß  Tür Straße  für über überhaupt  schön  zurück können   würde   <b>     ä  Ä  ö  Ö  ü  Ü   ß     für Tür über überhaupt  schön  zurück können  würde Straße   <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß  <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß      <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
 'Winkel, winkeln, an-': [
@@ -31526,8 +31633,12 @@ zerknirscht: [
 //  (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Gräf</i>) (<i>Fritze</i>) ä Ä ö Ö ü Ü ß Böhm Tür Straße für über überhaupt schön zurück können würde <b> Böhm ä Ä ö Ö ü Ü ß Böhm für Tür über überhaupt schön zurück können würde traße Böhm <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) Böhm ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>) Böhm    ä  Ä  ö  Ö  ü  Ü   ß <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
 zerren: [
     '<b>zerren</b>: drag, pull, jerk, tear'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/zerren"target="target1">zerren</a> &nbsp;<a href="https://www.dwds.de/wb/zerren"target="target2">zerren</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://dictionary.cambridge.org/dictionary/german-english/zerren"target="target3">zerren</a>&nbsp;&nbsp;<a href="https://www.collinsdictionary.com/dictionary/german-english/zerren"target="target4">zerren</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/zerren"target="target1">zerren</a> &nbsp;'+
+        '<a href="https://www.dwds.de/wb/zerren"target="target2">zerren</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://dictionary.cambridge.org/dictionary/german-english/zerren"target="target3">zerren</a>&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/zerren"target="target4">zerren</a>',
     // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     'Und dann das Erwachen aus der dunklen Nacht: Schmerzen, die an den äußersten Enden des Körpers <b>zerrten</b>. (<i>Der nasse Fisch</i>, 10)',
@@ -31556,6 +31667,11 @@ zerren: [
     'Der Gangster (<i>Leo</i>) hatte den Jungen (<i>Fritze</i>), der kein Wort mehr sagte, sondern nur noch angststarr guckte, im Klammergriff gepackt, hielt ihm die Pistole an den Kopf und <b>zerrte</b> ihn hinüber zur Achterbahn. (<i>Lunapark</i>, 531)',
     'Und Juretzka stand mit Fritze, den er im Würgegriff hielt, an der Eingangsrampe zur Achterbahn... Dann aber <b>zerrte</b> der Gangster den Jungen ins Innere des Holzgebirges. (<i>Lunapark</i>, 531)',
     // Marlow
+    '<span class="bookTitle"><u>Marlow</u></span>',
+    'Du (<i>Magnus Larsen</i>) drängst dich an dem Alten, der vergeblich versucht, dich aufzuhalten, vorbei in die Halle. "Sag mir, wo sie ist, Engelke! Bring mich zu ihr!" "Nicht hier, Herr, nicht hier." Engelke <b>zerrt</b> dich am Ärmel wieder aus der Halle, ihr verlasst das Haus. Vor der Tür deutet der Diener mit seiner Laterne quer über den Hof, als wäre es ihm peinlich. (<i>Marlow</i>, 8)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Ihm (<i>Fritze</i>) war im wahrsten Sinne des Wortes zum Heulen zumute, und er wusste nicht einmal warum. Er wusste nur: Ein deutscher Junge weint nicht. Und deswegen weinte Friedrich Thormann nicht. Aber in ihm schrie und heulte und wimmerte es und riss und <b>zerrte</b> an seiner Seele. (<i>Olympia</i>, 299)',
 ],
 zerschunden: [
     '<b>zerschunden</b>: be cut, damaged, wounded'+

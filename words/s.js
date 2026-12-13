@@ -19,6 +19,7 @@ const s = [
 'Schachtel',  // Schachtel:   
 'schade, zu schade, sein',   
 'Schäferstündchen', // Schäferstündchen:
+'schal',  // schal:
 'schälen', // schälen:
 'schallen, Schall',    
 'Schank',  // Schank: 
@@ -255,7 +256,7 @@ const s = [
 'Stich, einen S. versetzen', // duplicated  
 'Stiefel, stiefeln, entgegen-,entlang-,hinüber-,hinunter-,hoch-,los-,vorbei-,zu-',
 'stieren, an-',  
-'stöbern, auf-',  // duplicated as aufstöbern:
+'stöbern, auf-', 
 'stochern',  // stochern:  
 'stöckeln, Stöckelschuh',  
 'stöhnen, auf-',  

@@ -162,7 +162,6 @@ const a = [
 'aufschichten',   // aufschichten: 
 'aufstemmen',  // aufstemmen:
 'aufstieben',    // aufstieben:
-'aufstöbern',  // aufstöbern:  // duplicated as 'stöbern, auf-'
 'auftakeln',     // auftakeln: 
 'auftischen',    // auftischen:  
 'Aufwartung machen',  

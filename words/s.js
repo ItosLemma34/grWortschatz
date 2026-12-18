@@ -147,7 +147,7 @@ const s = [
 'Schrotflinte', // Schrotflinte: 
 'Schrott, schrottreif',   
 'Schrubber, schrubben',    
-'schubsen',  // schubsen:  
+'schubsen, herum-',    
 'schüchtern, ver-',    
 'schummrig',  // schummrig: 
 'Schund',  // Schund: 

@@ -112,7 +112,7 @@ const s = [
 'Schnapsidee',  // Schnapsidee:  
 'schnarchen',  // schnarchen:  
 'schnarren',  // schnarren:  
-'schnattern',  // schnattern: 
+'schnattern, Geschnatter',  // dup
 'schnauben', // schnauben: 
 'schnaufen',  // schnaufen: 
 'Schneid abkaufen',   
@@ -195,8 +195,8 @@ const s = [
 'Sims',  //  Sims: 
 'Sippenhaft', // Sippenhaft: 
 'skandieren', // skandieren:  
-'Socken, auf die S. machen',  // duplicated
-'Sog, saugen, ein-',  // duplicated
+'Socken, auf die S. machen',  // dup
+'Sog, saugen, ein-',  // dup
 'Sore',  // Sore: 
 'soufflieren',  // soufflieren: 
 'Spalier',  // Spalier:  
@@ -254,7 +254,7 @@ const s = [
 'stempeln, s. gehen, Stempel, -kissen', 
 'stibitzen', // stibitzen: 
 'Stich, einen S. versetzen', // duplicated  
-'Stiefel, stiefeln, entgegen-,entlang-,hinüber-,hinunter-,hoch-,los-,vorbei-,zu-',
+'Stiefel, stiefeln entgegen-,entlang-,hinüber-,hinunter-,hoch-,los-,vorbei-,zu-',
 'stieren, an-',  
 'stöbern, auf-', 
 'stochern',  // stochern:  

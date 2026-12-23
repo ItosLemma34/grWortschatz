@@ -27,7 +27,7 @@ const v = [
 'vergaloppieren', // vergaloppieren:  
 'vergeigen', //  vergeigen: 
 'vergewissern', //  vergewissern: 
-'vergönnen, gönnen, Gönner',  //duplicated 
+'vergönnen, gönnen, Gönner',  //dup 
 'ver­grau­len, Vergraulung',  
 'vergreifen', // vergreifen:
 'vergucken',  // vergucken:
@@ -41,12 +41,12 @@ const v = [
 'verhökern',  // verhökern:
 'verhüllen',  // verhüllen: 
 'verhunzen',  // verhunzen: 
-'verkatert, Kater',  //  duplicated 
+'verkatert, Kater',  //  dup 
 'verklemmt',  // verklemmt:
 'verknacken', // verknacken:
 'verkneifen, verkniffen',   
 'verknicken',  // verknicken:
-'verknittern, zerknittern',  // duplicated 
+'verknittern, zerknittern',  // dup 
 'verknoten',  // verknoten: 
 'verkohlen, verkohlt', 
 'verkommen',  // verkommen: 
@@ -68,6 +68,7 @@ const v = [
 'verplempern',  // verplempern: 
 'verpönen, verpönt', 
 'verputzen',  // verputzen: 
+'verquicken, Verquickung',
 'verquirlen', // verquirlen 
 'verrammeln',  // verrammeln:  
 'verrecken',  // verrecken:  
@@ -75,7 +76,7 @@ const v = [
 'verrennen',  // verrennen:  
 'verrucht',  // verrucht:  
 'verrufen', // verrufen:  
-'verrußt, Ruß', // duplicated 
+'verrußt, Ruß', // dup 
 'verrutschen',  // verrutschen:  
 'versacken',  // versacken:
 'versanden',  // versanden:  
@@ -89,11 +90,10 @@ const v = [
 'verscherzen',  // verscherzen:  
 'verscheuchen',  // verscheuchen:
 'verschieben',  // verschieben:   check for other entries
-'verschimmeln, schimmeln, Schimmel', // duplicated
+'verschimmeln, schimmeln, Schimmel', // dup
 'Verschlag',   // Verschlag:
 'verschlampen',  // verschlampen:  
 'verschleißen', // verschleißen:  check for other entries
-//'verschimmeln, schimmeln, Schimmel', // duplicated
 'verschlingen',  // verschlingen:
 'verschmerzen',
 'verschmieren', // verschmieren: 
@@ -110,7 +110,7 @@ const v = [
 'verschwimmen',  // verschwimmen: 
 'versehen',  // versehen: 
 'versehentlich',  // versehentlich:
-'versehren, Unversehrtheit, unversehrt',  // duplicated
+'versehren, Unversehrtheit, unversehrt',  // dup
 'versemmeln',  // versemmeln:
 'versengen',  // versengen:  
 'versetzen',  // versetzen:
@@ -126,11 +126,11 @@ const v = [
 'verstockt' ,  // verstockt:  
 'verstohlen',   // verstohlen: 
 'verstümmeln, Verstümmelung', 
-'Vertäfelung, täfeln, getäfelt',  // duplicated 
+'Vertäfelung, täfeln, getäfelt',  // dup 
 'vertäuen',  // vertäuen: 
 'vertilgen',  // vertilgen: 
 'vertrackt',   // vertrackt:     combine with Vertrackt if found
-'vertreten (sich die Beine)', //  duplicated  
+'vertreten (sich die Beine)', //  dup  
 'Vertretung', // Vertretung: 
 'Vertriebsweg', // Vertriebsweg:  
 'vertrödeln',  // vertrödeln: 
@@ -139,10 +139,10 @@ const v = [
 'verunfallen',  // verunfallen:
 'verunglimpfen',  // verunglimpfen:  
 'verunzieren',  // verunzieren:  
-'verwackeln, wackeln', // duplicated
+'verwackeln, wackeln', // dup
 'Verwahrlosung, verwahrlosen',  
 'verwaisen, verwaist',   
-'verweben, weben', // duplicated
+'verweben, weben', // dup
 'verwegen',  // verwegen:
 'Verweis, verweisen',  
 'verwesen, Verwesung',   
@@ -160,19 +160,19 @@ const v = [
 'vögeln',    // vögeln: 
 'vollsaugen', // vollsaugen:  
 'Vollwaise', // Vollwaise:  
-'von der Fahne gehen', //  duplicated 
+'von der Fahne gehen', //  dup 
 'von der Pike auf',
-'von der Schippe springen',  // duplicated
-'vor die Hunde gehen',  // duplicated 
-'vor Schmutz/Dreck starren, starren, an-', // duplicated
+'von der Schippe springen',  // dup
+'vor die Hunde gehen',  // dup 
+'vor Schmutz/Dreck starren, starren, an-', // dup
 'vorbauen',  // vorbauen:
 'vorführen',  // vorführen:  
 'vorgaukeln',  // vorgaukeln:  
-'Vorgeplänkel, Geplänkel',  // duplicated 
+'Vorgeplänkel, Geplänkel',  // dup 
 'Vorhängeschloss',  // Vorhängeschloss: 
 'vorknöpfen',  // vorknöpfen:    
 'vorliebnehmen',  // vorliebnehmen: 
-'Vornehm/Nobel geht die Welt zugrunde', // duplicated 
+'Vornehm/Nobel geht die Welt zugrunde', // dup 
 'Vorsatz, vorsätzlich, Vorsätzlichkeit', 
 'vorsintflutlich',  // vorsintflutlich: 
 ];

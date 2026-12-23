@@ -83,7 +83,8 @@ const e = [
 'erschauern, schauern',  // dup  
 'erschnuppern, schnuppern', //  dup  
 'erstehen',  // erstehen:  
-'eruieren',  // eruieren: 
+'eruieren',  // eruieren:
+'erweisen',  // erweisen: 
 'erzittern, zittern, zittrig',  // dup 
 'exponieren',    // exponieren:
 ];

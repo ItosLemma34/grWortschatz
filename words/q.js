@@ -5,7 +5,7 @@ const q = [
 'Quast', // Quast: 
 'quellen, über-, heraus-',   
 'quengeln', // quengeln: 
-'Quere (in die Q. kommen)', //  duplicated 
+'Quere (in die Q. kommen)', //  dup 
 'Querschläger',  // Querschläger: 
 'Querschnitt', // Querschnitt: 
 'quetschen, heraus-, zer-', // 

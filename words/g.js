@@ -7,7 +7,7 @@ const g = [
 'Gauner', // Gauner: 
 'Geäst, Ast',  //  dup  
 'Gebälk, Balken', //  dup  
-'Gebell', // Gebell:   duplicate with "bellen" if found
+'Gebell', // Gebell:   dup with "bellen" if found
 'Gebet (ins G. nehmen)',  // dup
 'Gebrüll, brüllen, an-, los-', // dup
 'Gebüsch, Busch',  //  dup 
@@ -68,6 +68,7 @@ const g = [
 'Gesäß',  // Gesäß:
 'Gesause, Gesumme',  // dup
 'geschliffen',  // geschliffen:  
+'Geschnatter, schnattern',  // dup
 'geschniegelt',  // geschniegelt:  
 'Geschreibsel',  // Geschreibsel:  
 'geschunden, Schinder, schinden, Eindruck-', // triplicated
@@ -87,24 +88,25 @@ const g = [
 'Gestell',    // Gestell: 
 'gestiefelt und gespornt', 
 'Gestöber',   // Gestöber: 
-'Gesträuch, Strauch',  // duplicated  
+'Gesträuch, Strauch',  // dup  
 'Gestrüpp',  // Gestrüpp: 
-'Gesumme, Gesause',  // duplicated
+'Gesülze',  // Gesülze:
+'Gesumme, Gesause',  // dup
 'Getümmel',  // Getümmel: 
-'Geturtel, turteln',  // duplicate, if found with turteln
-'Getuschel, tuscheln',  // duplicated
+'Geturtel, turteln',  // dup, if found with turteln
+'Getuschel, tuscheln',  // dup
 'Gewebe',    // Gewebe: 
 'Gewehrkolben',  // Gewehrkolben:  
 'Gewese',    // Gewese:  
-'Gewimmel, wimmeln',  //  duplicated 
-'Gewinde, Bolzen, Gewindebolzen',  // duplicated
+'Gewimmel, wimmeln',  //  dup 
+'Gewinde, Bolzen, Gewindebolzen',  // dup
 'Gewinsel',  // Gewinsel: 
 'Gewirr',    // Gewirr: 
 'Gewölbe',  // Gewölbe: 
 'Gewühl',   // Gewühl: 
-'Gewummer, wummern', //  duplicated   
-'gewunden, winden', //    duplicated 
-'Gezwitscher, zwitschern', //  duplicated  
+'Gewummer, wummern', //  dup   
+'gewunden, winden', //    dup 
+'Gezwitscher, zwitschern', //  dup  
 'Gier, gieren',   // 
 'giften, an-',
 'giggeln',  // giggeln:  

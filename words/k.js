@@ -45,7 +45,8 @@ const k = [
 'Kimme und Korn',   
 'Kinderficker',  // Kinderficker: 
 'Kinkerlitzchen', // Kinkerlitzchen: 
-'Kipplaster',  // Kipplaster: 
+'Kipplaster',  // Kipplaster:
+'kirre',  // kirre: 
 'Kirschen essen',  
 'Kittel',  // Kittel: 
 'kitten, Kitt',  

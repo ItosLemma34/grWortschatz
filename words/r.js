@@ -25,7 +25,7 @@ const r = [
 'Raufbold', // Raufbold:  
 'Rauflust',  // Rauflust: 
 'raunen, Geraune',  // dup
-'raunzen',
+'raunzen, an-',  
 'Raureif', // Raureif: 
 'Rechen',  // Rechen: 
 'recken',  // recken:  

@@ -7,7 +7,7 @@ const j = [
 'johlen',  // johlen: 
 'Joppe',  // Joppe: 
 'jucken',  // jucken: 
-'Jungspund, Spund',  // Duplicated
+'Jungspund, Spund',  // dup
 ];
 
 export default j;   

@@ -164,7 +164,8 @@ const a = [
 'aufstieben',    // aufstieben:
 'auftakeln',     // auftakeln: 
 'auftischen',    // auftischen:  
-'Aufwartung machen',  
+'Aufwartung machen',
+'aufwiegeln',  // aufwiegeln:  
 'aufwiegen',     // aufwiegen: 
 'aufwühlen, aufgewühlt',  
 'Auge (aufs A. drücken)',  // dup 

@@ -15,16 +15,16 @@ const f = [
 'Fatzke', // Fatzke: 
 'fauchen, an-', 
 'Faustpfand',  // Faustpfand:
-'fechten, aus-, Gefecht',  // duplicated 
+'fechten, aus-, Gefecht',  // dup 
 'Feder',  //  Feder: 
 'fegen, auf-',    
 'feilbieten',  // feilbieten:  
-'feilschen, Gefeilsche',  // duplicated
+'feilschen, Gefeilsche',  // dup
 'feist',  // feist:  
 'fesch',  // fesch: 
 'festfressen',  // festfressen: 
-'festzurren, zurren', //  duplicated  
-'Fettnäpfchen (ins F. treten)',  //  duplicated 
+'festzurren, zurren', //  dup  
+'Fettnäpfchen (ins F. treten)',  //  dup 
 'Fetzen, fetzen, zer-',
 'Fichte',  // Fichte: 
 'filzen',  // filzen:  
@@ -37,7 +37,7 @@ const f = [
 'Flachpfeife', // Flachpfeife: 
 'flackern',  // flackern:  
 'flanieren',  // flanieren: 
-'Flappe (eine F. ziehen)', // duplicated 
+'Flappe (eine F. ziehen)', // dup 
 'flapsig, Flapsigkeit',   // 
 'Flaschenzug', // Flaschenzug: 
 'flattern', // flattern: 
@@ -82,7 +82,7 @@ const f = [
 'funzelig',   // funzelig:   
 'Furz',     // Furz: 
 'Fusel', // Fusel:    
-'Fußstapfe, stapfen',  // duplicated 
+'Fußstapfe, stapfen',  // dup 
 'Futter',  // Futter: 
  ];
 

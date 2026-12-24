@@ -1809,8 +1809,12 @@ zimperlich: [
 'branden, auf-': [  
     '<b>branden</b>: surge, break, roar'+
     '<br><b>aufbranden</b>: surge, foam up'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/branden_brausen"target="target1">branden</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/aufbranden"target="target2">aufbranden</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.collinsdictionary.com/dictionary/german-english/branden"target="target3">branden</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=aufbranden&id=verb%3Aaufbranden"target="target4">aufbranden</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/branden_brausen"target="target1">branden</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/aufbranden"target="target2">aufbranden</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/branden"target="target3">branden</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=aufbranden&id=verb%3Aaufbranden"target="target4">aufbranden</a>',
     // Goldstein
  //   '<span class="bookTitle"><u>Goldstein</u></span>',
  //   '   (<i>Goldstein</i>, 000)',	
@@ -1820,6 +1824,7 @@ zimperlich: [
     // Olympia
     '<span class="bookTitle"><u>Olympia</u></span>',  
     'Im ersten Augenblick, er wusste auch nicht, warum, befürchtete Fritze, da läge eine Leiche auf der Aschenbahn. Wieder ein Toter im Olympischen Dorf. Doch dann <b>brandete</b> Applaus <b>auf</b>, die Menschen jubelten. (<i>Olympia</i>, 103)',
+    'Jubel <b>brandete auf</b>, als Hitler sich mit Goebbels und Frick auf der Ehrentribüne blicken ließ, die erhobene Rechte in alle Himmelsrichtungen anwinkelnd. (<i>Olympia</i>, 324)',
 ],
 'einschneien, eingeschneit': [ 
     // schneit ein, schneite ein, ist eingeschneit 
@@ -4693,12 +4698,21 @@ säumig: [
 ],
 rappelvoll: [
     '<b>rappelvoll</b>: jampacked'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/rappelvoll"target="target1">rappelvoll</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/rappelvoll"target="target2">rappelvoll</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://de.bab.la/woerterbuch/deutsch-englisch/rappelvoll"target="target3">rappelvoll</a>&nbsp;&nbsp;<a href="https://context.reverso.net/translation/german-english/rappelvoll"target="target4">rappelvoll</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/rappelvoll"target="target1">rappelvoll</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/rappelvoll"target="target2">rappelvoll</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://de.bab.la/woerterbuch/deutsch-englisch/rappelvoll"target="target3">rappelvoll</a>&nbsp;&nbsp;'+
+        '<a href="https://context.reverso.net/translation/german-english/rappelvoll"target="target4">rappelvoll</a>',
+    // Der stumme Tod
     '<span class="bookTitle"><u>Der stumme Tod</u></span>',
     'Den Alex ohne Aschinger, das hätte Rath sich auch kaum vorstellen können. Das halbe Präsidium aß hier zu Mittag oder trank sein Feierabendbierchen. Wie immer um die Mittagszeit war es <b>rappelvoll</b>. (<i>Der stumme Tod</i>, 202)',
+    // Der Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',
     '<i>Böhm</i>: "..trotzem ist es so ein perfekter Zufall, dass diese Explosion genau diese zwei Menschen trifft, die sowieso ermordet werden sollten, dass ich nicht an einen Zufall glauben kann." <i>Rath</i>: "Und die Wirtin?" "Deren Tod hat man in Kauf genommen. Und den Tod weiterer Unschuldiger. Nur eine Stunde später wäre die Kneipe <b>rappelvoll</b> gewesen." (<i>Marlow</i>, 203)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Das Poststadion war <b>rappelvoll</b>, das hatte sie (<i>Charly</i>) erwartet. Was sie nicht erwartet hatte, war, dass die Ehrentribüne mit Hakenkreuzfahnen geschmückt war. Adolf Hitler weilte heute nicht im Olympiastadion, er hatte es vorgezogen, dem Länderspiel Deutschland gegen Norwegen beizuwohnen, dem Viertelfinale des Olympischen Fußballturniers. (<i>Olympia</i>, 324)',
 ],
 'Scheffel (Licht unter den S.)': [
     'der <b>Scheffel</b>,-: bushel'+
@@ -7255,6 +7269,9 @@ anwinkeln: [
     // Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',
     'Der Schupo salutierte ein letztes Mal und warf dann seinen Arm in die Höhe. "Heil Hiter, Oberkommissar!" Rath <b>winkelte</b> seinen rechten Arm kurz <b>an</b> und drehte sich wortlos um. (<i>Marlow</i>, 38)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Jubel brandete auf, als Hitler sich mit Goebbels und Frick auf der Ehrentribüne blicken ließ, die erhobene Rechte in alle Himmelsrichtungen <b>anwinkelnd</b>. (<i>Olympia</i>, 324)',
 ],
 'bestatten, Bestatter, Bestattung': [
     '<b>bestatten</b>: inter, bury so.'+
@@ -8041,6 +8058,7 @@ vorführen: [
     'Die drei Kameraden sprangen in perfekten Abständen, die treuen Fallschirme öffneten sich automatisch. Ohnsorg wartete ab, bis sich auch Deckers Schirm geöffnet hatte, dann stieß er sich vorschriftsgemäß ab. Er spürte, wie der Mechanismus die Packhülle öffnete und den Verpackungssack löste, der wiederum Schirm und Fangleinen freigab.. Er wartete auf den Ruck, der nun folgen sollte, doch der blieb aus. Anstatt wie sonst ein paar Meter über dem Schirm von Decker zu Boden zu schweben.., <b>raste</b> Leutnant Ohnsorg in die Tiefe, vorbei an Decker, vorbei an Lindner und vorbei an Weber. (<i>Olympia</i>, 243)',
     'Das Bild erinnerte Rath fatal an den letzten Fall, den er für Ernst Gennats Mordinspektion ermittelt hatte. Ein Auto, das frontal gegen eine Mauer <b>gerast</b> war. (<i>Olympia</i>, 289)',
     '"Wir haben den Fahrer erwischt, da bin ich sicher, sauberer Kopfschuss. Doch es hat nichts genützt, der Wagen <b>raste</b> einfach weiter." Drechsler machte eine Pause. Er musste schlucken, bevor er fortfuhr. "Es … es war schrecklich. Es gab einen riesigen Knall, ein Krachen und Splittern, ich konnte nichts tun." (<i>Olympia</i>, 292)',
+    'Charly wollte vor allem guten Fußball sehen, aber mit diesem Ansinnen, so stand es zu befürchten, gehörte sie zu einer Minderheit. Was schon daran zu merken war, dass die Begeisterungsstürme für Hitler deutlich lauter ausfielen als für die deutsche Nationalelf, als die... den <b>Rasen</b> betrat. (<i>Olympia</i>, 324)',
 ],
 // ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß herumärgern    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß  
 // (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Gräf</i>) (<i>Fritze</i>) Büro große führer Führer Tür Straße für über überhaupt überrascht Männer schön zurück können würde Fuß <b>  für Tür über überhaupt schön zurück können würde Straße <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön zurück können würde Straße <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) <b> (<i>Charly</i>) (<i>Gereon</i>)            
@@ -13188,6 +13206,7 @@ Ansinnen: [
     '<span class="bookTitle"><u>Olympia</u></span>',
     '<i>Böhm</i>: ".. Aber so sind die Zeiten nun mal, und wir tun, was wir können, um dagegen anzugehen. Aber mit einem derartigen <b>Ansinnen</b>..", er schüttelte noch einmal den Kopf, ".. da ist es doch nur eine Frage der Zeit, dass er auffliegt. Und damit wir alle." (<i>Olympia</i>, 80)',
     'Sie (<i>Charly</i>) musste an Manfred Oppenberg denken und dessen Ansinnen. Auch der wollte sich arrangieren. Wollte ein normales Leben führen, obwohl die Nazis ihm genau dies verwehrten. (<i>Olympia</i>, 119)',
+    'Charly wollte vor allem guten Fußball sehen, aber mit diesem <b>Ansinnen</b>, so stand es zu befürchten, gehörte sie zu einer Minderheit. Was schon daran zu merken war, dass die Begeisterungsstürme für Hitler deutlich lauter ausfielen als für die deutsche Nationalelf, als die... den Rasen betrat. (<i>Olympia</i>, 324)',
 ],
 ausschwärmen: [
     '<b>ausschwärmen</b>: fan out, deploy, swarm'+
@@ -23885,13 +23904,23 @@ nachhaken: [
     '<i>Charly</i>: "Deine Kollegen in Elstal (<i>die Kriminalwache im Olympischen Dorf</i>) sind also nicht vom LKA? Seltsam.".. "Was weiß ich, wie die ihre Leute zusammenstellen," sagte er (<i>Gereon</i>). "Mein Überstellungsbefehl ist jedenfalls von Nebe unterschrieben.".. Zum Glück tat sich etwas (<i>im Olympiastadion</i>), und Charly <b>hakte</b> nicht weiter <b>nach</b>. (<i>Olympia</i>, 157)',
 ],
 'Nessel (sich in die N. setzen)': [
-    'die <b>Nessel</b>,-<b>n</b>: nettle (botany) <br><b>sich in die Nesseln setzen</b>: get in hot water'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.redensarten-index.de/suche.php?suchbegriff=sich+in+die+Nesseln+setzen&bool=relevanz&gawoe=an&sp0=rart_ou&sp1=rart_varianten_ou"target="target1">sich in die Nesseln setzen</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/sich%20in%20die%20Nesseln%20setzen"target="target2">sich in die Nesseln setzen</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.dict.cc/?s=sich+in+die+Nesseln+setzen"target="target3">sich in die Nesseln setzen</a>&nbsp;&nbsp;<a href="https://de.bab.la/woerterbuch/deutsch-englisch/sich-in-die-nesseln-setzen"target="target4">sich in die Nesseln setzen</a>',
+    'die <b>Nessel</b>,-<b>n</b>: nettle (botany)'+
+    '<br><b>sich in die Nesseln setzen</b>: get in hot water'+
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.redensarten-index.de/suche.php?suchbegriff=sich+in+die+Nesseln+setzen&bool=relevanz&gawoe=an&sp0=rart_ou&sp1=rart_varianten_ou"target="target1">sich in die Nesseln setzen</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/sich%20in%20die%20Nesseln%20setzen"target="target2">sich in die Nesseln setzen</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.dict.cc/?s=sich+in+die+Nesseln+setzen"target="target3">sich in die Nesseln setzen</a>&nbsp;&nbsp;'+
+        '<a href="https://de.bab.la/woerterbuch/deutsch-englisch/sich-in-die-nesseln-setzen"target="target4">sich in die Nesseln setzen</a>',
+    // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
     '<i>Kellermann</i>: "Ich habe noch nie so viele Kommunisten gejagt.... Ich weiß nicht, ob da überhaupt noch welche übrig sind, die Revolution machen können." <i>Charly</i>: "Revolution machen heutzutage ja auch andere. Die nationale Revolution, meine ich." Kellermann wechselte lieber das Thema. Hatte wahrscheinlich Angst, <b>sich in die Nesseln zu setzen</b>. Deutschland war wirklich zu einem Angsthasenland geworden. (<i>Märzgefallene</i>, 288-89)',
+    // Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',
     '"So kann es nicht weitergehen", empörte sich plötzlich einer, und alle schauten ihn an. "Es wird Zeit, dass der Führer der grassierenden Rassenschande endlich Einhalt gebietet!" Rath hörte zustimmendes Murren, mehr nicht. Vielleicht, weil der Stürmerleser seine Forderung mit einer gelinden Kritik an Adolf Hitler verbunden hatte und <b>sich</b> niemand <b>in die Nesseln setzen</b> wollte. (<i>Marlow</i>, 296)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Gräf schüttelte den Kopf. Unwillig, als wolle er den Gedanken nicht akzeptieren. "So eine Geschichte hat uns gerade noch gefehlt, da kann man <b>sich<b> ja nur <b>in die Nesseln setzen<b>." (<i>Marlow</i>, 322)',
 ],
 // (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Gräf</i>) (<i>Fritze</i>) ä Ä ö Ö ü Ü ß Böhm Tür Straße für über überhaupt schön zurück können würde <b> Böhm ä Ä ö Ö ü Ü ß Böhm für Tür über überhaupt schön zurück können würde traße Böhm <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) Böhm ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>) Böhm    ä  Ä  ö  Ö  ü  Ü   ß <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
 niesen: [
@@ -25083,12 +25112,20 @@ Rabe: [
 ],
 Reinfall: [
     'der <b>Reinfall</b>,-<b>fälle</b>: failure, washout, flop'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/Reinfall"target="target1">Reinfall</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/Reinfall"target="target2">Reinfall</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.collinsdictionary.com/dictionary/german-english/reinfall"target="target3">Reinfall</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=Reinfall"target="target4">Reinfall</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/Reinfall"target="target1">Reinfall</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Reinfall"target="target2">Reinfall</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/reinfall"target="target3">Reinfall</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=Reinfall"target="target4">Reinfall</a>',
+    // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     'Vor genau einer Woche war ihr (<i>Charlys</i>) letztes Rendezvous grandios gescheitert. Gestern war sie das erste Mal seit dem abgebrochenen Abend im <i>Moka Efti</i> wieder ausgegangen. Mit Greta... Dass sie bereits die nächste Verabredung eingegangen war, hatte sie Greta nicht verraten... Wahrscheinlich hatte sie sich geschämt, dass sie sich nach dem <b>Reinfall</b> im <i>Efti</i> schon wieder mit einem Mann traf. (<i>Der nasse Fisch</i>, 181)',
     '<i>Gereon</i>: "Alle Inspektionen sollen der Mordinspektion in diesem Fall helfen. War das seine (<i>Böhms</i>) Idee?" <i>Charly</i>: Natürlich nicht. Das kommt von Zörgiebel persönlich. Der will bald Ergebnisse sehen, und da können solche Massenaktionen manchmal helfen. Obwohl der Presseaufruf bislang ein <b>Reinfall</b> war. (<i>Der nasse Fisch</i>, 187)',
     'Der Monokel-Mann setzte sich auf den Barhocker neben ihn (<i>Rath</i>), die Frau einen Platz weiter. Rath bestellte noch einen Americano. Für heute hatte er sich nach dem <b>Reinfall</b> am Sonntag eine andere Taktik überlegt. Und dafür war die Bar der richtige Ausgangspunkt. (<i>Der nasse Fisch</i>, 198)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Gereon drehte sich achselzuckend zu ihr (<i>Charly</i>) um, als müsse er sich für Hitlers Anwesenheit entschuldigen. Sie antwortete mit einem Lächeln, wusste sie doch, dass er ihr eine Freude hatte machen wollen, nach dem <b>Reinfall</b> mit der Eröffnungsfeier. Wenn es eine Sportart gab, mit der man sie auch während der Olympiade ins Stadion locken konnte, dann war es Fußball. (<i>Olympia</i>, 324)',
 ],
 // (<i>Charly</i>) (<i>Gereon</i>) Hündchen rupfen (<i>Rath</i>) (<i>Gräf</i>) (<i>Fritze</i>) ä Ä ö Ö ü Ü ß Böhm Tür Straße für über überhaupt schön zurück können würde <b> Böhm ä Ä ö Ö ü Ü ß Böhm für Tür über überhaupt schön zurück können würde traße Böhm <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) Böhm ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>) Böhm    ä  Ä  ö  Ö  ü  Ü   ß <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
 Rummel: [
@@ -25964,17 +26001,28 @@ Schiefertafel: [
 ],
 Stummel: [
     'der <b>Stummel</b>,-: stub, stump, butt, nub'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/Stummel"target="target1">Stummel</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/Stummel"target="target2">Stummel</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.collinsdictionary.com/dictionary/german-english/stummel"target="target3">Stummel</a> &nbsp;<a href="https://www.verbformen.com/?w=Stummel"target="target4">Stummel</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/Stummel"target="target1">Stummel</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Stummel"target="target2">Stummel</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/stummel"target="target3">Stummel</a> &nbsp;'+
+        '<a href="https://www.verbformen.com/?w=Stummel"target="target4">Stummel</a>',
+    // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     'Rath schnippte etwas Asche von seiner Zigarette... Schließlich schnippte Rath den <b>Stummel</b> seiner abgebrannten Zigarette durch das offene Fenster auf den Fahrdamm. Er öffnete die Tür. (<i>Der nasse Fisch</i>, 473)',
+    // Der stumme Tod
     '<span class="bookTitle"><u>Der stumme Tod</u></span>',
     'Rath warf den Zigaretten<b>stummel</b> aus dem Fenster und ließ den Motor an. (<i>Der stumme Tod</i>, 119)',
+    // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
     'Rath bemerkte den Bleistift<b>stummel</b> hinter Bestmanns linkem Ohr. Hatte der Wirt damit geschlafen? Oder sich den Stift gleich nach dem Aufstehen hinters Ohr geklemmt? (<i>Lunapark</i>, 32)',
     'Beinahe hätte er (<i>Rath</i>) die Zigarette einfach ausgetreten, aber dann fiel ihm ein, dass er keine Spuren hinterlassen durfte. Er drückte den <b>Stummel</b> auf einem Stein aus und warf ihn über die Hecke. (<i>Lunapark</i>, 496)',
+    // Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',
     '<i>Rath zu Henning</i>: "Du meinst: Wenn es Sabotage war, dann hat der den Saboteur gesehen." "Oder sonst etwas, das zu der Explosion geführt hat." "Weil er sich eine Zigarette angesteckt hat." "Witzbold. Aber du wirst lachen: Auch danach haben wir gesucht. Aber keinen Zigaretten<b>stummel</b> gefunden und auch keine Streichhölzer. (<i>Lunapark</i>, 182)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Rath schnippte seinen Zigaretten<b>stummel</b> in die Grünanlagen. Dann stand er auf und schlenderte zu seinem Auto hinüber. (<i>Olympia</i>, 323)',
 ],
 Schank: [
     'der (oder die) <b>Schank</b>,-<b>änke</b>: bar, saloon'+
@@ -26375,6 +26423,7 @@ schnippen: [
     // Olympia
     '<span class="bookTitle"><u>Olympia</u></span>',
     'Er (<i>Rath</i>) <b>schnippte</b> seine Zigarette in den See und schaute zu, wie sie im blassgrünen Wasser versank. (<i>Olympia</i>, 216)',
+    'Rath <b>schnippte</b> seinen Zigarettenstummel in die Grünanlagen. Dann stand er auf und schlenderte zu seinem Auto hinüber. (<i>Olympia</i>, 323)',
 ],
 // (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Gräf</i>) (<i>Fritze</i>) ä Ä ö Ö ü Ü ß Böhm Tür Straße für über überhaupt schön zurück können würde <b> Böhm ä Ä ö Ö ü Ü ß Böhm für Tür über überhaupt schön zurück können würde traße Böhm <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) Böhm ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>) Böhm    ä  Ä  ö  Ö  ü  Ü   ß <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
 'schrammen, entlang-, vorbei-': [  
@@ -27466,6 +27515,7 @@ schlendern: [
     'Owens <b>schlenderte</b> mit einer unglaublich lässigen Eleganz zu den Startlöchern, die er in die Asche gegraben hatte, und ging in Startposition. (<i>Olympia</i>, 104)',
     'Er (<i>Fritze</i>) zog weiter zu den Speerwerferinnen ans andere Ende des Fußballfeldes, weit entfernt von den Hochspringern. Wie die werfen konnte. Und wie die Kampfrichter immer lossprinteten mit ihren Maßbändern. Fritze <b>schlenderte</b> über den Rasen, um etwas näher dran zu sein, die Speere immer respektvoll im Blick. (<i>Olympia</i>, 188)',
     'Kurz darauf tauchten alle drei Medaillengewinnerinnen, auch die Polin, in der Ehrenloge auf, wo der Führer ihnen gratulierte. Fürstner hob seine Kamera und versuchte zu fotografieren. "Mist", fluchte er, "ich bräuchte ein größeres Objektiv." "Machst du viele Fotos?", fragte Fritze ihn, als sie wenig später weiter<b>schenderten</b>.  (<i>Olympia</i>, 191)',
+    'Rath schnippte seinen Zigarettenstummel in die Grünanlagen. Dann stand er auf und <b>schlenderte</b> zu seinem Auto hinüber. (<i>Olympia</i>, 323)',
 ],
 'Schliere, schlieren': [
     'die <b>Schliere</b>,-<b>n</b>: streak, smear'+
@@ -27628,12 +27678,14 @@ schmoren: [
     'der <b>Schmuck</b>,-<b>e</b>: ornament, jewelry, embellishment'+
     '<br><b>schmuck</b>: neat, tidy, smart'+
     '<br><b>schmücken</b>: decorate, embellish, deck sth. out'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/Schmuck"target="target1">Schmuck</a>'+
-        '&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/schmuck"target="target2">schmuck</a>'+
-        '&nbsp;&nbsp;<a href="https://www.dwds.de/wb/schm%C3%BCcken"target="target3">schmücken</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=Schmuck"target="target4">Schmuck</a>'+
-        '&nbsp;&nbsp;<a href="https://en.langenscheidt.com/german-english/schmuck"target="target5">schmuck</a>'+
-        '&nbsp;&nbsp;<a href="https://www.mydict.io/translation/german-english/Schm%C3%BCcken"target="target6">schmücken</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/Schmuck"target="target1">Schmuck</a>&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/schmuck"target="target2">schmuck</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/schm%C3%BCcken"target="target3">schmücken</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=Schmuck"target="target4">Schmuck</a>&nbsp;&nbsp;'+
+        '<a href="https://en.langenscheidt.com/german-english/schmuck"target="target5">schmuck</a>&nbsp;&nbsp;'+
+        '<a href="https://www.mydict.io/translation/german-english/Schm%C3%BCcken"target="target6">schmücken</a>',
     // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
     'Zum zweiten Mal, seit sie den Raum betreten hatte, hob Hannah Singer ihr Gesicht. Immer noch wich sie möglichst allen Blicken aus, ihre Augen schauten zum Boden, zur Wand, zur Decke.... Immer wieder aber kehrten sie zurück zu dem Foto auf dem Tisch, das Bild von dem <b>schmucken</b> Weltkriegssoldaten. (<i>Märzgefallene</i>, 46)',
@@ -27646,6 +27698,7 @@ schmoren: [
     '<span class="bookTitle"><u>Olympia</u></span>',  
     'Jetzt schon, eine Woche vor der Eröffnung, waren nicht nur sämtliche Schaufenster mit den olympischen Ringen <b>geschmückt</b>; sie prangten auch auf den Speisekarten der Restaurants, auf Stadtplänen, Teetassen und Busfahrkarten. Und mindestens jedes zweite Auto war mit Olympiafähnchen und Wimpeln dekoriert. (<i>Olympia</i>, 63)',
     '<i>Gereon zu Fritze</i>: "Ist schön, dich zu sehen. <b>Schmucke</b> Uniform. Kann man ja richtig stolz sein. Im Jugendehrendienst nehmen sie auch nicht jeden." (<i>Olympia</i>, 141)',
+    'Das Poststadion war rappelvoll, das hatte sie (<i>Charly</i>) erwartet. Was sie nicht erwartet hatte, war, dass die Ehrentribüne mit Hakenkreuzfahnen <b>geschmückt</b> war. Adolf Hitler weilte heute nicht im Olympiastadion, er hatte es vorgezogen, dem Länderspiel Deutschland gegen Norwegen beizuwohnen, dem Viertelfinale des Olympischen Fußballturniers. (<i>Olympia</i>, 324)',
 ],
 'Schmunzeln, schmunzeln': [
     'das <b>Schmunzeln</b>: smirk, amused smile'+

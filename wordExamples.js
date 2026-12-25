@@ -25,7 +25,7 @@ export const wordExamples = {
     // Der stumme Tod huschen 290 309 343 357 365 (twice) 538
     // Der stumme Tod   Brei  111
     // 'vergönnen, gönnen, Gönner' duplicated Der stumme Tod 410 487
-    // Olympia gönnen    326  432
+    // Olympia gönnen    432
    // 'Reiz  (<i>Olympia</i>, 160)',
     // Der stumme Tod auswischen 331 
     // Olympia hissen 191
@@ -291,6 +291,23 @@ kredenzen: [ // FINISH
     // Olympia
     '<span class="bookTitle"><u>Olympia</u></span>',  
     '"Mein Gott, wer da alles hätte vergiftet werden können!", entfuhr es Charly. "Wenn er (<i>Walter Morgan</i>) irgendeinem Sportler seine Sauce <b>kredenzt</b> hätte." (<i>Olympia</i>, 310)',
+],
+verzehren: [ 
+    '<b>verzehren</b>: eat, consume, devour'+
+    '<br><b>sich nach jmdm. verzehren</b>: ache, pine, long for so.'+
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/verzehren"target="target1">verzehren</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/verzehren"target="target2">verzehren</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://en.langenscheidt.com/german-english/verzehren"target="target3">verzehren</a>&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/verzehren#google_vignette"target="target4">verzehren</a>',
+    // Der stumme Tod
+    '<span class="bookTitle"><u>Der stumme Tod</u></span>',
+    'Du bist ein begehrenswerter Mann. Weißt du überhaupt, wie sehr mich die Kommilitoninnen beneiden? Ganz zu schweigen von den Krankenschwestern, die <b>sich</b> nach dir <b>verzehren</b>? (<i>Der stumme Tod</i>, 107)',	
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',  
+    'Gereon besorgte eine Bratwurst mit Senf und zwei Flaschen Bier, und sie (<i>Charly und Gereon</i>) stellten sich etwas abseits der Masse, um die in Ruhe zu <b>verzehren</b>. (<i>Olympia</i>, 326)',
+    // verzehren  Olympia  349  371  xx
 ],
 aufwiegeln: [ 
     '<b>aufwiegeln</b>: incite, agitate, stir up (people)'+
@@ -1025,6 +1042,7 @@ gesellen: [
     '"Gleich ist Halbfinale, da trennt sich die Spreu vom Weizen", sagte er (<i>Schröder</i>), nachdem er ein paarmal in seinen Apfel gebissen hatte. "Und <b>wem drückst du da die Daumen</b>..?" <i>Fritze</i>: "Mister Albritton, wem denn sonst? <b>Drückst du deinem Ami nicht die Daumen</b>?" (<i>Olympia</i>, 189)',
     '"Was sind denn deine Leute?" <i>Fürstner</i>: "Die Finnen. Die laufen heute über zehntausend Meter." "Ach", sagte Schröder, "Langstrecke. Da ist für uns doch Gebhardt am Start, oder?" Fürstner nickte. <i>Schröder</i>: "Und, <b>drückst du dem die Daumen</b>?" "Nee." "Wem denn dann?" "Na, meinen Finnen." "Und welchem?" "Egal. Ich wette, einer von denen gewinnt." Fürstner lachte den verdutzten Schröder an und verschwand. (<i>Olympia</i>, 193)',
     'Albritton nahm Anlauf, und Fritze konnte dessen Nervosität förmlich spüren. Er <b>drückte seine Daumen</b>, so fest er konnte, und schloss die Augen, öffnete sie erst in dem Moment, als er den letzten Schritt hörte, mit dem der Anlauf in den Absprung überging. (<i>Olympia</i>, 203)',
+    'Charly konnte sich nicht helfen, die Spieler auf dem Rasen taten ihr zwar leid, den Zuschauern auf den Rängen aber, insbesondere denen in der Ehrentribüne, die sich sonst überhaupt nichts aus Fußball machten, gönnte sie diesen Dämpfer. Und so ertappte sie sich dabei, wie sie insgeheim den Norwegern die <b>Daumen drückte</b>... (<i>Olympia</i>, 325-26)',
     // Olympia Daumen drücken 326 328
 ],
 quäken: [  
@@ -1651,7 +1669,7 @@ Schlafittchen: [
    // '<span class="bookTitle"><u>Olympia</u></span>',  
   //  'Reiz  (<i>Olympia</i>, 160)',
 ],
-'Gönner, gönnen, vergönnen': [  
+'Gönner, gönnen, ver-': [  
     '<b>gönnen</b>: not begrudge so. sth.; wish/allow so. the enjoyment of sth.'+
     '<br><b>sich gönnen</b>: treat/indulge oneself; allow oneself the enjoyment of sth.'+
     '<br>der <b>Gönner</b>,-<b>in</b>; die <b>Gönner</b>, die <b>Gönnerinnen</b>: patron, benefactor, sponsor'+
@@ -1704,7 +1722,8 @@ Schlafittchen: [
     'Angesichts der Umstände im Lager versuchte er (<i>Ehlers</i>), sich möglichst unauffällig zu verhalten. Immerhin hatten sie (<i>die SS</i>) ihm eine Häftlingsuniform <b>gegönnt</b>, doch die war nach wenigen Tagen im Rodungsgelände schon derart durchnässt, verschmutzt und zerschlissen, dass sie aussah, als trage er sie seit Jahren und habe sie nie gewaschen. (<i>Olympia</i>, 270-71)',
     'Er (<i>Rath</i>) ging zurück ins Wohnzimmer und verabschiedete sich von seiner Gastfamilie und seiner Schwiegermutter. Ohne Frühstück. Einen Schluck Kaffee <b>gönnte</b> er <b>sich</b> noch, dann verließ er das Haus und stieg in den Buick, der gleich um die Ecke geparkt war. (<i>Olympia</i>, 288)',
     'Jesse Owens war der ungekrönte König des Olympischen Dorfes. »Ein Negerkönig«, hatte Schröder verächtlich gesagt, der den schwarzen Sportlern ihren Erfolg nicht <b>gönnte</b>. (<i>Olympia</i>, 299)',
-    //     Olympia gönnen      326  432
+    'Charly konnte sich nicht helfen, die Spieler auf dem Rasen taten ihr zwar leid, den Zuschauern auf den Rängen aber, insbesondere denen in der Ehrentribüne, die sich sonst überhaupt nichts aus Fußball machten, <b>gönnte</b> sie diesen Dämpfer. Und so ertappte sie sich dabei, wie sie insgeheim den Norwegern die Daumen drückte... (<i>Olympia</i>, 325-26)',
+    //     Olympia gönnen    432
 ],
 'vergönnen, gönnen, Gönner': [  
     '<b>gönnen</b>: not begrudge so. sth.; wish/allow so. the enjoyment of sth.'+
@@ -8059,6 +8078,8 @@ vorführen: [
     'Das Bild erinnerte Rath fatal an den letzten Fall, den er für Ernst Gennats Mordinspektion ermittelt hatte. Ein Auto, das frontal gegen eine Mauer <b>gerast</b> war. (<i>Olympia</i>, 289)',
     '"Wir haben den Fahrer erwischt, da bin ich sicher, sauberer Kopfschuss. Doch es hat nichts genützt, der Wagen <b>raste</b> einfach weiter." Drechsler machte eine Pause. Er musste schlucken, bevor er fortfuhr. "Es … es war schrecklich. Es gab einen riesigen Knall, ein Krachen und Splittern, ich konnte nichts tun." (<i>Olympia</i>, 292)',
     'Charly wollte vor allem guten Fußball sehen, aber mit diesem Ansinnen, so stand es zu befürchten, gehörte sie zu einer Minderheit. Was schon daran zu merken war, dass die Begeisterungsstürme für Hitler deutlich lauter ausfielen als für die deutsche Nationalelf, als die... den <b>Rasen</b> betrat. (<i>Olympia</i>, 324)',
+    'Aber auch die deutschen Spieler auf dem <b>Rasen</b> hatte der forsche Beginn der Norweger überrumpelt, sie agierten zusehends nervös, einfachste Bälle gingen verloren, sie hatten dem Ansturm der Norweger wenig entgegenzusetzen. (<i>Olympia</i>, 325)',
+    'Charly konnte sich nicht helfen, die Spieler auf dem <b>Rasen</b> taten ihr zwar leid, den Zuschauern auf den Rängen aber, insbesondere denen in der Ehrentribüne, die sich sonst überhaupt nichts aus Fußball machten, gönnte sie diesen Dämpfer. Und so ertappte sie sich dabei, wie sie insgeheim den Norwegern die Daumen drückte... (<i>Olympia</i>, 325-26)',
 ],
 // ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß herumärgern    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß  
 // (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Gräf</i>) (<i>Fritze</i>) Büro große führer Führer Tür Straße für über überhaupt überrascht Männer schön zurück können würde Fuß <b>  für Tür über überhaupt schön zurück können würde Straße <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön zurück können würde Straße <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) <b> (<i>Charly</i>) (<i>Gereon</i>)            
@@ -9515,10 +9536,18 @@ Kanne: [
 ],
 rülpsen: [
     '<b>rülpsen</b>: burb, belch'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/ruelpsen"target="target1">rülpsen</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/r%C3%BClpsen"target="target2">rülpsen</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://dictionary.cambridge.org/dictionary/german-english/rulpsen?q=r%C3%BClpsen"target="target3">rülpsen</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=r%C3%BClpsen&id=verb%3Aru3lpsen"target="target4">rülpsen</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/ruelpsen"target="target1">rülpsen</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/r%C3%BClpsen"target="target2">rülpsen</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://dictionary.cambridge.org/dictionary/german-english/rulpsen?q=r%C3%BClpsen"target="target3">rülpsen</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=r%C3%BClpsen&id=verb%3Aru3lpsen"target="target4">rülpsen</a>',
+    // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
     'Gratuliere, dachte er (<i>Rath</i>), als ihm klar wurde, was er da gerade machte: Du brauchst genau einen halben Tag ohne Frau, um dich wieder wie der allerletzte Junggeselle aufzuführen. Fehlt nur noch die Flasche Bier und dass du am Ende der Mahlzeit <b>rülpst</b>. (<i>Lunapark</i>, 487)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Sie (<i>Gereon und Charly</i>) ließen ihre Bierflaschen aneinanderklirren. Ein Herr mit Parteiabzeichen am Revers, der vorüberkam, bedachte die biertrinkende Frau mit einem demonstrativen Kopfschütteln. Charly wartete, bis er nah genug war, dann <b>rülpste</b> sie laut und wenig damenhaft. Die Empörung im Gesicht des Nazis war mit Worten nicht zu beschreiben. (<i>Olympia</i>, 326)',
 ],
 // ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß herumärgern    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü <b> ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß  
 // (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Gräf</i>) (<i>Fritze</i>) Büro führer Führer Tür Straße für über überhaupt überrascht Männer schön zurück können würde <b>  für Tür über überhaupt schön zurück können würde Straße <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön zurück können würde Straße <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) <b> (<i>Charly</i>) (<i>Gereon</i>)            
@@ -11789,13 +11818,22 @@ Lümmel: [
 // (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Gräf</i>) (<i>Fritze</i>) führer Führer Tür Straße für über überhaupt schön zurück können würde <b>  für Tür über überhaupt schön zurück können würde Straße <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön zurück können würde Straße <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) <b> (<i>Charly</i>) (<i>Gereon</i>)            
 grölen: [
     '<b>grölen</b>: bellow, bawl, howl'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/groelen"target="target1">grölen</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/gr%C3%B6len"target="target2">grölen</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.collinsdictionary.com/dictionary/german-english/grolen"target="target3">grölen</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=gr%C3%B6len"target="target4">grölen</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/groelen"target="target1">grölen</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/gr%C3%B6len"target="target2">grölen</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/grolen"target="target3">grölen</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=gr%C3%B6len"target="target4">grölen</a>',
+    // Der stumme Tod
     '<span class="bookTitle"><u>Der stumme Tod</u></span>',
     'Er (<i>Rath</i>) hatte sie (<i>Kathi</i>) regelrecht wegzerren müssen von der Nervensäge, zurück auf den Dachgarten, wo die Festgesellschaft das Feuerwerk am Nachthimmel über Charlottenburg bestaunte, und in eine dunkle Ecke, in der er sie wieder küsste während um sie herum die Leute lachten und <b>grölten</b> und die Feuerwerksraketen pfiffen und krachten. (<i>Der stumme Tod</i>, 15)',
+    // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
     'Als er (<i>Rath</i>) das Schulgelände betrat, klingelte es zur großen Pause, und er musste sich seinen Weg durch Horden <b>grölender</b> Gymnasiasten bahnen. (<i>Lunapark</i>, 302)',
     'Die SS war kein <b>grölender</b>, saufender Landknechtshaufen wie die SA. Ein Putsch der Schutzstaffel gegen den Führer? Undenkbar. (<i>Lunapark</i>, 469)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Eine Militärkapelle spielte die Nationalhymnen. Nach der deutschen auch wieder das unsägliche Horst-Wessel-Lied. Und alle sangen mit. Charly und Gereon nicht, sie bewegten nicht einmal den Mund. Keiner der Umstehenden, die alle mit<b>grölten</b>, sagte etwas. (<i>OlympiA</i>, 325)',
 ],
 Backfisch: [
     'der <b>Backfisch</b>,-<b>e</b>: battered fish; teenage girl'+
@@ -13328,13 +13366,22 @@ ausschwärmen: [
 // ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß  
 aufscheuchen: [
     '<b>aufscheuchen</b>: startle, shock; rouse, flush (an animal)'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/aufscheuchen"target="target1">aufscheuchen</a> &nbsp;<a href="https://www.dwds.de/wb/aufscheuchen"target="target2">aufscheuchen</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.collinsdictionary.com/dictionary/german-english/aufscheuchen"target="target3">aufscheuchen</a>&nbsp;&nbsp;<a href="https://en.langenscheidt.com/german-english/aufscheuchen"target="target4">aufscheuchen</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/aufscheuchen"target="target1">aufscheuchen</a> &nbsp;'+
+        '<a href="https://www.dwds.de/wb/aufscheuchen"target="target2">aufscheuchen</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/aufscheuchen"target="target3">aufscheuchen</a>&nbsp;&nbsp;'+
+        '<a href="https://en.langenscheidt.com/german-english/aufscheuchen"target="target4">aufscheuchen</a>',
+    // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
     '<i>Rath</i>: "...Und noch nervöser ist er (<i>Roddeck</i>), weil nun, nach dem vermeintlichen Tod des Alberich-Mörders (<i>Engel</i>) der Polizeischutz für ihn wegfällt. Und er sich nun wirklich in Gefahr wähnt, weil er davon ausgeht, dass Benjamin Engel lebt. Und weil er die Wahrscheinlichkeit, dass er ihn - wie beabsichtigt - durch seinen Lügenroman <b>aufgescheucht</b> haben könnte, für ziemlich groß halten dürfte." (<i>Märzgefallene</i>, 503)',
+    // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
     'Rath stellte sich den Tatablauf ungefähr so vor: Leo Juretzka, voller Hass auf Horst Kaczmarek, dem er den Verlust seines rechten Auges verdankte, hatte sich vor Katsches Mietskaserne auf die Lauer gelegt.. Doch dann war ihm etwas dazwischengekommen. Die Kommunisten um Gregor Wolff, die sich an jenem Abend ausgerechnet die Liesenbrücke für ihre Parolenaktion ausgesucht hatten. Kaczmarek musste die Roten mitten in der Arbeit <b>aufgescheucht</b> haben. (<i>Lunapark</i>, 312)',
     'Obwohl es mitten in der Nacht war, hatten seine (<i>Gräfs</i>) Männer schon begonnen, die Nachbarschaft abzuklappern und nach Zeugen zu suchen, welche die Flucht der <b>aufgescheuchten</b> Kommunisten mitbekommen hatten. (<i>Lunapark</i>, 388)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Und so dauerte es auch nicht lange, und es stand 1:0. Die nervöse deutsche Abwehr, die wie ein <b>aufgescheuchter</b> Hühnerhaufen vor ihrem Strafraum herumirrte, hatte einen schweren Deckungsfehler begangen, der Ball kam über drei Stationen zu dem Halblinken, der schon den ersten Torschuss abgegeben hatte, und der ließ Jakob diesmal keine Chance. (<i>Olympia</i>, 325)',
 ],
 abzocken: [
     '<b>abzocken</b>: rip off, fleese, gouge so.'+
@@ -18013,17 +18060,27 @@ Folie: [
 //  (<i>Charly</i>)  (<i>Gereon</i>) (<i>Rath</i>) (i>Hannah</i>)  ä  Ä  ö  Ö  ü  Ü   ß  Tür Straße  für über überhaupt  schön  zurück können   würde   <b>     ä  Ä  ö  Ö  ü  Ü   ß     für Tür über überhaupt  schön  zurück können  würde Straße   <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß  <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß      <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
 forsch: [
     '<b>forsch</b>: feisty, assertive, spirited'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/forsch"target="target1">forsch</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/forsch"target="target2">forsch</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.wordreference.com/deen/forsch"target="target3">forsch</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=forsch"target="target4">forsch</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/forsch"target="target1">forsch</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/forsch"target="target2">forsch</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.wordreference.com/deen/forsch"target="target3">forsch</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=forsch"target="target4">forsch</a>',
+    // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     'Vielleicht sollte er (<i>Böhm</i>) von Gräfs Tatortaufnahmen tatsächlich ein paar Porträtabzüge machen lassen und seine Leute damit noch einmal losschicken, dachte er gerade, als er die tiefe Stimme des Mediziners (<i>Doktor Schwartz</i>) hörte, der <b>forschen</b> Schrittes in den stillen Raum stürzte. (<i>Der nasse Fisch</i>, 82)',
     'Marlow blickte seinen Gast wortlos an. Der Mann hatte einen Trenchcoat überworfen,.. aber darunter trug er nur einen Pyjama.. Der Geruch von Alkohol, Schweiß und Regen breitete sich im Wagen aus. Trotz ihrer Müdigkeit tanzten die Augen ängstlich hin und her. Die Stimme versuchte, die Angst zu überspielen, und klang ein wenig zu <b>forsch</b>. (<i>Der nasse Fisch</i>, 221)',
+    // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
     'Die drei SA-Leute begannen zu tuscheln. Dann zeigte der in der Mitte auf Weiß. "Das ist doch der Isidor", rief er. "Was will der denn noch hier?".... Bevor Weiß irgendetwas entgegnen konnte, war Charly aus der Schlange ausgeschert und hatte sich vor den SA-Männern aufgestellt. "Dieser Herr heißt nicht Isidor, sondern Doktor Bernhard Weiß und ist der beste Polizeibeamte, den Berlin jemals hatte." Rath schaute Weiß an. Dem schien die <b>forsche</b> Art der Kommissaranwärterin zu gefallen. (<i>Märzgefallene</i>, 200)',
     'Dann ging sie (<i>Eva Heinen</i>) vor die Tür, <b>forsch</b> und beherzt, ohne Scheu vor den braunen Uniformen. (<i>Märzgefallene</i>, 457)',
+    // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
     'Die Tür öffnete sich, und vor Gräf stand, immer noch pfeifend, ein nackter blonder Mann mit kantigem Kinn und <b>forschem</b> Blick... "Da bist du ja schon", sagte Conny. (<i>Lunapark</i>, 143)',
     'Die Dachgeschosswohnung hatte kein eigenes Bad, deswegen hatte der neue Mieter eines Tages vor Gräfs Tür gestanden, sich als <i>Herr Kötter von oben</i> vorgestellt und gefragt, ob er ab und zu Gräfs Brause benützen dürfe, selbstverständlich gegen ein gewisses Entgelt. Der <b>forsche</b>, aber dennoch höfliche Ton des Nachbarn hatte Gräf imponiert... (<i>Lunapark</i>, 143)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Aber auch die deutschen Spieler auf dem Rasen hatte der <b>forsche</b> Beginn der Norweger überrumpelt, sie agierten zusehends nervös, einfachste Bälle gingen verloren, sie hatten dem Ansturm der Norweger wenig entgegenzusetzen. (<i>Olympia</i>, 325)',
 ],
 frequentieren: [
     '<b>frequentieren</b>: to frequent'+
@@ -21883,6 +21940,7 @@ klimpern: [
     'Doch bevor es dazu kam, erbrach sich der Unglückliche in einem großen Schwall quer über den Tisch... Der Dicke schien davon nichts mitzubekommen, immer noch stierte er die Wand an, dann ließ er das Tischtuch los und kippte wie ein gefällter Baum nach vorne auf den besudelten Tisch, warf dabei noch ein paar Gläser und Flaschen um und blieb reglos liegen. Noch einmal <b>klirrte</b> es laut, als zwei, drei Gläser über die Tischkante rollten und auf dem Boden zerschellten, dann war es still wie in einer Kirche. (<i>Olympia</i>, 23)',
     'Rath sprang so abrupt auf, dass der Stuhl umkippte, er trat gegen das Tischbein und gegen den Büffetschrank, in dem Teller und Gläser <b>klirrten</b>, trommelte mit seinen Fäusten gegen die Wand, bis die Knöchel schmerzten, und schrie seine ohnmächtige Wut in den leeren Raum. (<i>Olympia</i>, 43)',
     'Das Warten war schlimmer als alles andere, aber schließlich hörte er (<i>Ehlers</i>) es, das vertraute Geräusch. Sie holten ihn. Am Schlüssel<b>klirren</b> kontte er genau erkennen, ob die Schritte, die durch die Dunkelheit hallten, ihm galten oder jemand anderem. (<i>Olympia</i>, 230)',
+    'Sie (<i>Gereon und Charly</i>) ließen ihre Bierflaschen aneinander<b>klirren</b>. Ein Herr mit Parteiabzeichen am Revers, der vorüberkam, bedachte die biertrinkende Frau mit einem demonstrativen Kopfschütteln. Charly wartete, bis er nah genug war, dann rülpste sie laut und wenig damenhaft. Die Empörung im Gesicht des Nazis war mit Worten nicht zu beschreiben. (<i>Olympia</i>, 326)',
 ],
 'Geklirr, klirren, an-': [  
     '<b>klirren</b>: to clink, clang, rattle'+
@@ -21937,6 +21995,7 @@ klimpern: [
     'Doch bevor es dazu kam, erbrach sich der Unglückliche in einem großen Schwall quer über den Tisch... Der Dicke schien davon nichts mitzubekommen, immer noch stierte er die Wand an, dann ließ er das Tischtuch los und kippte wie ein gefällter Baum nach vorne auf den besudelten Tisch, warf dabei noch ein paar Gläser und Flaschen um und blieb reglos liegen. Noch einmal <b>klirrte</b> es laut, als zwei, drei Gläser über die Tischkante rollten und auf dem Boden zerschellten, dann war es still wie in einer Kirche. (<i>Olympia</i>, 23)',
     'Rath sprang so abrupt auf, dass der Stuhl umkippte, er trat gegen das Tischbein und gegen den Büffetschrank, in dem Teller und Gläser <b>klirrten</b>, trommelte mit seinen Fäusten gegen die Wand, bis die Knöchel schmerzten, und schrie seine ohnmächtige Wut in den leeren Raum. (<i>Olympia</i>, 43)',
     'Das Warten war schlimmer als alles andere, aber schließlich hörte er (<i>Ehlers</i>) es, das vertraute Geräusch. Sie holten ihn. Am Schlüssel<b>klirren</b> kontte er genau erkennen, ob die Schritte, die durch die Dunkelheit hallten, ihm galten oder jemand anderem. (<i>Olympia</i>, 230)',
+    'Sie (<i>Gereon und Charly</i>) ließen ihre Bierflaschen aneinander<b>klirren</b>. Ein Herr mit Parteiabzeichen am Revers, der vorüberkam, bedachte die biertrinkende Frau mit einem demonstrativen Kopfschütteln. Charly wartete, bis er nah genug war, dann rülpste sie laut und wenig damenhaft. Die Empörung im Gesicht des Nazis war mit Worten nicht zu beschreiben. (<i>Olympia</i>, 326)',
 ],
 kneten: [
     '<b>kneten</b>: knead, massage, mold, form'+
@@ -25209,18 +25268,27 @@ Rangelei: [
 // (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Gräf</i>) (<i>Fritze</i>) ä Ä ö Ö ü Ü ß Böhm Tür Straße für über überhaupt schön zurück können würde <b> Böhm ä Ä ö Ö ü Ü ß Böhm für Tür über überhaupt schön zurück können würde traße Böhm <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) Böhm ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>) Böhm    ä  Ä  ö  Ö  ü  Ü   ß <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
 Revers: [
     'der (oder das) <b>Revers</b>,-: lapel; back side'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/Revers_Kleidung"target="target1">Revers</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/Revers"target="target2">Revers</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=Revers"target="target3">Revers</a>&nbsp;&nbsp;<a href="https://context.reverso.net/translation/german-english/Revers"target="target4">Revers</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/Revers_Kleidung"target="target1">Revers</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Revers"target="target2">Revers</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=Revers"target="target3">Revers</a>&nbsp;&nbsp;'+
+        '<a href="https://context.reverso.net/translation/german-english/Revers"target="target4">Revers</a>',
+    // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     'Die Haustür öffnete sich, als er (<i>Rath</i>) sie gerade erreicht hatte. Er schaute in ein ebenso überraschtes wie misstrauisches Gesicht. "Suchen Sie irjendwen?" Der Mann war klein und schmächtig. Sein Hut wirkte auf dem hageren Gesicht viel zu groß. Ebenso der gewaltige Schnauzbart. An seinem <b>Revers</b> steckte ein kleiner Stahlhelm. (<i>Der nasse Fisch</i>, 49)',
     '"Und das hier ist Paul Geitner", stellte Wolter schließlich den Zivilisten vor. An Geitners <b>Revers</b> glänzte ein kleiner rot-weißer Metallknopf mit einem schwarzen Hakenkreuz. (<i>Der nasse Fisch</i>, 167)',
-    'Rund ein Dutzend Männer hatte er (<i>Wolter</i>) für die Aktion auf dem Bahnhof ausgewält. Sie trugen keine Uniform, nicht einmal die kleine Stahlhelm-Anstecknadel am <b>Revers</b>. (<i>Der nasse Fisch</i>, 517)',
+    'Rund ein Dutzend Männer hatte er (<rülpsen:i>Wolter</i>) für die Aktion auf dem Bahnhof ausgewält. Sie trugen keine Uniform, nicht einmal die kleine Stahlhelm-Anstecknadel am <b>Revers</b>. (<i>Der nasse Fisch</i>, 517)',
+    // Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',
     '<i>Rath</i>: "Und warum sollte es ein Mann, den Sie nicht kennen, auf Sie abgesehen haben?" "Vielleicht waren das ja Kommunisten", sagte Gebhardt und deutete auf sein <b>Revers</b>, an dem das Parteiabzeichen prangte. (<i>Marlow</i>, 32)',
     'Wenn Siegmund Döring diese Bilder sähe, würde das für seine Frau nichts Gutes bedeuten. Der Mann war, wie die Nadel an seinem <b>Revers</b> zeigte, Parteigenosse. (<i>Marlow</i>, 42)',
     '.. Herbert Reincke nahm sich manchmal eine Arroganz heraus, die durch nichts gerechtfertig war... Bis auf eines: Reincke trug an seinem <b>Revers</b> jene Anstecknadel, die Rath fehlte: das Parteiabzeichen mit dem Hakenkreuz. (<i>Marlow</i>, 74)',
     'Wilhelm Gosda war einer von der eher schlechtgelaunten Sorte. An seinem <b>Revers</b> trug der Hauswart das Parteiabzeichen, doch zum Blockleiter hatte er es dennoch nicht gebracht. (<i>Marlow</i>, 460)',
     'Er (<i>Rath</i>) hatte den Kerl noch nie in seinem Leben gesehen. Ein kleiner Mann, gleichwohl kräftig, in einem Anzug von der Stange, das Parteiabzeichen am <b>Revers</b>. (<i>Marlow</i>, 501)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Sie (<i>Gereon und Charly</i>) ließen ihre Bierflaschen aneinanderklirren. Ein Herr mit Parteiabzeichen am <b>Revers</b>, der vorüberkam, bedachte die biertrinkende Frau mit einem demonstrativen Kopfschütteln. Charly wartete, bis er nah genug war, dann rülpste sie laut und wenig damenhaft. Die Empörung im Gesicht des Nazis war mit Worten nicht zu beschreiben. (<i>Olympia</i>, 326)',
 ],
 recken: [
     '<b>recken</b>: stretch, raise sth.; extend, elongate sth.'+
@@ -25453,10 +25521,11 @@ Räuberpistole: [
     // Olympia
     '<span class="bookTitle"><u>Olympia</u></span>',
     'Schröder senkte seine Stimme und klang nun wie ein Verschwörer. "Wenn ihr mich fragt", <b>raunte</b> er bedeutungsschwanger, "dann ist das kein Zufall." Jetzt hatte er sie. Alle Jungen.. hörten ihm gebannt zu... (<i>Olympia</i>, 75)',
-    'Dave Albritton machte einen ungewohnt nervösen Eindruck. In der Vorrunde hatte er keinen einzigen ungültigen Versuch gehabt, nun aber riss er gleich seinen ersten Sprung über ein Meter achtzig, und ein <b>Raunen</b> ging durch die Menge. (<i>Olympia</i>, 190)',
+    'Dave Albritton machte einenungewohnt nervösen Eindruck. In der Vorrunde hatte er keinen einzigen ungültigen Versuch gehabt, nun aber riss er gleich seinen ersten Sprung über ein Meter achtzig, und ein <b>Raunen</b> ging durch die Menge. (<i>Olympia</i>, 190)',
     '"Vielleicht, Oberkommissar," <b>raunte</b> der Oberleutnant (<i>Wilms</i>) und klang wie ein Verschwörer, "sollten Sie sich die Einheit mal genauer anschauen, die den Leutnant zu uns gesandt hat. So lange gehören die noch nicht zur Wehrmacht." (<i>Olympia</i>, 202)',
     'Rath musste an die Worte von Oberleutnant Wilms denken. <i>So lange gehören die noch nicht zur Luftwaffe</i>. Und nun wusste er auch, worauf Wilms mit seinem verschwörerischen <b>Geraune</b> abzielte: Dass Göring dem Morphium zuneigte, war ein offenes Geheimnis, und für jemanden wie Wilms war es augenscheinlich naheliegend, dass diese Sucht folglich auch in Görings Leibregiment zu finden sein musste. (<i>Olympia</i>, 216)',
     'Plötzlich ging ein <b>Raunen</b> durch die Küche und pflanzte sich fort wie eine Flüsterpost, bis es auch bei Charly angekommen war: "Die Georgi, die Georgi!" "Wer is\'n dette?", fragte Charly. "Die Erste Hausdame", zischte Marie. "Keine Ahnung, was die hier will." Das <b>Geraune</b> verstummte, denn Geinitz kam herein und klatschte in die Hände. "Meine Damen, bitte Aufstellung nehmen. Madame Georgi braucht ersatzweise ein Zimmermädchen." (<i>Olympia</i>, 220)',
+    'Ein <b>Raunen</b> ging durch die Menge. (<i>Olympia</i>, 325)',
 ],
 'Geraune, raunen': [ 
     '<b>raunen</b>: to whisper, murmur'+
@@ -25492,6 +25561,7 @@ Räuberpistole: [
     '"Vielleicht, Oberkommissar," <b>raunte</b> der Oberleutnant (<i>Wilms</i>) und klang wie ein Verschwörer, "sollten Sie sich die Einheit mal genauer anschauen, die den Leutnant zu uns gesandt hat. So lange gehören die noch nicht zur Wehrmacht." (<i>Olympia</i>, 202)',
     'Rath musste an die Worte von Oberleutnant Wilms denken. <i>So lange gehören die noch nicht zur Luftwaffe</i>. Und nun wusste er auch, worauf Wilms mit seinem verschwörerischen <b>Geraune</b> abzielte: Dass Göring dem Morphium zuneigte, war ein offenes Geheimnis, und für jemanden wie Wilms war es augenscheinlich naheliegend, dass diese Sucht folglich auch in Görings Leibregiment zu finden sein musste. (<i>Olympia</i>, 216)',
     'Plötzlich ging ein <b>Raunen</b> durch die Küche und pflanzte sich fort wie eine Flüsterpost, bis es auch bei Charly angekommen war: "Die Georgi, die Georgi!" "Wer is\'n dette?", fragte Charly. "Die Erste Hausdame", zischte Marie. "Keine Ahnung, was die hier will." Das <b>Geraune</b> verstummte, denn Geinitz kam herein und klatschte in die Hände. "Meine Damen, bitte Aufstellung nehmen. Madame Georgi braucht ersatzweise ein Zimmermädchen." (<i>Olympia</i>, 220)',
+    'Ein <b>Raunen</b> ging durch die Menge. (<i>Olympia</i>, 325)',
 ],
 Raureif: [
     'der <b>Raureif</b> (no plural): white frost, hoarfrost, rime'+
@@ -29497,6 +29567,7 @@ unterbuttern: [
     'Tornow lächelte verständnisvoll. Endlich hatte sie das Thema gewechselt. Ihre Gläser waren leer und er winkte dem Kellner nach der Rechnung. Doch Olympia Morgan war sehr gut darin, ihre Gesprächspartner zu <b>überrumpeln</b>. "Sie haben Walter", fragte sie, "wie sagt man? Obduzieren lassen?" (<i>Olympia</i>, 278)',
     '"Was ist eigentlich mit Tornow?", fragte sie (<i>Charly</i>) dann, völlig unvermittelt. Eine Frage aus dem Nichts. Rath fühlte sich <b>überrumpelt</b>. "Wie meinst du das?", fragte er. (<i>Olympia</i>, 281)',
     '"Da sind Sie ja endlich", sagte der Oberstleutnant. "Ja, da sind wir endlich", entgegnete Gräf. "Wenn Sie uns nun bitte mit Fähnrich Drechsler allein lassen würden, Oberstleutnant, damit wir die Befragung beginnen können." Dem Oberstleutnant war anzusehen, dass ihn diese Bitte <b>überrumpelte</b>, er öffnete kurz den Mund, wagte aber dann angesichts Gräfs schwarzer Uniform doch nicht, etwas zu entgegnen. (<i>Olympia</i>, 291)',
+    'Aber auch die deutschen Spieler auf dem Rasen hatte der forsche Beginn der Norweger <b>überrumpelt/b>, sie agierten zusehends nervös, einfachste Bälle gingen verloren, sie hatten dem Ansturm der Norweger wenig entgegenzusetzen. (<i>Olympia</i>, 325)',
 ],
 //  (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Gräf</i>) (<i>Fritze</i>) ä Ä ö Ö ü Ü ß Böhm Tür Straße für über überhaupt schön zurück können würde <b> Böhm ä Ä ö Ö ü Ü ß Böhm für Tür über überhaupt schön zurück können würde traße Böhm <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) Böhm ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße    (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>) Böhm    ä  Ä  ö  Ö  ü  Ü   ß <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
 umpflügen: [

@@ -119,7 +119,7 @@ const g = [
 'glotzen',  // glotzen:
 'gluckern', // gluckern:  
 'goldene Nase (sich verdienen)',
-'Gönner, gönnen, vergönnen',  // dup
+'Gönner, gönnen, ver-', 
 'Gör, Göre',
 'Gosse',  // Gosse:  
 'grämen',  // grämen:

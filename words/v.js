@@ -27,7 +27,7 @@ const v = [
 'vergaloppieren', // vergaloppieren:  
 'vergeigen', //  vergeigen: 
 'vergewissern', //  vergewissern: 
-'vergönnen, gönnen, Gönner',  //dup 
+//'vergönnen, gönnen, Gönner',  //dup 
 'ver­grau­len, Vergraulung',  
 'vergreifen', // vergreifen:
 'vergucken',  // vergucken:
@@ -153,6 +153,7 @@ const v = [
 'verwüsten',  // verwüsten:
 'verzwackt, verzwickt',
 'verzapfen',  // verzapfen:
+'verzehren',  // verzehren:
 'verzerren',  // verzerren:
 'verzieren', // verzieren:  
 'verzückt', // verzückt:  

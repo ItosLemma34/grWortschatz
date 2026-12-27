@@ -1,11 +1,14 @@
 export const wordExamples = {
-// next: 'auf dem Trockenen sitzen', //  dup 
+// next: 'auf den Arm nehmen', //  dup 
 //    ≈  ≈   ≈  FIX 'Geleit, geleiten, hinaus-' ≈  ≈   ≈        
 // Check if all the "auf die Nase binden" captured
 // Entzündung  Der stumme Tod  507 530	
+    // Olympia einweihen  354  453 471  todgeweiht  340 349 366
+    // eingeweiht  Der stumme Tod  388  447  
     // entzünden  Olympia  512
     // Der Stume Tod erweisen  444
     // Der stumme Tod abwiegeln 278
+    // Der stumme Tod 'auf dem Trockenen ...' 327 
 // Der stumme Tod  Pritsche 524
 // Der stumme Tod, holprig 435
 // ätzen  Der stumme Tod 406 
@@ -236,58 +239,17 @@ stemmen: [ // FINISH
     '<span class="bookTitle"><u>Olympia</u></span>',  
     'Fritzes Blick wanderte nach oben, und er erstarrte. Da hing ein Mensch, das Gesicht blaurot angelaufen, die Zunge quoll aus dem halbgeöffneten Mund. Ein Gesicht, zur Fratze entstellt, und dennoch erkannte er, wer es war. Doktor Schmidt, jener Arzt, der ihm so dringlich eingeschärft hatte, über die Todesumstände von Walter Morgan zu schweigen.. Fritze reagierte instinktiv, er fasste den Mann bei den Beinen und <b>stemmte</b> ihn nach oben, um den Druck von der Schlinge zu nehmen. Das Röcheln wurde für einen kleinen Moment lauter, es klang schrecklich, doch Fritze <b>stemmte sich</b> weiter gegen die unerbittliche Schwerkraft, versuchte, des Doktors Füße auf seine Schultern zu stellen. (<i>Olympia</i>, 300)',
     'Einer der Kellner hatte die Leiche hoch<b>gestemmt</b>, ein anderer Fritze das Messer abgenommen, hatte sich bei einem Kollegen auf die Schulter gesetzt und den Strick kurz über der Leiche abgeschnitten. (<i>Olympia</i>, 315)',
-    ],
-'weihen, ein-': [ // FINISH
-    '<b>weihen</b>: '+
-    '<br><b>einweihen</b>: '+
-    '<br>Deutsch:&nbsp;&nbsp;'+
-        '<a href=""target="target1">weihen</a>&nbsp;&nbsp;'+
-        '<a href=""target="target2">einweihen</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;'+
-        '<a href=""target="target3">weihen</a>&nbsp;&nbsp;'+
-        '<a href=""target="target4">einweihen</a>',
-    // Der nasse Fisch
-    '<span class="bookTitle"><u>Der nasse Fisch</u></span>',   
-    '   (<i>Der nasse Fisch</i>, 000)',
-    // Der stumme Tod
-    '<span class="bookTitle"><u>Der stumme Tod</u></span>',
-    '   (<i>Der stumme Tod</i>, 000)',	
-    // Märzgefallene 
-    '<span class="bookTitle"><u>Märzgefallene</u></span>',    
-    '   (<i>Märzgefallene</i>, 000)',
-    // Lunapark
-    '<span class="bookTitle"><u>Lunapark</u></span>',   
-    '   (<i>Lunapark</i>, 000)',	
-    // Marlow
-    '<span class="bookTitle"><u>Marlow</u></span>',  
-    '    (<i>Marlow</i>, 000)',
-    // Olympia
-    '<span class="bookTitle"><u>Olympia</u></span>',  
-    'Gräf behandelte ihn (<i>Rath</i>) im Großen und Ganzen durchaus als gleichwertigen Kollegen; derjenige, der herumgeschubst wurde, war Steinke. Ohne dass sie darüber geredet hatten, herrschte in dieser Frage Einmütigkeit: dass man den inzwischen zum Kommissar beförderten politisch überkorrekten, aber kriminalistisch unfähigen Kommissar Steinke besser mit subalternen Aufgaben betraute, als ihn in den Kern der Ermittlungen <b>einzuweihen</b>. (<i>Olympia</i>, 303)',
 ],
-kredenzen: [ // FINISH
-    '<b>kredenzen</b>: '+
+'kredenzen, Kredenz': [ 
+    '<b>kredenzen</b>: offer, present'+
+    '<br>jmdm. etwas <b>kredenzen</b>: serve so. sth.'+
+    '<br>die <b>Kredenz</b>,-<b>en</b>: buffet, sideboard, credenza'+
     '<br>Deutsch:&nbsp;&nbsp;'+
-        '<a href=""target="target1">kredenzen</a>&nbsp;&nbsp;'+
-        '<a href=""target="target2">kredenzen</a>'+
+        '<a href="https://www.dwds.de/wb/kredenzen"target="target1">kredenzen</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Kredenz"target="target2">Kredenz</a>'+
     '<br>English:&nbsp;&nbsp;&nbsp;'+
-        '<a href=""target="target3">kredenzen</a>&nbsp;&nbsp;'+
-        '<a href=""target="target4">kredenzen</a>',
-    // Der nasse Fisch
-    '<span class="bookTitle"><u>Der nasse Fisch</u></span>',   
-    '   (<i>Der nasse Fisch</i>, 000)',
-    // Der stumme Tod
-    '<span class="bookTitle"><u>Der stumme Tod</u></span>',
-    '   (<i>Der stumme Tod</i>, 000)',	
-    // Märzgefallene 
-    '<span class="bookTitle"><u>Märzgefallene</u></span>',    
-    '   (<i>Märzgefallene</i>, 000)',
-    // Lunapark
-    '<span class="bookTitle"><u>Lunapark</u></span>',   
-    '   (<i>Lunapark</i>, 000)',	
-    // Marlow
-    '<span class="bookTitle"><u>Marlow</u></span>',  
-    '    (<i>Marlow</i>, 000)',
+        '<a href="https://www.verbformen.com/?w=kredenzen&id=verb%3Akredenzen"target="target3">kredenzen</a>&nbsp;&nbsp;'+
+        '<a href="https://de.bab.la/woerterbuch/deutsch-englisch/kredenz"target="target4">Kredenz</a>',
     // Olympia
     '<span class="bookTitle"><u>Olympia</u></span>',  
     '"Mein Gott, wer da alles hätte vergiftet werden können!", entfuhr es Charly. "Wenn er (<i>Walter Morgan</i>) irgendeinem Sportler seine Sauce <b>kredenzt</b> hätte." (<i>Olympia</i>, 310)',
@@ -307,7 +269,7 @@ verzehren: [
     // Olympia
     '<span class="bookTitle"><u>Olympia</u></span>',  
     'Gereon besorgte eine Bratwurst mit Senf und zwei Flaschen Bier, und sie (<i>Charly und Gereon</i>) stellten sich etwas abseits der Masse, um die in Ruhe zu <b>verzehren</b>. (<i>Olympia</i>, 326)',
-    // verzehren  Olympia  349  371  xx
+    // verzehren  Olympia  349  371 
 ],
 aufwiegeln: [ 
     '<b>aufwiegeln</b>: incite, agitate, stir up (people)'+
@@ -624,6 +586,7 @@ auskugeln: [
     '<i>Fritze</i>: "Ihr wollt da <i>auch</i> rauchen?" <i>Schröder</i>: "Und wenn schon." "Das ist verboten, Mensch." "Na und? Rönnberg ist ooch dabei, dein Freund Maxe ist dabei, alle sind dabei. Und du willst <b>dir drücken</b>?" Fritze gingen die Argumente aus. "Ne", sagte er. "Natürlich nicht." (<i>Olympia</i>, 88)',
     '"Hey, Junge", sagte Rath, "warte mal!" Der Schlaks blieb stehen und guckte wie ertappt. "Du bist vom Jugendehrendienst, oder?" "Jawohl, Oberkommissar", klang es schuldbewusst. "Müsstest du nicht eigentlich längst im Bett sein?" Der Junge <b>druckste herum</b> und sagte nichts. (<i>Olympia</i>, 135)',
     'Als er einmal angefangen hatte, war es, als habe jemand einen Damm gebrochen. Fritze erzählte. Er erzählte alles, was er gesehen hatte. Es tat gut, endlich nicht mehr <b>herumdrucksen</b> zu müssen und nichts auszulassen. (<i>Olympia</i>, 142)',
+    'Er (<i>Fritze</i>) half Frau Rademann sogar beim Abtrocknen, wovor Atze und Jürgen <b>sich</b> immer <b>drückten</b>. (<i>Olympia</i>, 330)',
 ],
 'herumdrücken, drücken, herumdrucksen, drucksen': [  
     '<b>herumdrücken</b>: loiter, hang around'+
@@ -678,6 +641,7 @@ auskugeln: [
     '<i>Fritze</i>: "Ihr wollt da <i>auch</i> rauchen?" <i>Schröder</i>: "Und wenn schon." "Das ist verboten, Mensch." "Na und? Rönnberg ist ooch dabei, dein Freund Maxe ist dabei, alle sind dabei. Und du willst <b>dir drücken</b>?" Fritze gingen die Argumente aus. "Ne", sagte er. "Natürlich nicht." (<i>Olympia</i>, 88)',
     '"Hey, Junge", sagte Rath, "warte mal!" Der Schlaks blieb stehen und guckte wie ertappt. "Du bist vom Jugendehrendienst, oder?" "Jawohl, Oberkommissar", klang es schuldbewusst. "Müsstest du nicht eigentlich längst im Bett sein?" Der Junge <b>druckste herum</b> und sagte nichts. (<i>Olympia</i>, 135)',
     'Als er einmal angefangen hatte, war es, als habe jemand einen Damm gebrochen. Fritze erzählte. Er erzählte alles, was er gesehen hatte. Es tat gut, endlich nicht mehr <b>herumdrucksen</b> zu müssen und nichts auszulassen. (<i>Olympia</i>, 142)',
+    'Er (<i>Fritze</i>) half Frau Rademann sogar beim Abtrocknen, wovor Atze und Jürgen <b>sich</b> immer <b>drückten</b>. (<i>Olympia</i>, 330)',
 ],
 'an der Nase herumführen': [  
     'jmdn. <b>an der Nase herumführen</b>: deceive, trick, fool so., string so. along'+
@@ -6565,62 +6529,142 @@ Beteuerung: [
     'Also war er (<i>Marlow</i>) zurückgekehrt (<i>von Amerika</i>) vor einem Jahr, gerade rechtzeitig, um Hermann Lapke, seinen alten Widersacher, den Chef der Nordpiraten, daran zu hindern, die totale Kontrolle über die Berliner Unterwelt zu übernehmen. Denn die gab es, allen gegenteiligen <b>Beteuerungen</b> zum Trotz, natürlich immer noch, auch wenn es keine Ringvereine mehr gab. (<i>Marlow</i>, 77-78)',
 ],
 'todgeweiht, weihen, ein-': [
-    '<b>weihen</b>: dedicate, sanctify, hallow'+
+    '<b>weihen</b>: sanctify, dedicate, consecrate, ordain'+
+    '<br><b>einweihen</b>: dedicate, inaugurate, induct'+
     '<br><b>jmdn. einweihen in</b>: inform about, let so. in on a secret'+
-    '<br><b>geweiht</b>: holy; doomed'+
-    '<br>dem <b>todgeweiht, Tode geweiht</b>: doomed'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/weihen"target="target1">weihen</a>'+
+    '<br><b>geweiht</b>: holy'+
+    '<br><b>todgeweiht, Tode geweiht</b>: doomed'+
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/weihen"target="target1">weihen</a>'+
         '&nbsp;&nbsp;<a href="https://www.dwds.de/wb/einweihen"target="target2">einweihen</a>'+
         '&nbsp;&nbsp;<a href="https://www.dwds.de/wb/todgeweiht"target="target3">todgeweiht</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.wordreference.com/deen/weihen"target="target4">weihen</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.wordreference.com/deen/weihen"target="target4">weihen</a>'+
         '&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=einweihen&id=verb%3Aeinweihen"target="target5">einweihen</a>'+
         '&nbsp;&nbsp;<a href="https://www.collinsdictionary.com/dictionary/german-english/todgeweiht"target="target6">todgeweiht</a>',
+    // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
+    'Nachdem die Pornographie in den vergangenen Jahren stark angewachsen war,.. hatte auch der Bodensatz der Berliner Filmindustrie die Verdienstmöglichkeiten erkannt, die so genannte Aufklärungsfilme boten. In Hinterzimmern und illegalen Nachtlokalen wurden sie den <b>Eingeweihten</b> gezeigt. (<i>Der nasse Fisch</i>, 31)',
     '(<i>Seegers zu Rath</i>): ".. Leute unseres Vertrauens in der Polizei kann man <b>einweihen</b>, doch die Politische Polizei als Apparat wird niemals etwas von dieser Angelegenheit erfahren..."  (<i>Der nasse Fisch</i>, 171)',
+    'Immer wieder, auch jetzt,.. drängte sich der Gedanke in seinen (<i>Raths</i>) Kopf, das Ganze könne eine Falle sein. Warum hatte Gennat ausgerechnet ihn zu diesem Toten geschickt? Lag das wirklich nur am Personalengpass in der Inspektion A? Oder wussten alle längst Bescheid, waren <b>eingeweiht</b> und warteten nur darauf, dass er einen Fehler machte? (<i>Der nasse Fisch</i>, 288)',
     'Rath glaubte nicht, dass der Mann (<i>Wolter</i>) seine Emmi in alle Geheimnisse <b>einweihte</b>, und in solche schon gar nicht. (<i>Der nasse Fisch</i>, 378)',
+    '"Eines verstehe ich nicht, Herr Marlow", meinte Rath nachdenklich. "Sie sollten das Gold für Kardakow in Bargeld verwandeln, wenn ich richtig informiert bin. Warum stochern Sie dann genauso im Nebel wie alle anderen?" "Niemand ist in alles <b>eingeweiht</b>. Wie der Schmuggel funktionieren sollte, wussten nur Kardakow und die Gräfin." (<i>Der nasse Fisch</i>, 462)',
+    '<i>Swetlana Gräfin Sorokina</i>: "Als der Krieg begann, hatte mein Vater schon große Vermögenswerte in Gold angelegt. Und als die Bolschewisten putschten, ließ er das Gold einschmelzen. Dann wurde eine ganze Reihe Kesselwagen gebaut, von denen nur wenige <b>Eingeweihte</b> wussten, wie wertvoll sie waren." (<i>Der nasse Fisch</i>, 535)',
+    '<i>Rath</i>: Dann ist das Gold also schon seit Jahren in Deutschland?" <i>Sorokina</i>: "Nein. Im Bürgerkrieg war ein normaler Handel nicht möglich.. Es dauerte fast zehn Jahre, bis die Waggons endlich die Grenze passieren konnten.." "Käufer waren die <i>Vereinigten Ölmühlen Insterburg</i>?" "Die gehören einem guten Freund. Der war <b>eingeweiht</b>." (<i>Der stumme Tod</i>, 535)',	
+    // Der stumme Tod
+    '<span class="bookTitle"><u>Der stumme Tod</u></span>',
+    '<i>Oppenberg</i>: "Die Dreharbeiten verzögern, das ist doch keine Sabotage." <i>Rath</i>: "Wie nennen Sie es denn sonst, wenn Sie einen zentnerschweren Scheinwerfer auf eine teure Tonfilmkamera krachen lassen?" Oppenberg schaute überrascht. "Das hatte er vor?" "Tun Sie nicht so scheinheilig! Sie waren doch <b>eingeweiht</b>, er war in Ihrem Auftrag bei Bellmann!" (<i>Der stumme Tod</i>, 145)',
+    // eingeweiht  Der stumme Tod  388  447 
+    // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
-    '(<i>Rath</i>): "Aber am Sonntag wird gewählt!".. "Eben." Zientek zwinkerte, als <b>weihe</b> er Rath in ein Geheimnis <b>ein</b>. (<i>Märzgefallene</i>, 186)',
-    '(<i>Rath</i>): "Aber Sie hatten einen Plan." Thelen nickte. "Für den mussten wir allerdings seine (<i>Engels</i>) Frau <b>einweihen</b>." (<i>Märzgefallene</i>, 519)',
+    '(<i>Rath</i>): "Aber am Sonntag wird gewählt!" Außerdem war das sein Geburtstag, aber das wollte Rath dem Kriminalsekretär nicht auch noch auf die Nase binden. "Eben." Zientek zwinkerte, als <b>weihe</b> er Rath in ein Geheimnis <b>ein</b>. (<i>Märzgefallene</i>, 186)',
+    '<i>Eva Heinen</i>: "Ich weiß nicht, wie er (<i>Benjamin Engel</i>) im Krieg war, dort wird er wohl so kaltblütig gewesen sein, wie man es eben sein muss als Hauptmann der Reserve." <i>Rath</i>: "Ich meine im Sinne von skrupellos. Mitleidlos." Wieder zog sich ihre Stirn in Falten. "Herr Kommissar, ich verstehe nicht, was Sie mit Ihren Fragen bezwecken. <b>Weihen</b> Sie mich <b>ein</b>, dann fällt es mir vielleicht auch leichter zu antworten." (<i>Märzgefallene</i>, 286)',
+    'Nun hatte er (<i>Rath</i>) Adenauers Werk (<i>eine Autobahn</i>) – oder eigentlich das von Hunderten arbeitslosen Männern, die hier mit Hacke und Schaufel angerückt waren – mit einem halben Jahr Verspätung doch noch <b>eingeweiht</b>. Es machte Spaß, den Buick mal wieder auszufahren, das hatte er zuletzt in Berlin auf der Avus (<i>Automobil-Verkehrs- und Übungsstraße</i>) tun können. (<i>Märzgefallene</i>, 297)',
+    '<i>Eva Heinen</i>: "Benjamin hat diese Sprengfalle überlebt, ja. Aber eigentlich war es nur ein Aufschub... Zehn Jahre hat der Granatsplitter gebraucht, bis er den Weg zu seinem Herzen gefunden hatte." "Daran ist er gestorben?" Rath konnte seine Überraschung nicht verbergen. "Wussten Sie, dass er dem Tode <b>geweiht</b> war? Haben Sie Ihre Kinder deswegen in dem Glauben gelassen, ihr Vater sei gefallen?" (<i>Märzgefallene</i>, 453)',
+    '<i>Thelen zu Rath</i>: "Er (<i>Benjamin Engel</i>) wollte nicht, dass sie ihn so sehen, dass irgend jemand ihn so sieht. Außerdem war er <b>dem Tode geweiht</b>." (<i>Märzgefallene</i>, 518)',
+    '<i>Rath</i>: "Aber Sie hatten einen Plan." Thelen nickte. "Für den mussten wir allerdings seine Frau <b>einweihen</b>." "Da erst hat sie erfahren, dass ihr Mann lebt..." (<i>Märzgefallene</i>, 519)',
+    // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
     '(<i>Helmut Reinhold zu Charly</i>): ".. Ich war Sozialdemokrat. Meinen Sie, so einen <b>weihen</b> die Kommunisten in ihre Widerstandspläne <b>ein</b>?..." (<i>Lunapark</i>, 103)',
     'Und dann berichtete sie (<i>Charly</i>) Guido von Gereons Erkenntnissen... "Nordpiraten?", sagte er. "Das erhöht unsere Chancen beträchtlich. Und die Polizei ist auf unserer Seite?" "Gereon ist es. Er will den Buddha - also: Kriminaldirektor Gennat - heute <b>einweihen</b>." (<i>Lunapark</i>, 209)',
+    '<i>Marlow zu Rath</i>: "Was meinen Sie, woher Lapke wusste, dass in der Antonstraße eine neue Anwaltskanzlei <b>eingeweiht</b> wird? (<i>Lunapark</i>, 240)',
     'Rath mochte die Registratur nicht. Das Gedächtnis des Polizeipräsidiums war in dunklen, fensterlosen Räumen untergebracht, in der stickigen Luft hing der Mief von Aktenstraub und Spinnweben. Normalerweise schickte er die Voss hier herunter... Doch diesmal durfte er niemanden <b>einweihen</b>. Also war er selbst in die Katakomben hinabgestiegen. (<i>Lunapark</i>, 261)',
+    'Sie (<i>Else Lamprecht</i>) wollte ihn (<i>Karl Reinhold</i>) überreden. Wollte ihm mitteilen, dass seine Schwester draußen in einem Café säße, dass Alex bereit wäre, alles für ein Wiedersehen zu tun, und hoffte, seine Sturheit auf diese Weise zu durchbrechen. Ob das funktionieren würde, stand in den Sternen. Deswegen hatte Charly Alex auch nicht <b>eingeweiht</b>. Um sie nicht zu enttäuschen. (<i>Lunapark</i>, 319)',
+    'In den seltensten Fällen hatte der Kommissar (<i>Rath</i>) ihn (<i>Gräf</i>) in seine Eskapaden <b>eingeweiht</b>. Wenn überhaupt, dann erst im Nachhinein, wenn sie sich auf ein Bier im Nassen Dreieck getroffen hatten. (<i>Lunapark</i>, 387)',
+    '"Ich war nie in Moskau", sagte er (<i>Walter Spindler</i>) dann. <i>Rath</i>: "Wie? Aber..." "Das hat die Stapo geglaubt, und wir haben sie in diesem Glauben gelassen." "Wer ist wir?" Spindler schwieg. "Ihre Frau war also <b>eingeweiht</b>?" (<i>Lunapark</i>, 423)',
+    'Sie (<i>Frau Spindler</i>) schaute ihn (<i>Rath</i>) überrascht an. Dass es heutzutage noch Polizisten gab, die gegen die SA vorgingen, schien sie kaum glauben zu können. "Frau Spindler, ich habe mit Ihrem Mann gesprochen." Ihre Augen wurden größer. Offensichtlich hatte Lichtenberg sie noch nicht <b>eingeweiht</b>. (<i>Lunapark</i>, 436-37)',
+    'Freitagabend. Charly saß in der Straßenbahn und fragte sich, ob sie an alles gedacht hatte. Mit Guido gesprochen und den Sonnabend freigenommen. Mit Greta gesprochen und sie <b>eingeweiht</b>. (<i>Lunapark</i>, 455)',
+    'Jetzt wusste er (<i>Fritze</i>), warum Gereon so geheimnisvoll getan hatte. Als Polizist war er natürlich <b>eingeweiht</b> in die Säuberungsaktion. Und natürlich hatte er weder Charly noch ihm etwas verraten können. Aber vielleicht würde er im Nachhinein davon erzählen dürfen. Fritze war sehr gespannt, er interessierte sich für solche Dinge. (<i>Lunapark</i>, 513)',
+    // Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',
     '<i>Doktor Reincke</i>: "Mehr als zwei, drei Wochen hätte er (<i>Otto Lehmann</i>) ohnehin nicht mehr gehabt. Höchstens. Und die Schmerzen sind am Ende unerträglich. <b>Todgeweiht</b> war er sowieso." (<i>Marlow</i>, 76)',
     'Laut Gerichtsmedizin.. war die Erklärung für den Tod des Strafgefangenen Anton Bruck.. ein ganz natürlicher. Bei der Obduktion hatte Doktor Schwartz ein Glioblastom im Endstadium entdeckt, einen Hirntumor... Dieser Tumor diente Schwartz auch als Erklärung für einen anderen Zwischenfall in Moabit, in den Bruck verwickelt war. Wenige Tage zuvor nämlich hatte der <b>Todgeweihte</b>.. einen anderen, ihm völlig unbekannten Stafgefangenen - Adolf Winkler, einen Ringbruder - angegriffen und beinahe zu Tode gewürgt. (<i>Marlow</i>, 86)',
+    'Die Leibwache blieb außer Hörweite stehen, während der Reichsminister herantrat. Auch sein eigener Leibwächter hielt sich ein wenig abseits. Obwohl er in fast alles <b>eingeweiht</b> war. Doch das musste Göring nicht wissen, der Dicke war misstrauisch. (<i>Marlow</i>, 177)',
     'Er (<i>Gereon</i>) machte sich Sorgen um sie (<i>Charly</i>). Fragte sich, ob der Auftraggeber, der für den Tod von Charlys Vater und so vieler anderer verantwortlich war, auch Brunner hatte töten lassen. Diesmal erfolgrich und von einem <b>todgeweihten</b> Taxifahrer. (<i>Marlow</i>, 225-26)',
+    '<i>Marlow</i>: "Wie ich schon sagte: Der Venuskeller ist nicht mein Etablissement. Solche Dinge besprechen Sie besser mit Herrn Sebald." <i>Sowa</i>: "Ach, kommen Sie! Bei solch einer Operation ist es ratsam, die Zahl der <b>Eingeweihten</b> möglichst klein zu halten. Erzählen Sie mir nicht, dass Sie keine Befehlsgewalt über diesen Sebald haben, Gruppenführer!" (<i>Marlow</i>, 243)',
+    'Und dass dieser Nichtarier mehr war als nur ein Leibwächter und Chauffeur, das hatten sie schnell mitbekommen; dass Kuen-Yao sozusagen Marlows rechte Hand war, in alle Geschäfte <b>eingeweiht</b> und bereit, jederzeit alles dafür zu tun, was nötig war. (<i>Marlow</i>, 244)',
+    'Hatte Brunner auch Instruktionen für den Fall seines Todes gegeben? Und wenn ja welche? Hatte er seinen Schwager überhaupt in irgendeiner Weise <b>eingeweiht</b> oder ihn schlicht und einfach darum gebeten, die Post aus Berlin an einem sicheren Platz aufzubewahren? (<i>Marlow</i>, 267)',
     'Dieser Krieg im Baltikum war brutaler noch als der Weltkrieg; das weißt du, weil du beide miterlebt hast. Jeder Zivilist, der euch in die Quere kam, war dem <b>Tode geweiht</b>, ihr habt keine Gefangenen gemacht. (<i>Marlow</i>, 348)',
     'Er (<i>Rath</i>) musste sichergehen, dass seine Vermutung stimmte, musste wissen, ob Marlow wirklich mit Hermann Göring zu tun hatte, musste es sicher wissen. Denn wenn, dann war Marlow, der langjährige Geschäftsfreund von Hugo Lenz, das Bindeglied, nach dem Böhm schon all die Jahre suchte. Der eigentliche Auftraggeber von Bruck und Lehmann. Für den Doktor Wrede die geeigneten <b>todgeweihten</b> Patienten rekrutierte. (<i>Marlow</i>, 386)',
     '<i>Rath zu Marlow</i>: "Sie können meine Vorgesetzten gerne informieren. Dann erzähle ich denen von Ihrem Freund Doktor Wrede. Dem Mann, der Ihnen die <b>todgeweihten</b> Patienten liefert, mit deren Hilfe Sie Auftragsmorde inszenieren, bei denen die Täter weder einen Bezug zu ihrem Opfer noch zu ihrem Auftraggeber haben. Morde, die nicht einmal wie Auftragsmorde aussehen." (<i>Marlow</i>, 431)',
+    'Er hatte den Pastor nicht in alles <b>eingeweiht</b>, das musste er auch nicht. Warszawski reichte es zu wissen, dass Rath in Gefahr war, sollte die SS gewisse Dokumente finden. Wenn es gegen die Nazis ging, vor allem aber gegen die gottlose SS, hatte man den Pastor immer auf seiner Seite. (<i>Marlow</i>, 442)',
+    '<i>Gennat zu Rath</i>: "Dann hat Böhm Sie in seinen Verdacht <b>eingeweiht</b>..." Rath schaute Böhm an, bevor er antwortete. Der nickte unmerklich. (<i>Marlow</i>, 469)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',  
+    '<i>Greta</i>: "Klaus kann uns vielleicht noch helfen. Er ist ein hohes Tier im Passamt Charlottenburg." <i>Charly</i>: "Was soll denn das heißen?" "Na, wir benötigen doch Pässe, oder? Für deine Klienten. Oder Stempel. Oder was auch immer." "Klar können wir Pässe gebrauchen. Aber keinen Nazi, der in alles <b>eingeweiht</b> ist." "Natürlich nicht. Für wie blöd hältst du mich? Natürlich ist Klaus nicht <b>eingeweiht</b>. Wird er auch nicht." (<i>Olympia</i>, 49-50)',
+    'Die Jungen nickten. Sie rauchten, und sie hatten das Gefühl, in die Geheimnisse der Erwachsenen <b>eingeweiht</b> worden zu sein, in Geheimnisse, die nicht einmal jeder Erwachsene kannte, und das fühlte sich ungemein gut an. (<i>Olympia</i>, 90)',
+    'Gräf behandelte ihn (<i>Rath</i>) im Großen und Ganzen durchaus als gleichwertigen Kollegen; derjenige, der herumgeschubst wurde, war Steinke. Ohne dass sie darüber geredet hatten, herrschte in dieser Frage Einmütigkeit: dass man den inzwischen zum Kommissar beförderten politisch überkorrekten, aber kriminalistisch unfähigen Kommissar Steinke besser mit subalternen Aufgaben betraute, als ihn in den Kern der Ermittlungen <b>einzuweihen</b>. (<i>Olympia</i>, 303)',
+    // Olympia einweihen  354  453 471  todgeweiht  340 349 366
+    // weihen einweihen weiht ein, weihte ein, hat eingeweiht  geweiht todgeweiht   
 ],
 'weihen, ein-, todgeweiht': [
-    '<b>weihen</b>: dedicate, sanctify, hallow'+
+    '<b>weihen</b>: sanctify, dedicate, consecrate, ordain'+
+    '<br><b>einweihen</b>: dedicate, inaugurate, induct'+
     '<br><b>jmdn. einweihen in</b>: inform about, let so. in on a secret'+
-    '<br><b>geweiht</b>: holy; doomed'+
-    '<br>dem <b>todgeweiht, Tode geweiht</b>: doomed'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/weihen"target="target1">weihen</a>'+
+    '<br><b>geweiht</b>: holy'+
+    '<br><b>todgeweiht, Tode geweiht</b>: doomed'+
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/weihen"target="target1">weihen</a>'+
         '&nbsp;&nbsp;<a href="https://www.dwds.de/wb/einweihen"target="target2">einweihen</a>'+
         '&nbsp;&nbsp;<a href="https://www.dwds.de/wb/todgeweiht"target="target3">todgeweiht</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.wordreference.com/deen/weihen"target="target4">weihen</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.wordreference.com/deen/weihen"target="target4">weihen</a>'+
         '&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=einweihen&id=verb%3Aeinweihen"target="target5">einweihen</a>'+
         '&nbsp;&nbsp;<a href="https://www.collinsdictionary.com/dictionary/german-english/todgeweiht"target="target6">todgeweiht</a>',
+    // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
+    'Nachdem die Pornographie in den vergangenen Jahren stark angewachsen war,.. hatte auch der Bodensatz der Berliner Filmindustrie die Verdienstmöglichkeiten erkannt, die so genannte Aufklärungsfilme boten. In Hinterzimmern und illegalen Nachtlokalen wurden sie den <b>Eingeweihten</b> gezeigt. (<i>Der nasse Fisch</i>, 31)',
     '(<i>Seegers zu Rath</i>): ".. Leute unseres Vertrauens in der Polizei kann man <b>einweihen</b>, doch die Politische Polizei als Apparat wird niemals etwas von dieser Angelegenheit erfahren..."  (<i>Der nasse Fisch</i>, 171)',
+    'Immer wieder, auch jetzt,.. drängte sich der Gedanke in seinen (<i>Raths</i>) Kopf, das Ganze könne eine Falle sein. Warum hatte Gennat ausgerechnet ihn zu diesem Toten geschickt? Lag das wirklich nur am Personalengpass in der Inspektion A? Oder wussten alle längst Bescheid, waren <b>eingeweiht</b> und warteten nur darauf, dass er einen Fehler machte? (<i>Der nasse Fisch</i>, 288)',
     'Rath glaubte nicht, dass der Mann (<i>Wolter</i>) seine Emmi in alle Geheimnisse <b>einweihte</b>, und in solche schon gar nicht. (<i>Der nasse Fisch</i>, 378)',
+    '"Eines verstehe ich nicht, Herr Marlow", meinte Rath nachdenklich. "Sie sollten das Gold für Kardakow in Bargeld verwandeln, wenn ich richtig informiert bin. Warum stochern Sie dann genauso im Nebel wie alle anderen?" "Niemand ist in alles <b>eingeweiht</b>. Wie der Schmuggel funktionieren sollte, wussten nur Kardakow und die Gräfin." (<i>Der nasse Fisch</i>, 462)',
+    '<i>Swetlana Gräfin Sorokina</i>: "Als der Krieg begann, hatte mein Vater schon große Vermögenswerte in Gold angelegt. Und als die Bolschewisten putschten, ließ er das Gold einschmelzen. Dann wurde eine ganze Reihe Kesselwagen gebaut, von denen nur wenige <b>Eingeweihte</b> wussten, wie wertvoll sie waren." (<i>Der nasse Fisch</i>, 535)',
+    '<i>Rath</i>: Dann ist das Gold also schon seit Jahren in Deutschland?" <i>Sorokina</i>: "Nein. Im Bürgerkrieg war ein normaler Handel nicht möglich.. Es dauerte fast zehn Jahre, bis die Waggons endlich die Grenze passieren konnten.." "Käufer waren die <i>Vereinigten Ölmühlen Insterburg</i>?" "Die gehören einem guten Freund. Der war <b>eingeweiht</b>." (<i>Der stumme Tod</i>, 535)',	
+    // Der stumme Tod
+    '<span class="bookTitle"><u>Der stumme Tod</u></span>',
+    '<i>Oppenberg</i>: "Die Dreharbeiten verzögern, das ist doch keine Sabotage." <i>Rath</i>: "Wie nennen Sie es denn sonst, wenn Sie einen zentnerschweren Scheinwerfer auf eine teure Tonfilmkamera krachen lassen?" Oppenberg schaute überrascht. "Das hatte er vor?" "Tun Sie nicht so scheinheilig! Sie waren doch <b>eingeweiht</b>, er war in Ihrem Auftrag bei Bellmann!" (<i>Der stumme Tod</i>, 145)',
+    // eingeweiht  Der stumme Tod  388  447 
+    // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
-    '(<i>Rath</i>): "Aber am Sonntag wird gewählt!".. "Eben." Zientek zwinkerte, als <b>weihe</b> er Rath in ein Geheimnis <b>ein</b>. (<i>Märzgefallene</i>, 186)',
-    '(<i>Rath</i>): "Aber Sie hatten einen Plan." Thelen nickte. "Für den mussten wir allerdings seine (<i>Engels</i>) Frau <b>einweihen</b>." (<i>Märzgefallene</i>, 519)',
+    '(<i>Rath</i>): "Aber am Sonntag wird gewählt!" Außerdem war das sein Geburtstag, aber das wollte Rath dem Kriminalsekretär nicht auch noch auf die Nase binden. "Eben." Zientek zwinkerte, als <b>weihe</b> er Rath in ein Geheimnis <b>ein</b>. (<i>Märzgefallene</i>, 186)',
+    '<i>Eva Heinen</i>: "Ich weiß nicht, wie er (<i>Benjamin Engel</i>) im Krieg war, dort wird er wohl so kaltblütig gewesen sein, wie man es eben sein muss als Hauptmann der Reserve." <i>Rath</i>: "Ich meine im Sinne von skrupellos. Mitleidlos." Wieder zog sich ihre Stirn in Falten. "Herr Kommissar, ich verstehe nicht, was Sie mit Ihren Fragen bezwecken. <b>Weihen</b> Sie mich <b>ein</b>, dann fällt es mir vielleicht auch leichter zu antworten." (<i>Märzgefallene</i>, 286)',
+    'Nun hatte er (<i>Rath</i>) Adenauers Werk (<i>eine Autobahn</i>) – oder eigentlich das von Hunderten arbeitslosen Männern, die hier mit Hacke und Schaufel angerückt waren – mit einem halben Jahr Verspätung doch noch <b>eingeweiht</b>. Es machte Spaß, den Buick mal wieder auszufahren, das hatte er zuletzt in Berlin auf der Avus (<i>Automobil-Verkehrs- und Übungsstraße</i>) tun können. (<i>Märzgefallene</i>, 297)',
+    '<i>Eva Heinen</i>: "Benjamin hat diese Sprengfalle überlebt, ja. Aber eigentlich war es nur ein Aufschub... Zehn Jahre hat der Granatsplitter gebraucht, bis er den Weg zu seinem Herzen gefunden hatte." "Daran ist er gestorben?" Rath konnte seine Überraschung nicht verbergen. "Wussten Sie, dass er dem Tode <b>geweiht</b> war? Haben Sie Ihre Kinder deswegen in dem Glauben gelassen, ihr Vater sei gefallen?" (<i>Märzgefallene</i>, 453)',
+    '<i>Thelen zu Rath</i>: "Er (<i>Benjamin Engel</i>) wollte nicht, dass sie ihn so sehen, dass irgend jemand ihn so sieht. Außerdem war er <b>dem Tode geweiht</b>." (<i>Märzgefallene</i>, 518)',
+    '<i>Rath</i>: "Aber Sie hatten einen Plan." Thelen nickte. "Für den mussten wir allerdings seine Frau <b>einweihen</b>." "Da erst hat sie erfahren, dass ihr Mann lebt..." (<i>Märzgefallene</i>, 519)',
+    // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
     '(<i>Helmut Reinhold zu Charly</i>): ".. Ich war Sozialdemokrat. Meinen Sie, so einen <b>weihen</b> die Kommunisten in ihre Widerstandspläne <b>ein</b>?..." (<i>Lunapark</i>, 103)',
     'Und dann berichtete sie (<i>Charly</i>) Guido von Gereons Erkenntnissen... "Nordpiraten?", sagte er. "Das erhöht unsere Chancen beträchtlich. Und die Polizei ist auf unserer Seite?" "Gereon ist es. Er will den Buddha - also: Kriminaldirektor Gennat - heute <b>einweihen</b>." (<i>Lunapark</i>, 209)',
+    '<i>Marlow zu Rath</i>: "Was meinen Sie, woher Lapke wusste, dass in der Antonstraße eine neue Anwaltskanzlei <b>eingeweiht</b> wird? (<i>Lunapark</i>, 240)',
     'Rath mochte die Registratur nicht. Das Gedächtnis des Polizeipräsidiums war in dunklen, fensterlosen Räumen untergebracht, in der stickigen Luft hing der Mief von Aktenstraub und Spinnweben. Normalerweise schickte er die Voss hier herunter... Doch diesmal durfte er niemanden <b>einweihen</b>. Also war er selbst in die Katakomben hinabgestiegen. (<i>Lunapark</i>, 261)',
+    'Sie (<i>Else Lamprecht</i>) wollte ihn (<i>Karl Reinhold</i>) überreden. Wollte ihm mitteilen, dass seine Schwester draußen in einem Café säße, dass Alex bereit wäre, alles für ein Wiedersehen zu tun, und hoffte, seine Sturheit auf diese Weise zu durchbrechen. Ob das funktionieren würde, stand in den Sternen. Deswegen hatte Charly Alex auch nicht <b>eingeweiht</b>. Um sie nicht zu enttäuschen. (<i>Lunapark</i>, 319)',
+    'In den seltensten Fällen hatte der Kommissar (<i>Rath</i>) ihn (<i>Gräf</i>) in seine Eskapaden <b>eingeweiht</b>. Wenn überhaupt, dann erst im Nachhinein, wenn sie sich auf ein Bier im Nassen Dreieck getroffen hatten. (<i>Lunapark</i>, 387)',
+    '"Ich war nie in Moskau", sagte er (<i>Walter Spindler</i>) dann. <i>Rath</i>: "Wie? Aber..." "Das hat die Stapo geglaubt, und wir haben sie in diesem Glauben gelassen." "Wer ist wir?" Spindler schwieg. "Ihre Frau war also <b>eingeweiht</b>?" (<i>Lunapark</i>, 423)',
+    'Sie (<i>Frau Spindler</i>) schaute ihn (<i>Rath</i>) überrascht an. Dass es heutzutage noch Polizisten gab, die gegen die SA vorgingen, schien sie kaum glauben zu können. "Frau Spindler, ich habe mit Ihrem Mann gesprochen." Ihre Augen wurden größer. Offensichtlich hatte Lichtenberg sie noch nicht <b>eingeweiht</b>. (<i>Lunapark</i>, 436-37)',
+    'Freitagabend. Charly saß in der Straßenbahn und fragte sich, ob sie an alles gedacht hatte. Mit Guido gesprochen und den Sonnabend freigenommen. Mit Greta gesprochen und sie <b>eingeweiht</b>. (<i>Lunapark</i>, 455)',
+    'Jetzt wusste er (<i>Fritze</i>), warum Gereon so geheimnisvoll getan hatte. Als Polizist war er natürlich <b>eingeweiht</b> in die Säuberungsaktion. Und natürlich hatte er weder Charly noch ihm etwas verraten können. Aber vielleicht würde er im Nachhinein davon erzählen dürfen. Fritze war sehr gespannt, er interessierte sich für solche Dinge. (<i>Lunapark</i>, 513)',
+    // Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',
     '<i>Doktor Reincke</i>: "Mehr als zwei, drei Wochen hätte er (<i>Otto Lehmann</i>) ohnehin nicht mehr gehabt. Höchstens. Und die Schmerzen sind am Ende unerträglich. <b>Todgeweiht</b> war er sowieso." (<i>Marlow</i>, 76)',
     'Laut Gerichtsmedizin.. war die Erklärung für den Tod des Strafgefangenen Anton Bruck.. ein ganz natürlicher. Bei der Obduktion hatte Doktor Schwartz ein Glioblastom im Endstadium entdeckt, einen Hirntumor... Dieser Tumor diente Schwartz auch als Erklärung für einen anderen Zwischenfall in Moabit, in den Bruck verwickelt war. Wenige Tage zuvor nämlich hatte der <b>Todgeweihte</b>.. einen anderen, ihm völlig unbekannten Stafgefangenen - Adolf Winkler, einen Ringbruder - angegriffen und beinahe zu Tode gewürgt. (<i>Marlow</i>, 86)',
+    'Die Leibwache blieb außer Hörweite stehen, während der Reichsminister herantrat. Auch sein eigener Leibwächter hielt sich ein wenig abseits. Obwohl er in fast alles <b>eingeweiht</b> war. Doch das musste Göring nicht wissen, der Dicke war misstrauisch. (<i>Marlow</i>, 177)',
     'Er (<i>Gereon</i>) machte sich Sorgen um sie (<i>Charly</i>). Fragte sich, ob der Auftraggeber, der für den Tod von Charlys Vater und so vieler anderer verantwortlich war, auch Brunner hatte töten lassen. Diesmal erfolgrich und von einem <b>todgeweihten</b> Taxifahrer. (<i>Marlow</i>, 225-26)',
+    '<i>Marlow</i>: "Wie ich schon sagte: Der Venuskeller ist nicht mein Etablissement. Solche Dinge besprechen Sie besser mit Herrn Sebald." <i>Sowa</i>: "Ach, kommen Sie! Bei solch einer Operation ist es ratsam, die Zahl der <b>Eingeweihten</b> möglichst klein zu halten. Erzählen Sie mir nicht, dass Sie keine Befehlsgewalt über diesen Sebald haben, Gruppenführer!" (<i>Marlow</i>, 243)',
+    'Und dass dieser Nichtarier mehr war als nur ein Leibwächter und Chauffeur, das hatten sie schnell mitbekommen; dass Kuen-Yao sozusagen Marlows rechte Hand war, in alle Geschäfte <b>eingeweiht</b> und bereit, jederzeit alles dafür zu tun, was nötig war. (<i>Marlow</i>, 244)',
+    'Hatte Brunner auch Instruktionen für den Fall seines Todes gegeben? Und wenn ja welche? Hatte er seinen Schwager überhaupt in irgendeiner Weise <b>eingeweiht</b> oder ihn schlicht und einfach darum gebeten, die Post aus Berlin an einem sicheren Platz aufzubewahren? (<i>Marlow</i>, 267)',
     'Dieser Krieg im Baltikum war brutaler noch als der Weltkrieg; das weißt du, weil du beide miterlebt hast. Jeder Zivilist, der euch in die Quere kam, war dem <b>Tode geweiht</b>, ihr habt keine Gefangenen gemacht. (<i>Marlow</i>, 348)',
     'Er (<i>Rath</i>) musste sichergehen, dass seine Vermutung stimmte, musste wissen, ob Marlow wirklich mit Hermann Göring zu tun hatte, musste es sicher wissen. Denn wenn, dann war Marlow, der langjährige Geschäftsfreund von Hugo Lenz, das Bindeglied, nach dem Böhm schon all die Jahre suchte. Der eigentliche Auftraggeber von Bruck und Lehmann. Für den Doktor Wrede die geeigneten <b>todgeweihten</b> Patienten rekrutierte. (<i>Marlow</i>, 386)',
     '<i>Rath zu Marlow</i>: "Sie können meine Vorgesetzten gerne informieren. Dann erzähle ich denen von Ihrem Freund Doktor Wrede. Dem Mann, der Ihnen die <b>todgeweihten</b> Patienten liefert, mit deren Hilfe Sie Auftragsmorde inszenieren, bei denen die Täter weder einen Bezug zu ihrem Opfer noch zu ihrem Auftraggeber haben. Morde, die nicht einmal wie Auftragsmorde aussehen." (<i>Marlow</i>, 431)',
+    'Er hatte den Pastor nicht in alles <b>eingeweiht</b>, das musste er auch nicht. Warszawski reichte es zu wissen, dass Rath in Gefahr war, sollte die SS gewisse Dokumente finden. Wenn es gegen die Nazis ging, vor allem aber gegen die gottlose SS, hatte man den Pastor immer auf seiner Seite. (<i>Marlow</i>, 442)',
+    '<i>Gennat zu Rath</i>: "Dann hat Böhm Sie in seinen Verdacht <b>eingeweiht</b>..." Rath schaute Böhm an, bevor er antwortete. Der nickte unmerklich. (<i>Marlow</i>, 469)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',  
+    '<i>Greta</i>: "Klaus kann uns vielleicht noch helfen. Er ist ein hohes Tier im Passamt Charlottenburg." <i>Charly</i>: "Was soll denn das heißen?" "Na, wir benötigen doch Pässe, oder? Für deine Klienten. Oder Stempel. Oder was auch immer." "Klar können wir Pässe gebrauchen. Aber keinen Nazi, der in alles <b>eingeweiht</b> ist." "Natürlich nicht. Für wie blöd hältst du mich? Natürlich ist Klaus nicht <b>eingeweiht</b>. Wird er auch nicht." (<i>Olympia</i>, 49-50)',
+    'Die Jungen nickten. Sie rauchten, und sie hatten das Gefühl, in die Geheimnisse der Erwachsenen <b>eingeweiht</b> worden zu sein, in Geheimnisse, die nicht einmal jeder Erwachsene kannte, und das fühlte sich ungemein gut an. (<i>Olympia</i>, 90)',
+    'Gräf behandelte ihn (<i>Rath</i>) im Großen und Ganzen durchaus als gleichwertigen Kollegen; derjenige, der herumgeschubst wurde, war Steinke. Ohne dass sie darüber geredet hatten, herrschte in dieser Frage Einmütigkeit: dass man den inzwischen zum Kommissar beförderten politisch überkorrekten, aber kriminalistisch unfähigen Kommissar Steinke besser mit subalternen Aufgaben betraute, als ihn in den Kern der Ermittlungen <b>einzuweihen</b>. (<i>Olympia</i>, 303)',
+    // Olympia einweihen  354  453 471  todgeweiht  340 349 366
+    // weihen einweihen weiht ein, weihte ein, hat eingeweiht  geweiht todgeweiht   
 ],
 'schürfen, Schürfwunde': [
     '<b>schürfen</b>: scrape; dig/prospect for sth.'+
@@ -7850,17 +7894,32 @@ Gedränge: [
 ],
 'auf dem Trockenen sitzen': [
     '<b>auf dem Trockenen sitzen</b>: be stranded, left high and dry; be out of sth.'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.redensarten-index.de/suche.php?suchbegriff=auf+dem+Trockenen+sitzen&bool=relevanz&gawoe=an&sp0=rart_ou&sp1=rart_varianten_ou&sp2=erl_ou"target="target1">auf dem Trockenen sitzen</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/auf%20dem%20Trockenen%20sitzen"target="target2">auf dem Trockenen sitzen</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.dict.cc/?s=auf+dem+Trockenen"target="target3">auf dem Trockenen sitzen</a>&nbsp;&nbsp;<a href="https://de.bab.la/woerterbuch/deutsch-englisch/auf-dem-trockenen-sitzen"target="target4">auf dem Trockenen sitzen</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.redensarten-index.de/suche.php?suchbegriff=auf+dem+Trockenen+sitzen&bool=relevanz&gawoe=an&sp0=rart_ou&sp1=rart_varianten_ou&sp2=erl_ou"target="target1">auf dem Trockenen sitzen</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/auf%20dem%20Trockenen%20sitzen"target="target2">auf dem Trockenen sitzen</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.dict.cc/?s=auf+dem+Trockenen"target="target3">auf dem Trockenen sitzen</a>&nbsp;&nbsp;'+
+        '<a href="https://de.bab.la/woerterbuch/deutsch-englisch/auf-dem-trockenen-sitzen"target="target4">auf dem Trockenen sitzen</a>',
+    // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     '<i>Das Nasse Dreieck</i> machte seinem Namen alle Ehre. Die Gaststube war tatsächlich dreieckig, so wie das ganze zwischen zwei Mietskasernen gezwängte Häuschen, und sie war so klein, dass man dank der kurzen Nachschubwege selten <b>auf dem Trockenen saß</b>. (<i>Der nasse Fisch</i>, 529)',
+    // Der stumme Tod
+    //'<span class="bookTitle"><u>Der stumme Tod</u></span>',
+    // Der stumme Tod 'auf dem Trockenen ...' 327 
 ],
 'Trockenen (auf dem  T. sitzen)': [
-    '<b>auf dem Trockenen sitzen</b>: be stranded, left high and dry; be out of sth.'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.redensarten-index.de/suche.php?suchbegriff=auf+dem+Trockenen+sitzen&bool=relevanz&gawoe=an&sp0=rart_ou&sp1=rart_varianten_ou&sp2=erl_ou"target="target1">auf dem Trockenen sitzen</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/auf%20dem%20Trockenen%20sitzen"target="target2">auf dem Trockenen sitzen</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.dict.cc/?s=auf+dem+Trockenen"target="target3">auf dem Trockenen sitzen</a>&nbsp;&nbsp;<a href="https://de.bab.la/woerterbuch/deutsch-englisch/auf-dem-trockenen-sitzen"target="target4">auf dem Trockenen sitzen</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.redensarten-index.de/suche.php?suchbegriff=auf+dem+Trockenen+sitzen&bool=relevanz&gawoe=an&sp0=rart_ou&sp1=rart_varianten_ou&sp2=erl_ou"target="target1">auf dem Trockenen sitzen</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/auf%20dem%20Trockenen%20sitzen"target="target2">auf dem Trockenen sitzen</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.dict.cc/?s=auf+dem+Trockenen"target="target3">auf dem Trockenen sitzen</a>&nbsp;&nbsp;'+
+        '<a href="https://de.bab.la/woerterbuch/deutsch-englisch/auf-dem-trockenen-sitzen"target="target4">auf dem Trockenen sitzen</a>',
+    // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     '<i>Das Nasse Dreieck</i> machte seinem Namen alle Ehre. Die Gaststube war tatsächlich dreieckig, so wie das ganze zwischen zwei Mietskasernen gezwängte Häuschen, und sie war so klein, dass man dank der kurzen Nachschubwege selten <b>auf dem Trockenen saß</b>. (<i>Der nasse Fisch</i>, 529)',
+    // Der stumme Tod
+    //'<span class="bookTitle"><u>Der stumme Tod</u></span>',
+    // Der stumme Tod 'auf dem Trockenen ...' 327 
 ],
 'reinreiten, hineinreiten': [
     '<b>reinreiten</b> = <b>hineinreiten</b>: drag/ride into; get so. into trouble'+
@@ -9086,6 +9145,7 @@ qualmen: [
     '"Was sind denn deine Leute?" <i>Fürstner</i>: "Die Finnen. Die laufen heute über zehntausend Meter." "Ach", sagte Schröder, "Langstrecke. Da ist für uns doch Gebhardt am Start, oder?" Fürstner nickte. <i>Schröder</i>: "Und, drückst du dem die Daumen?" "Nee." "Wem denn dann?" "Na, meinen Finnen." "Und welchem?" "Egal. Ich wette, einer von denen gewinnt." Fürstner lachte den <b>verdutzten</b> Schröder an und verschwand. (<i>Olympia</i>, 193)',
     'Sie (<i>Charly</i>) war gerade mit dem Bettenmachen fertig, da klopfte es an der Tür, die sich auch gleich darauf öffnete. Ein junger Mann in goldbetresster Jacke stand dort, das Haar streng nach hinten pomadiert, eine weiße Fliege um den Hals und ein Tablett in der Hand. Er schaute sie <b>verdutzt</b> an. (<i>Olympia</i>, 249-50)',
     'Stattdessen verpasste er (<i>Rademann</i>) dem Großmaul ohne Vorwarnung eine derart gepfefferte Ohrfeige, dass Schröder rücklings über seinen Stuhl stolperte und sich auf den Hosenboden setzte. "Ich weiß nicht, wo du herkommst, Junge", sagte Rademann zu dem <b>verdutzten</b> Jungen, der neben dem umgekippten Stuhl saß und sich die schmerzende Wange hielt. (<i>Olympia</i>, 320)',
+    '"Wer sind denn Sie überhaupt?", fuhr er (<i>Fritze</i>) Herrn Tornow an. "Was wollen Sie denn von mir? Lassen Sie mich doch in Ruhe!" Und damit verließ er die Sitzecke und ging, vorbei an der <b>verdutzten</b> Frau Rademann, die gerade mit dem Kaffeetablett hereingekommen war, zu seinem Zimmer, knallte die Tür hinter sich zu und trat gegen den Kleiderschrank, was seine Wut nicht milderte. (<i>Olympia</i>, 333)',
 ],
 absäbeln: [
     '<b>absäbeln</b>: cut/hack off'+
@@ -9826,11 +9886,15 @@ knorke: [
 Pimpf: [
     'der <b>Pimpf</b>,-<b>e</b>: squirt, kid, little rascal'+
     '<br>auch: <i>Ein "Pimpf" war ein 10- bis 14-jähriger Junge im Deutschen Jungvolk, der Vorstufe der Hitlerjugend</i>'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/Pimpf"target="target1">Pimpf</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/Pimpf"target="target2">Pimpf</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.collinsdictionary.com/dictionary/german-english/pimpf"target="target3">Pimpf</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=Pimpf&id=substantiv%3APimpf"target="target4">Pimpf</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/Pimpf"target="target1">Pimpf</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Pimpf"target="target2">Pimpf</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/pimpf"target="target3">Pimpf</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=Pimpf&id=substantiv%3APimpf"target="target4">Pimpf</a>',
     // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
-    'Der Stammführer (<i>Rademann, Atzes Vater</i>) trat mit der Waffe auf ihn (<i>Fritze</i>) zu und reichte ihm das kalte Metall.. Fritz kannte solche Pistolen. Gereon hatte auch so eine.. "So was schon mal benutzt, Thormann?", fragte Rademann. "Nein, Stammführer!" "Wollte ich dir auch geraten haben! Das ist verboten für <b>Pimpfe</b> wie euch. Erst in der SA dürft ihr schießen!" (<i>Lunapark</i>, 459-60)',
+    'Der Stammführer (<i>Wilhelm Rademann, Atzes Vater</i>) trat mit der Waffe auf ihn (<i>Fritze</i>) zu und reichte ihm das kalte Metall.. Fritz kannte solche Pistolen. Gereon hatte auch so eine.. "So was schon mal benutzt, Thormann?", fragte Rademann. "Nein, Stammführer!" "Wollte ich dir auch geraten haben! Das ist verboten für <b>Pimpfe</b> wie euch. Erst in der SA dürft ihr schießen!" (<i>Lunapark</i>, 459-60)',
     '"Was ist denn hier noch los?", fragte eine tiefe Stimme. Fritze erschrak. Er hatte gar nicht gehört, dass Atzes Vater zu ihnen in den Raum gekommen war. "Morgen müsst ihr früh aus den Federn, da sollten anständige <b>Pimpfe</b> schlafen! (<i>Lunapark</i>, 463)',
     'Fritze beschloss, ein vorbildlicher <b>Pimpf</b> zu sein und seinen Pflegeeltern zu zeigen, dass das Jungvolk einen anständigen und hilfsbereiten Jungen aus ihm machte. (<i>Lunapark</i>, 515)',
     'Er (<i>Fritze</i>) beschloss, der Sache auf den Grund zu gehen. Er war ein <b>Pimpf</b>, er war Teil der Volksgemeinschaft, es war seine Pflicht, solchen Dingen auf den Grund zu gehen! (<i>Lunapark</i>, 515-16)',
@@ -9842,9 +9906,10 @@ Pimpf: [
     'Charly war nicht stolz. Auf gar nichts, war er tat. Alles machte sie schlecht, und nie war sie dabei. Nicht als er die <b>Pimfen</b>probe mit Bravour bestanden hatte, nicht bei seiner Aufnahme in die HJ... (<i>Marlow</i>, 53-4)',
     'Fritzes Zimmer war vorbildlich aufgeräumt. Fräulein Peters schaute kurz hinein, warf auch hier einen Blick ins Bücherregal,..und studierte dann die Bilder, die der Junge an die Wände gepappt hatte. Unter anderem eines von Adolf Hitler, das er zur bestandenen <b>Pimpfen</b>probe bekommen hatte. (<i>Marlow</i>, 332)',
     '<i>Fräulein Peters vom Jugendamt</i>: "Ich würde gern deine Mutter sprechen, Friedrich. Also: deine Pflegemutter. Willst du mich nicht einlassen?" "Charly ist nich da.".. "Und dein Pflegevater?" "Ooch nich." "Du bist ganz allein?" "Bin ja ooch keen <b>Pimpf</b> mehr. Bin schon in der Hitlerjugend." (<i>Marlow</i>, 389-90)',
-    // Olympia
+    // Olympia   
     '<span class="bookTitle"><u>Olympia</u></span>',
     'Rath machte eine Notiz. "Und was haben Sie getan?", fragte er dann. <i>Ehlers</i>: "Ich bin hin, um zu helfen, aber da war schon einer der Sportler, der Erste Hilfe machte. Und dann kam auch schon unser Arzt, den hatte der <b>Pimpf</b> geholt, also der Ehrendienstler." (<i>Marlow</i>, 100-01)',
+    'In diesem Augenblick war Fritze klar geworden, dass Herr Rademann dahintersteckte. Der wollte ihn zurückhaben. Damals, als sie Fritze ausgesucht hatten, hatte er das zwar, auch vor den anderen Hitlerjungen, als große Ehre für ihren Bann bezeichnet, doch insgeheim war es Rademann, das hatte Fritze damals schon gemerkt, zuwider, seinen Pflegesohn und HJ-Vorzeige<b>pimpf</b> für so viele Wochen herzugeben. (<i>Olympia</i>, 330)',
 ],
 // ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü (<i>Charlys</i>) herumärgern    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß     ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß  
 //  (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Gräf</i>) (<i>Fritze</i>) Büro führer Führer Tür Straße für über überhaupt Männer schön zurück können würde <b>  für Tür über überhaupt schön zurück können würde Straße <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön zurück können würde Straße <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) <b> (<i>Charly</i>) (<i>Gereon</i>)            
@@ -14280,6 +14345,7 @@ abknallen: [
     '<span class="bookTitle"><u>Olympia</u></span>',
     'Ihm (<i>Rath</i>) war danach, den Hörer mit voller Wucht auf die Gabel zu <b>knallen</b> oder gleich das ganze Telefon an die Wand zu werfen, doch er war nicht allein in der Wohnung. (<i>Olympia</i>, 122)',
     '"Wir haben den Fahrer erwischt, da bin ich sicher, sauberer Kopfschuss. Doch es hat nichts genützt, der Wagen raste einfach weiter." Drechsler machte eine Pause. Er musste schlucken, bevor er fortfuhr. "Es … es war schrecklich. Es gab einen riesigen <b>Knall</b>, ein Krachen und Splittern, ich konnte nichts tun." (<i>Olympia</i>, 292)',
+    '"Wer sind denn Sie überhaupt?", fuhr er (<i>Fritze</i>) Herrn Tornow an. "Was wollen Sie denn von mir? Lassen Sie mich doch in Ruhe!" Und damit verließ er die Sitzecke und ging, vorbei an der verdutzten Frau Rademann, die gerade mit dem Kaffeetablett hereingekommen war, zu seinem Zimmer, <b>knallte</b> die Tür hinter sich <b>zu</b> und trat gegen den Kleiderschrank, was seine Wut nicht milderte. (<i>Olympia</i>, 333)',
 ],
 //  (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Gräf</i>) (<i>Fritze</i>) ä Ä ö Ö ü Ü ß Böhm Tür Straße für über überhaupt schön zurück können würde <b> Böhm ä Ä ö Ö ü Ü ß Böhm für Tür über überhaupt schön zurück können würde traße Böhm <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) Böhm ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>) Böhm    ä  Ä  ö  Ö  ü  Ü   ß <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
 abkommandieren: [
@@ -18173,6 +18239,7 @@ flink: [
     '<span class="bookTitle"><u>Olympia</u></span>',
     'Hinter dem Kommandantenhaus fühlte er (<i>Fritze</i>) sich sicher. Vor den Blicken und Worten der anderen. Er mochte den kleinen Wald, links zum Zaun hin wuchs undurchdringliches <b>Gebüsch</b> zwischen den Bäumen, rechts den See entlang ein freundlicher Mischwald aus Kiefern, Buchen, Eichen, Birken und Ahorn. (<i>Olympia</i>, 300)',
     '"Hilfe", rief er (<i>Fritze</i>), obwohl er kaum Luft übrig hatte, "zu Hilfe, verdammt! Hier hängt jemand!" Durch das Geäst des kleinen Waldes sah er ein paar weiße Uniformen leuchten, da am Seeufer mussten Kameraden sein, doch die reagierten nicht... Da hörte er einen Ast knacken, da war ein Mann im Wald, der seinen Schritt beschleunigte und nun aus dem <b>Gebüsch</b> trat. (<i>Olympia</i>, 300-01)',
+    '<i>Tornow</i>: "Wie kam es denn, dass du den Doktor gefunden hast? Warst du ganz alleine, sonst niemand bei dir?" <i>Fritze</i>: "War eben spazieren, hatte nüscht zu tun." "Und dann suchst du allein so eine einsame Ecke des Olympischen Dorfes auf? Da, wo nur Wald und dichtes <b>Gebüsch</b> ist?" (<i>Olympia</i>, 333)',
 ],
 'Busch, Gebüsch': [
     'der <b>Busch</b>, die <b>Büsche</b>: bush, scrub'+
@@ -18199,6 +18266,7 @@ flink: [
     '<span class="bookTitle"><u>Olympia</u></span>',
     'Hinter dem Kommandantenhaus fühlte er (<i>Fritze</i>) sich sicher. Vor den Blicken und Worten der anderen. Er mochte den kleinen Wald, links zum Zaun hin wuchs undurchdringliches <b>Gebüsch</b> zwischen den Bäumen, rechts den See entlang ein freundlicher Mischwald aus Kiefern, Buchen, Eichen, Birken und Ahorn. (<i>Olympia</i>, 300)',
     '"Hilfe", rief er (<i>Fritze</i>), obwohl er kaum Luft übrig hatte, "zu Hilfe, verdammt! Hier hängt jemand!" Durch das Geäst des kleinen Waldes sah er ein paar weiße Uniformen leuchten, da am Seeufer mussten Kameraden sein, doch die reagierten nicht... Da hörte er einen Ast knacken, da war ein Mann im Wald, der seinen Schritt beschleunigte und nun aus dem <b>Gebüsch</b> trat. (<i>Olympia</i>, 300-01)',
+    '<i>Tornow</i>: "Wie kam es denn, dass du den Doktor gefunden hast? Warst du ganz alleine, sonst niemand bei dir?" <i>Fritze</i>: "War eben spazieren, hatte nüscht zu tun." "Und dann suchst du allein so eine einsame Ecke des Olympischen Dorfes auf? Da, wo nur Wald und dichtes <b>Gebüsch</b> ist?" (<i>Olympia</i>, 333)',
 ],
 // ä Ä ö Ö ü Ü ß           ä Ä ö Ö ü Ü ß            ä Ä ö Ö ü Ü ß          ä Ä ö Ö ü Ü ß           ä Ä ö Ö ü Ü ß          ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß         ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß         ä Ä ö Ö ü Ü ß        ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß       ä Ä ö Ö ü Ü ß      ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß    ä Ä ö Ö ü Ü ß
 //  (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Gräf</i>) (<i>Fritze</i>)  Tür Straße für über überhaupt schön zurück können würde <b>  für Tür über überhaupt schön zurück können würde Straße <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön zurück können würde Straße <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) <b> (<i>Charly</i>) (<i>Gereon</i>)            
@@ -20057,7 +20125,7 @@ Häkchen: [
     // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
     'Rath war immer wieder erstaunt, wie sehr die Preußen spurten, wenn man nur erst den Kasernenhofton anschlug. Selbst die renitenten Berliner <b>knallten</b> dann <b>die Hacken zusammen</b>. (<i>Märzgefallene</i>, 232)',
-    'Nun hatte er (<i>Rath</i>) Adenauers Werk - oder eigentlich das von Hunderten arbeitslosen Männern, die hier mit <b>Hacke</b> und Schaufel angerückt waren - mit einem halben Jahr Verspätung doch noch eingeweiht. (<i>Märzgefallene</i>, 297)',
+    'Nun hatte er (<i>Rath</i>) Adenauers Werk (<i>eine Autobahn</i>) - oder eigentlich das von Hunderten arbeitslosen Männern, die hier mit <b>Hacke</b> und Schaufel angerückt waren - mit einem halben Jahr Verspätung doch noch eingeweiht. (<i>Märzgefallene</i>, 297)',
     'Der Nazigruß, den der Polizeipräsident so unerwartet darbrachte, erwischte Rath auf dem falschen Fuß. Im ersten Augenblick wusste er nicht, wie er reagieren sollte, dann <b>schlug</b> er einfach militärisch die <b>Hacken zusammen</b> und entfernte sich nach einer kurzen, knackigen Verbeugung. (<i>Märzgefallene</i>, 359)',
     // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
@@ -25950,12 +26018,21 @@ Sprosse: [
 ],
 schmökern: [
     '<b>schmökern</b>: browse,  bury oneself in (book, magazine)'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/schmoekern"target="target1">schmökern</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/schm%C3%B6kern"target="target2">schmökern</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.collinsdictionary.com/dictionary/german-english/schmokern"target="target3">schmökern</a> &nbsp;<a href="https://www.verbformen.com/?w=schmökern"target="target4">schmökern</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/schmoekern"target="target1">schmökern</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/schm%C3%B6kern"target="target2">schmökern</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/schmokern"target="target3">schmökern</a> &nbsp;'+
+        '<a href="https://www.verbformen.com/?w=schmökern"target="target4">schmökern</a>',
+    // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
     'Drei Menschen am Frühstückstisch, und keiner sagte ein Wort. Charly kannte das: Fritze <b>schmökerte</b> lieber erst mal in Ruhe in der Zeitung. (<i>Lunapark</i>, 74)',
+    // Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',
     'Im Schaufenster einer Buchhandlung entdeckte er (<i>Rath</i>) eine Biographie des glatzköpfigen Gauleiters (<i>Julius Streicher</i>) und ging kurzerhand hinein. Im Laden griff er sich das Buch und tat so, als <b>schmökere</b> er interessiert, so lange, bis er das Geburtsdatum gefunden hatte. (<i>Marlow</i>, 275-76)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Obwohl er (<i>Fritze</i>) also gut mit Lesestoff versorgt war, hatte er manchmal Sehnsucht nach seinen alten Kästnerbüchern, auch wenn das Kinderbücher waren und er sich eigentlich viel zu erwachsen dafür fühlte. Aber darin <b>geschmökert</b> (natürlich nur, wenn niemand zusah), das hätte er schon gerne. (<i>Olympia</i>, 328)',
 ],
 sperrig: [
     '<b>sperrig</b>: bulky, unwieldy'+
@@ -27046,8 +27123,12 @@ Schar: [
 'scheiteln, Scheitel': [
     '<b>scheiteln</b>: to part (hair)'+
     '<br>der <b>Scheitel</b>,-: parting (hair); crest, apex, peak'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/scheiteln"target="target1">scheiteln</a> &nbsp;<a href="https://www.dwds.de/wb/Scheitel"target="target2">Scheitel</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://en.langenscheidt.com/german-english/scheiteln"target="target3">scheiteln</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=Scheitel"target="target4">Scheitel</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/scheiteln"target="target1">scheiteln</a> &nbsp;'+
+        '<a href="https://www.dwds.de/wb/Scheitel"target="target2">Scheitel</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://en.langenscheidt.com/german-english/scheiteln"target="target3">scheiteln</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=Scheitel"target="target4">Scheitel</a>',
     // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     '"Hör mir mal zu, mein kleiner Schneemann", flüsterte Rath dem nach Luft japsenden Mann leise zu... "Wenn du nicht in zehn Sekunden diesen Laden hier verlassen hast,...dann werde ich auch dafür sorgen, dass du hinter Gitter wanderst. Hast du mich verstanden?" Die letzte Frage unterstrich er, indem er seinen Schraubstockgriff noch fester anzog. Der Lackaffe nickte eifrig. Er war blaurot angelaufen, selbst der Kopfhautstreifen, den sein schnurgerader <b>Scheitel</b> sehen ließ, hatte sich verfärbt.(<i>Der nasse Fisch</i>, 191)',
@@ -27063,6 +27144,7 @@ Schar: [
     // Olympia
     '<span class="bookTitle"><u>Olympia</u></span>',
     'Der Mann warf sich das Handtuch über die Schulter und deutete eine Verbeugung an. Sein dunkles Haar war noch feucht und streng <b>gescheitelt</b>, über der muskulösen Brust spannte sich ein Unterhemd. (<i>Olympia</i>, 48)',
+    'Als er (<i>Fritze</i>) in die Wohnung zurückkam, das Einkaufsnetz unterm Arm, saß da Besuch im Wohnzimmer, ein blonder, perfekt <b>gescheitelter</b> Mann im grauen Anzug, der sich mit Herrn Rademann angeregt unterhielt. (<i>Olympia</i>, 331)',
 ],
 scheppern: [
     '<b>scheppern</b>: clash, clang, rattle, jar'+
@@ -28933,14 +29015,24 @@ tumb: [
 ],
 tätscheln: [
     '<b>tätscheln</b>: pat, caress'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/taetscheln"target="target1">tätscheln</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/t%C3%A4tscheln"target="target2">tätscheln</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.collinsdictionary.com/dictionary/german-english/tatscheln"target="target3">tätscheln</a>&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=t%C3%A4tscheln"target="target4">tätscheln</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/taetscheln"target="target1">tätscheln</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/t%C3%A4tscheln"target="target2">tätscheln</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/tatscheln"target="target3">tätscheln</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=t%C3%A4tscheln"target="target4">tätscheln</a>',
+    // Der stumme Tod
     '<span class="bookTitle"><u>Der stumme Tod</u></span>',
     'Er (<i>Meisner</i>) verbarg sein Gesicht in den Händen und wandte sich ab, da stand Cora Bellmann schon neben ihm und nahm ihn in den Arm. Sie <b>tätschelte</b> ihn und flüsterte ihm etwas ins Ohr, als wolle sie ein nervöses Rennpferd beruhigen. (<i>Der stumme Tod</i>, 175)',
+    // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
     'Rath stand mit einer Zigarette an der offenen Terrassentür und schaute in den Garten, als Charly zurückkehrte. Er beobachtete Kirie, die draußen über die regennasse Wiese tollte, einen großen Stock im Maul, den sie Johann Marlow brachte. Der <b>tätschelte</b> ihr den Kopf, nahm ihr den Stock ab und warf ihn... quer durch den Garten. (<i>Märzgefallene</i>, 467)',
+    // Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',
     'Rademann lächelte und <b>tätschelte</b> sein (<i>Fritzes</i>) nacktes Knie. In diesem Moment wünschte Fritze, sie würden lange Hosen tragen bei der HJ... Rademann schaute ihm lange und tief in die Augen, als glaube er ihm nicht ganz. Dann <b>tätschelte</b> er ein letztes Mal Fritzes Knie und stand auf. (<i>Marlow</i>, 188)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    '"Ist ja gut", hatte Herr Rademann gesagt und ihm weiter das Knie <b>getätschelt</b>, "du hast getan, was du konntest. Aber damit musst du dich jetzt auch nicht mehr belasten, du kommst zurück zu deiner Familie..." (<i>Olympia</i>, 330)',
 ],
 tollen: [
     '<b>tollen</b>: frolic, cavort, gambol'+
@@ -29228,6 +29320,7 @@ Tresen: [
     'Dann wandte er (<i>Tornow</i>) sich der Dame zu, die mit ihm eingetroffen war, und geleitete sie (<i>Olympia Morgan</i>) zum Empfangs<b>tresen</b>, mit einer galanten Handbewegung, die zeigte das er geschliffene Manieren besaß. (<i>Olympia</i>, 223)',
     'Der Apotheker schaute misstrauisch, ging dann aber nach hinten und kam nach einer kurzen Weile mit einem Tablettenröhrchen zurück, das er vor Charly auf den <b>Tresen</b> legte. Sie nahm es in die Hand und betrachtete es von allen Seiten... Charly nickte und legte das Röhrchen zurück auf den <b>Tresen</b>. (<i>Olympia</i>, 264)',
     'Bevor sie noch etwas fragen konnte, bimmelte die Türglocke, und sie (<i>Charly und der Apotheker</i>) waren nicht mehr allein. Ein junges Mädchen betrat den Laden, das der vermeintlichen Konkurrentin (<i>Charly</i>) vor dem <b>Tresen</b> einen misstrauischen Seitenblick zuwarf. (<i>Olympia</i>, 265)',
+    'Der Laden war gleich unten um die Ecke. Fritze reichte den Einkaufszettel über den <b>Tresen</b>, und der Kaufmann holte die gewünschten Waren aus den Regalen oder füllte sie ab. (<i>Olympia</i>, 331)',
 ],
 // (<i>Charly</i>) (<i>Gereon</i>) (<i>Rath</i>) (<i>Hannah</i>) (<i>Gräf</i>) (<i>Fritze</i>) ä Ä ö Ö ü Ü ß Böhm Tür Straße für über überhaupt schön zurück können würde  Böhm ä Ä ö Ö ü Ü ß Böhm für Tür über überhaupt schön zurück können würde traße Böhm <b> (<i>Charly</i>) (<i>Gereon</i>) (<i>Hannah</i>) Böhm ä Ä ö Ö ü Ü ß <b> für über überhaupt Tür schön  zurück können Polizeipräsident  würde Straße  <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>) Böhm    ä  Ä  ö  Ö  ü  Ü   ß <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  Straße   ä  Ä  ö  Ö  ü  Ü   ß           
 triezen: [
@@ -32671,23 +32764,35 @@ Zwirn: [
 ],
 verscheuchen: [  
     '<b>verscheuchen</b>: drive/scare away, chase off'+
-    '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/verscheuchen"target="target1">verscheuchen</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/verscheuchen"target="target2">verscheuchen</a>'+
-    '<br>English:&nbsp;&nbsp;&nbsp;<a href="https://www.verbformen.com/?w=verscheuchen&id=verb%3Averscheuchen"target="target3">verscheuchen</a>&nbsp;&nbsp;<a href="https://www.mydict.io/translation/german-english/verscheuchen"target="target4">verscheuchen</a>',
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/verscheuchen"target="target1">verscheuchen</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/verscheuchen"target="target2">verscheuchen</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=verscheuchen&id=verb%3Averscheuchen"target="target3">verscheuchen</a>&nbsp;&nbsp;'+
+        '<a href="https://www.mydict.io/translation/german-english/verscheuchen"target="target4">verscheuchen</a>',
+    // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',
     'Er (<i>Rath</i>) <b>verscheuchte</b> die Erinnerungen und blickte aus dem Fenster. Draußen schien die Sonne, es sah nach dem ersten Frülingstag aus, der diesen Namen verdiente. Rath versuchte, wieder klare Gedanken in seinen verkaterten Kopf zu bekommen... Erst die frische Luft hatte seinen Kater restlos <b>verscheuchen</b> können. (<i>Der nasse Fisch</i>, 47)',
     'Marlow lachte. "Ich glaube nicht, dass dies ein Ort ist, an dem Sie (<i>Rath</i>) Bedingungen stellen..." Seine Linke wedelte schlaff durch die Luft, als <b>verscheuche</b> er eine Fliege. (<i>Der nasse Fisch</i>, 451)',
+    // Der stumme Tod
     '<span class="bookTitle"><u>Der stumme Tod</u></span>',
     '... er musste dauernd an Charly denken. War sie es wert, dass er sich diesen Ärger mit Brenner eingehandelt hatte? Natürlich war sie es wert... Rath <b>verscheuchte</b> die Gedanken mit einem weiteren Schluck Cognac und machte sich wieder an seinen Bericht. (<i>Der stumme Tod</i>, 186)',
     'Da war ein kleines Hündchen in ihm (<i>Gereon</i>) drin, das schon beim Klang ihrer (<i>Charlys</i>) Stimme, bei der geringsten Freundlichkeit, die von ihr ausging, schwanzwedelnd angelaufen kam... Er hasste dieses Hündchen und <b>verscheuchte</b> es mit ein paar Erinnerungen an ihren letzten Streit. (<i>Der stumme Tod</i>, 250)',
+    // Märzgefallene
     '<span class="bookTitle"><u>Märzgefallene</u></span>',
     '"Jau. Det is Kartoffel." Breitzke sagte das ungerührt.... "Der Spitzname passt", sagte Böhm. "Was hat den armen Kerl denn so entstellt?" <i>Breitzke</i>: "Ein französischer Flammenwerfer, wat weeß ick? Jedenfalls hat er schon ausjesehen, als ick ihn det erste Mal vom Nolle <b>verscheucht</b> habe." <i>Böhm</i>: "Sie haben ihn <b>verscheucht</b>?" <i>Breitzke</i>: "Ist den Leuten manchmal zu sehr auf die Pelle gerückt. Da muss man doch eingreifen." (<i>Märzgefallene</i>, 15)',
     'Rath wusste, dass es noch reichlich früh war für Cognac, aber das Glas, das er zum Abschluss seines späten Frühstücks getrunken hatte, das vor allem aus einer Kanne Kaffee bestand, hatte immerhin den Kater <b>verscheucht</b>, mit dem er aufgewacht war. (<i>Märzgefallene</i>, 401)',
     '"Hab ich die (<i>Karin van Almsick</i>) jetzt <b>verscheucht</b>?", fragte Fritze, als sie (<i>Charly und Fritze</i>) wieder allein waren. "Das geht schon in Ordnung." Charly lächelte. "Vielen Dank, die mit ihrer Neugier ist mir sowieso auf den Wecker gegangen. (<i>Märzgefallene</i>, 449)',
     'Der Auszug Reinhold Gräfs aus seinem Büro zeigte ihm (<i>Rath</i>) deutlich, dass auch in der Burg neue Zeiten angebrochen waren. Aber die Mordinspektion war immer noch die Mordinspektion, und solange man in Gennats Büro auf grünen durchgesessenen Polstermöbeln Kaffee und Kuchen serviert bekam, würde das auch so bleiben! Auch ohne Gräf. Auch ohne Böhm. Auch ohne Charly. Rath <b>verscheuchte</b> die sentimentalen Gedanken. (<i>Märzgefallene</i>, 538)',
+    // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',
     'Aber er (<i>Gräf</i>) war auch nervös. Angespannt und nervös. Wenn er sich heute bewährte, würden ihm mehr Wege offenstehen, als er es sich noch vor ein, zwei Jahren als beruflich auf der Stelle tretender Kriminalsekretär am Alex jemals hätte erhoffen können. Und wenn er versagte? Er <b>verscheuchte</b> den Gedanken. (<i>Lunapark</i>, 469-70)',
+    // Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',
     '...wieder hatte Rath den Eindruck, dass Paula Lorenz ihm bei dieser Gelegenheit ein wenig zu tief in die Augen schaute. Flirtete die Sekretärin mit ihm? Obwohl sie wusste, dass er verheiratet war? Er <b>verscheuchte</b> diese Gedanken und hob sein Glas. (<i>Marlow</i>, 223)',
+    // Olympia
+    '<span class="bookTitle"><u>Olympia</u></span>',
+    'Als er (<i>Fritze</i>) das Wechselgeld entgegennahm, fragte er sich, ob es Frau Rademann wohl auffiele, wenn er ab und zu mal ein paar Pfennige einsteckte. Das würde sich lohnen, weil er fast jeden Tag zum Einholen geschickt wurde. Er <b>verscheuchte</b> die Gedanken und kam sich richtig schlecht vor, überhaupt so gedacht zu haben. (<i>Olympia</i>, 331)',
 ],
 verzerren: [    
     '<b>verzerren</b>: distort, deform, warp; strain, pull (muscle)'+

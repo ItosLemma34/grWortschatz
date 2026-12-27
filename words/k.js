@@ -134,7 +134,8 @@ const k = [
 'kratzen',  // kratzen:  
 'kraulen',   // kraulen: 
 'kräuseln',  // kräuseln: 
-'kraxeln',  // kraxeln:  
+'kraxeln',  // kraxeln: 
+'kredenzen, Kredenz', 
 'kreischen', // kreischen: 
 'Kreisel',  // Kreisel:  
 'Kreissäge',  // Kreissäge: 

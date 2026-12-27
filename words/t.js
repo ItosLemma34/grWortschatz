@@ -1,18 +1,18 @@
 const t = [
    'Tacheles reden',  
-   'täfeln, getäfelt, Vertäfelung',  // duplicated
+   'täfeln, getäfelt, Vertäfelung',  // dup
    'Tantieme',  // Tantieme: 
    'tapsen' ,  // tapsen: 
    'tätscheln', // tätscheln: 
    'tattern, Tattergreis',  
    'taxieren' , // taxieren: 
-   'Teufel (in drei T. Namen)', //  duplicated 
+   'Teufel (in drei T. Namen)', //  dup 
    'Teufel scheren',
    'Teufel tun',    
    'Theke',  // Theke: 
    'titschen',  // titschen: 
    'toben' , // toben:
-   'todgeweiht, weihen, ein-', // duplicated
+   'todgeweiht, weihen, ein-', // dup
    'tollen', // tollen: 
    'tollpatschig, Tollpatschigkeit', //  
    'tönen',  // tönen: 
@@ -25,17 +25,17 @@ const t = [
    'tranchieren', // tranchieren: 
    'Trasse',  // Trasse:  
    'Tratsch, tratschen',  
-   'Traube, Menschentraube',   // duplicated
+   'Traube, Menschentraube',   // dup
    'Trauerkloß',  // Trauerkloß:  
    'Tresen',  // Tresen:  
-   //'ins Kreuz treten  Tritt ins Kreuz'  ;   Nworte++;    Märzgefallene   111    German definition not found; entry in worte_T.js started, not finished
+   //'ins Kreuz treten  Tritt ins Kreuz'  ;  
    'Tresse',  // Tresse:  
-   'treten (zu nahe T.)', // duplicated 
+   'treten (zu nahe T.)', // dup 
    'Trichter',  // Trichter: 
    'triezen',  // triezen: 
    'triftig',  // triftig:
    'trippeln', // trippeln: 
-   'Trockenen (auf dem  T. sitzen)', // duplicated 
+   'Trockenen (auf dem  T. sitzen)', // dup 
    'trödeln',   // trödeln:
    'trollen',   // trollen: 
    'Tropen',  // Tropen: 
@@ -50,14 +50,14 @@ const t = [
    'Truhe',  // Truhe: 
    'tuckern', // tuckern: 
    'tumb',   // tumb: 
-   'Tube (auf die T. drücken/treten)', //  duplicated 
+   'Tube (auf die T. drücken/treten)', //  dup 
    'tünchen, Tünche', // 
    'tunken',  // tunken: 
    'Tupfen, tupfen, ab-, be-',  //  triplicated 
    'türken',  // türken: 
    'türmen', // türmen 
 //   'turteln', // turteln:  duplicate with Geturtel
-   'tuscheln, Getuschel',  // duplicated 
+   'tuscheln, Getuschel',  // dup 
 ];
 
 export default t;      

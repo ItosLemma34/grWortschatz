@@ -3,6 +3,9 @@ export const wordExamples = {
 //    ≈  ≈   ≈  FIX 'Geleit, geleiten, hinaus-' ≈  ≈   ≈        
 // Check if all the "auf die Nase binden" captured
 // Entzündung  Der stumme Tod  507 530	
+    // Der stumme Tod Trakt  429  440
+    // Olympia stemmen 405? 442
+    // Der stumme Tod stemmen 276 362 
     // Olympia einweihen  354  453 471  todgeweiht  340 349 366
     // eingeweiht  Der stumme Tod  388  447  
     // entzünden  Olympia  512
@@ -211,7 +214,31 @@ Schilderhaus: [ // FINISH
     '"Was ist denn überhaupt passiert?" Rath zeigte auf den Lieferwagen, der mit zusammengestauchter Kühlerhaube vor der Kasernenmauer stand. <i>Gräf</i>: "Den genauen Hergang kennen wir noch nicht. Aber es hat zwei Tote gegeben. Den Wachsoldaten, der im <b>Schilderhäuschen</b> stand, und den Fahrer des Lieferwagens..." "Wollte der Fahrer die Wache durchbrechen und in das Kasernengelände eindringen?" "So sieht es aus. Aber wir sollten erst einmal den Zeugen befragen." "Es gibt einen Zeugen?" "Den zweiten Wachmann. Den von der anderen Seite." Gräf zeigte auf das unversehrte <b>Schilderhäuschen</b>. "Fähnrich Drechsler. Der wartet bereits drüben in der Kaserne darauf, dass wir ihn vernehmen..." (<i>Olympia</i>, 290)',
     '<i>Gräf</i>: "Hat der Wagen seine Richtung geändert, nachdem der Fahrer getroffen worden war?" <i>Drechsler</i>: "Nein, der ist stur weitergerast." "Das heißt also, der Fahrer hat von Anfang an nicht die Schranke angesteuert, sondern das <b>Schilderhäuschen</b> von Oberfeldwebel Kramp." (<i>Olympia</i>, 292)',
 ],
-stemmen: [ // FINISH
+Trakt: [ 
+    'der <b>Trakt</b>,-<b>e</b>: section, wing, block, tract'+
+    '<br>Deutsch:&nbsp;&nbsp;'+
+        '<a href="https://www.duden.de/rechtschreibung/Trakt"target="target1">Trakt</a>&nbsp;&nbsp;'+
+        '<a href="https://www.dwds.de/wb/Trakt"target="target2">Trakt</a>'+
+    '<br>English:&nbsp;&nbsp;&nbsp;'+
+        '<a href="https://www.collinsdictionary.com/dictionary/german-english/trakt#google_vignette"target="target3">Trakt</a>&nbsp;&nbsp;'+
+        '<a href="https://www.verbformen.com/?w=Trakt&id=substantiv%3ATrakt"target="target4">Trakt</a>',
+    // Der nasse Fisch
+    '<span class="bookTitle"><u>Der nasse Fisch</u></span>',   
+    'Heute lag der Gang menschenleer vor ihm (<i>Rath</i>). Schnell drehte er sich um und ging in den <b>Trakt</b> der Sittenpolizei. Fehlte noch, dass er Wilhelm Böhm über den Weg lief. (<i>Der nasse Fisch</i>, 141-42)',
+    // Der stumme Tod  
+    //'<span class="bookTitle"><u>Der stumme Tod</u></span>',
+    //'   (<i>Der stumme Tod</i>, 000)',
+    // Der stumme Tod Trakt  429  440
+    // Märzgefallene 
+    '<span class="bookTitle"><u>Märzgefallene</u></span>',    
+    'Der Wachmann legte Juretzka Handschellen an. "Ich kann mich doch darauf verlassen, dass ich diesen Mann um fünfzehn Uhr wieder hier sehe", sagte Rath. "Und zwar vernehmungsfähig." "Keene Angst, Meester. Bei uns im <b>Trakt</b> jeht’s doch nicht zu wie bei die SA." Er wandte sich an Juretzka. "Bei uns jibt’s sojar Mittach. Erbsensuppe und Brot, kannste dir drauf freuen." (<i>Märzgefallene</i>, 259)',
+    'Marlow führte sie in einen <b>Trakt</b>, dessen Zugang ebenfalls bewacht wurde. Charly fragte sich, wie Hannah in dieser Umgebung, wo jedermann schwerbewaffnet herumlief, zu irgendeinem Menschen Zutrauen fassen sollte. (<i>Märzgefallene</i>, 428)',
+    '<i>Wieking zu Charly</i>: "... Nein, es geht darum, dass Sie in den vergangenen Wochen mehrfach im <b>Trakt</b> der Mordinspektion gesehen wurden. Während Ihrer Dienstzeit. Sie haben Ihre Kollegin mit der ganzen Arbeit alleingelassen, für Stunden, und stattdessen das Büro Ihres Verlobten aufgesucht!..." (<i>Märzgefallene</i>, 527)',
+    // Lunapark
+    '<span class="bookTitle"><u>Lunapark</u></span>',   
+    'Rath folgte ihr (<i>Elisabeth Spindler</i>) bis zu einer Tür, hinter der es für ihn nicht mehr weiterging, Elisabeth Spindler hatte den Personal<b>trakt</b> betreten. Natürlich hätte Rath ihr weiter folgen können, die Glastür war nicht abgeschlossen, doch würde es unweigerlich Aufmerksamkeit auf sich ziehen, wenn man einen vermeintlichen Besucher im falschen <b>Trakt</b> erwischte, und so wartete er mit seinem Blumenstrauß hinter dem nächsten Heiligen. Es war sogar eine Sie. Womöglich die heilige Hedwig höchstpersönlich... (<i>Lunapark</i>, 432)',
+],
+stemmen: [ 
     '<b>stemmen</b>: lift, press; handle/manage; chisel'+
     '<br><b>sich stemmen</b> (gegen): resist, push back, brace oneself against'+
     '<br>Deutsch:&nbsp;&nbsp;'+
@@ -222,23 +249,32 @@ stemmen: [ // FINISH
         '<a href="https://www.wordreference.com/deen/stemmen"target="target4">stemmen</a>',
     // Der nasse Fisch
     '<span class="bookTitle"><u>Der nasse Fisch</u></span>',   
-    '   (<i>Der nasse Fisch</i>, 000)',
+    'Oft nahmen sich die reichen Herren gleich einige Gespielinnen mit in die Vorstellung, um das auf der Leinwand Gezeigte sogleich in die Praxis umsetzen zu können. So etwas konnte einer wie König niemals alleine <b>stemmen</b>, dazu brauchte es Hintermänner. In der Filmindustrie, im organisierten Verbrechen der Stadt und auch in den besseren Kreisen im Westen. (<i>Der nasse Fisch</i>, 31)',
+    'Wolter steckte seine Waffe ein, <b>stemmte</b> die Daumen in den Gürtel und versuchte, sich Gehör zu verschaffen, doch seine Stimme wurde immer noch von der Musik übertönt. (<i>Der nasse Fisch</i>, 243)',
     // Der stumme Tod
     '<span class="bookTitle"><u>Der stumme Tod</u></span>',
-    '   (<i>Der stumme Tod</i>, 000)',	
+    'Amüsiert beobachtete er, wie sie ihre Hände in die Hüften <b>stemmte</b>. (<i>Der stumme Tod</i>, 10)',	
+    // Der stumme Tod stemmen 276 362 
     // Märzgefallene 
     '<span class="bookTitle"><u>Märzgefallene</u></span>',    
-    '   (<i>Märzgefallene</i>, 000)',
+    'Nicht mal eine Stenotypistin hatten sie ihm (<i>Böhm</i>) gegönnt, nur den Kriminalsekretär und einen Kommissaranwärter. Der Oberkommissar <b>stemmte</b> seinen schweren Körper in die Höhe und richtete sich auf. Dem unmittelbaren Dunstkreis des Toten entkommen, konnte er endlich wieder frei atmen. (<i>Märzgefallene</i>, 11)',
+    'Die einzigen Morde, die derzeit bearbeitet wurden, waren politische. Für einen Nazi, der von einem Kommunisten erschlagen wurde, gab es immer genügend Leute. Die üblichen Fälle der Inspektion A aber... musste Gennat mit der dünnsten Personaldecke seit langem <b>stemmen</b>. (<i>Märzgefallene</i>, 184)',
     // Lunapark
     '<span class="bookTitle"><u>Lunapark</u></span>',   
-    '   (<i>Lunapark</i>, 000)',	
+    '<i>Charly</i>: "Wir haben oft genug über das Thema geredet. In deinem Beisein." <i>Gereon</i>: "Ja, und da hieß es immer: mal abwarten. Sich erst mal umhören. Ob es nicht auch eine nette Pfadfindertruppe in der Gegend gibt." "Und du hast dem zugestimmt." "Abgesehen davon, dass es so gut wie keine Pfadfinder mehr gibt, wusste ich da auch noch nicht, wie wichtig dem Jungen (<i>Fritze</i>) die Sache ist. Wir können <b>uns</b> doch nicht gegen alles <b>stemmen</b>, was ihm gefällt, sonst wird er noch zu einem Außenseiter." (<i>Lunapark</i>, 78)',	
+    'Sie (<i>Charly</i>) trocknete sich ab und schaute ins Wohnzimmer. Gereon saß in seinem Lieblingssessel, hörte Musik und rauchte und machte keinerlei Anstalten aufzustehen, obwohl das Klingeln die Musik deutlich übertönte. "Was soll das denn?", fragte Charly und <b>stemmte</b> die Arme in die Seite. "Wartest du darauf, dass dir jemand das Telefon reicht?" (<i>Lunapark</i>, 127)',
+    'Natürlich hätte Rath ihr (<i>Elisabeth Spindler</i>) weiter folgen können, die Glastür war nicht abgeschlossen, doch würde es unweigerlich Aufmerksamkeit auf sich ziehen, wenn man einen vermeintlichen Besucher im falschen Trakt erwischte, und so wartete er mit seinem Blumenstrauß hinter dem nächsten Heiligen. Es war sogar eine Sie. Womöglich die heilige Hedwig höchstpersönlich, die gute Frau <b>stemmte</b> mit ihrer Rechten eine ganze Kirche in die Höhe, in ihrer Linken hielt sie ein Paar Schuhe. (<i>Lunapark</i>, 432)',
     // Marlow
     '<span class="bookTitle"><u>Marlow</u></span>',  
-    '    (<i>Marlow</i>, 000)',
+    '"Wie bitte?" Sie (<i>Charly</i>) <b>stemmte</b> die Hände in die Seite... "Wenn du nicht irgendwas angestellt hättest, Gereon Rath, irgendetwas, das du nicht einmal mir erzählen willst, dann wäre der SD gar nicht erst hier aufgekreuzt. Was zum Teufel hat dich geritten, dass du dich mit der SS anlegst?" (<i>Marlow</i>, 404)',
     // Olympia
     '<span class="bookTitle"><u>Olympia</u></span>',  
+    'Er (<i>Wilhelm Kessler</i>) streifte die abgewetzten Lederhandschuhe über und <b>stemmte</b> die ersten zwei Kisten Dotzheimer Judenkirch, schleppte wortlos Kiste für Kiste in den Weinkeller, während der Sommelier auf dem Hof stand und überflüssige Befehle erteilte. (<i>Olympia</i>, 10)',
+    '"Hey Junge, pass doch auf, bitte!" Er (<i>Fritze</i>) drehte sich um. Eine Frau war es, die ihn angefaucht hatte. Sie sah sportlich aus, war aber nicht wie eine Sportlerin gekleidet. Hosen trug sie trotzdem. Und kam ihm irgendwie bekannt vor. Neben ihr stand ein Mann hinter einer Filmkamera, die Hände in die Hüften <b>gestemmt</b>. (<i>Olympia</i>, 188)'+
+    '<br><i>die Frau, eine historische Figur, war <b>Leni Riefenstahl<b></i>',
     'Fritzes Blick wanderte nach oben, und er erstarrte. Da hing ein Mensch, das Gesicht blaurot angelaufen, die Zunge quoll aus dem halbgeöffneten Mund. Ein Gesicht, zur Fratze entstellt, und dennoch erkannte er, wer es war. Doktor Schmidt, jener Arzt, der ihm so dringlich eingeschärft hatte, über die Todesumstände von Walter Morgan zu schweigen.. Fritze reagierte instinktiv, er fasste den Mann bei den Beinen und <b>stemmte</b> ihn nach oben, um den Druck von der Schlinge zu nehmen. Das Röcheln wurde für einen kleinen Moment lauter, es klang schrecklich, doch Fritze <b>stemmte sich</b> weiter gegen die unerbittliche Schwerkraft, versuchte, des Doktors Füße auf seine Schultern zu stellen. (<i>Olympia</i>, 300)',
     'Einer der Kellner hatte die Leiche hoch<b>gestemmt</b>, ein anderer Fritze das Messer abgenommen, hatte sich bei einem Kollegen auf die Schulter gesetzt und den Strick kurz über der Leiche abgeschnitten. (<i>Olympia</i>, 315)',
+    // Olympia stemmen 405? 442
 ],
 'kredenzen, Kredenz': [ 
     '<b>kredenzen</b>: offer, present'+
@@ -29127,7 +29163,7 @@ tönen: [
     'Rath war schockiert. Staatsfeinde in der SA-Fürung! Die Zeitungsmeldungen <b>tönten</b> in einer martialischen Sprache. (<i>Lunapark</i>, 497)',
     'Liebermann, ein politischer Beamter durch und durch, der auch schon im Ministerium gearbeitet hatte und dem ein guter Draht zum Polizeigeneral und SS-Gruppenführer Daluege nachgesagt wurde, hatte Rath, anders als Gennat, in den höchsten <b>Tönen</b> für seine Tat gelobt, nicht nur für das Aufspüren Juretzkas, auch für den tödlichen Schuss. (<i>Lunapark</i>, 544)',
 ],
-//  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  ä  Ä  ö  Ö  ü  Ü   ß     für über überhaupt  schön  zurück können   würde   <b>     ä  Ä  ö  Ö  ü  Ü   ß     für über überhaupt  schön  zurück können  würde    <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß   für über überhaupt  schön  zurück können Polizeipräsident  würde   <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß      <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß           
+//   (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)  ä  Ä  ö  Ö  ü  Ü   ß     für über überhaupt  schön  zurück können   würde   <b>     ä  Ä  ö  Ö  ü  Ü   ß     für über überhaupt  schön  zurück können  würde    <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß   für über überhaupt  schön  zurück können Polizeipräsident  würde   <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß      <b>  (<i>Charly</i>)  (<i>Gereon</i>)  (<i>Hannah</i>)     ä  Ä  ö  Ö  ü  Ü   ß           
 tunken: [
     '<b>tunken</b>  (= <b>eintauchen</b>): dip, dunk'+
     '<br>Deutsch:&nbsp;&nbsp;<a href="https://www.duden.de/rechtschreibung/tunken"target="target1">tunken</a>&nbsp;&nbsp;<a href="https://www.dwds.de/wb/tunken"target="target2">tunken</a>'+

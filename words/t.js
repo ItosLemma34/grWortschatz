@@ -21,6 +21,7 @@ const t = [
    'tosen, tosend', // 
    'Tracht, Tracht Prügel',  
    'trachten',  // trachten:
+   'Trakt',  // Trakt:
    'traktieren',  // traktieren:
    'tranchieren', // tranchieren: 
    'Trasse',  // Trasse:  

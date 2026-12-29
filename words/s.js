@@ -28,11 +28,11 @@ const s = [
 'Scharmützel',  // Scharmützel:   
 'schassen',   // schassen:  
 'Schauder, schaudern', 
-'schauern, erschauern',  // duplicated 
+'schauern, erschauern',  // dup
 'schaufeln, Schaufel',   
 'Schaukasten', // Schaukasten:   
 'schaukeln, auf-',     
-'Scheffel (Licht unter den S.)', // duplicated
+'Scheffel (Licht unter den S.)', // dup
 'scheiteln, Scheitel',  
 'Scheiterhaufen',  // Scheiterhaufen: 
 'schellen, zer-',   
@@ -76,13 +76,13 @@ const s = [
 'Schlenker',  // Schlenker:
 'schleudern', // schleudern: 
 'Schleuse, schleusen',  
-'Schliche (auf die S. kommen)', //  duplicated 
+'Schliche (auf die S. kommen)', //  dup 
 'Schliere, schlieren',  
 'schliddern, schlittern', 
 'Schliff',  // Schliff: 
-'Schlips (auf den S. treten)', //  duplicated 
+'Schlips (auf den S. treten)', //  dup 
 'schluchzen' ,  // schluchzen: 
-'Schlucker (armer)', //  duplicated 
+'Schlucker (armer)', //  dup 
 'Schlund',  // Schlund:  
 'schlüpfen', // schlüpfen: 
 'Schlüpfer',  // Schlüpfer: 
@@ -223,9 +223,9 @@ const s = [
 'spreizen', // spreizen: 
 'Sprenkel', // Sprenkel: 
 'Spreu vom Weizen trennen',   
-'Sprung (auf dem S.)',  //  duplicated  
+'Sprung (auf dem S.)',  //  dup  
 'Sprosse',  // Sprosse:  
-'Sprünge (auf die S. helfen)',  // duplicated
+'Sprünge (auf die S. helfen)',  // dup
 'Spule, spulen, ab-',  
 'spülen, Spüler; Spül -maschine,-bürste,-e,-stein,-ung',
 'Spund, Jungspund', // duplicated  
@@ -251,9 +251,10 @@ const s = [
 'Steckbrief', // Steckbrief:  
 'Stecknadel im Heuhaufen',  
 'Steg, Lauf-', 
+'stemmen',  // stemmen:
 'stempeln, s. gehen, Stempel, -kissen', 
 'stibitzen', // stibitzen: 
-'Stich, einen S. versetzen', // duplicated  
+'Stich, einen S. versetzen', // dup  
 'Stiefel, stiefeln entgegen-,entlang-,hinüber-,hinunter-,hoch-,los-,vorbei-,zu-',
 'stieren, an-',  
 'stöbern, auf-', 
@@ -265,14 +266,14 @@ const s = [
 'stolzieren', // stolzieren: 
 'strampeln, ab-',   
 'Strang, Schienen-, Kabel-',  
-'Stränge (über die S. schlagen)',  // duplicated 
-'Strauch, Gesträuch',  // duplicated 
+'Stränge (über die S. schlagen)',  // dup 
+'Strauch, Gesträuch',  // dup 
 'Strebe', // Strebe: 
 'strecken',  //strecken:
-'Streich, einen Streich spielen', // duplicated
-'Strich (auf den S. gehen)', //  duplicated 
-'Strich (gegen den S. gehen)', // duplicated
-'Strick (einen S. drehen)', // duplicated 
+'Streich, einen Streich spielen', // dup
+'Strich (auf den S. gehen)', //  dup 
+'Strich (gegen den S. gehen)', // dup
+'Strick (einen S. drehen)', // dup 
 'Strickjacke', // Strickjacke: 
 'Striemen',  // Striemen: 
 'Strippe',  // Strippe:  
@@ -287,7 +288,7 @@ const s = [
 'stülpen', // stülpen:  
 'Stummel',  // Stummel: 
 'Stümper, stümperhaft',  
-'stumpf, abstumpfen',  // duplicated
+'stumpf, abstumpfen',  // dup
 'Sturzbach',  // Sturzbach:
 'stutzen, stutzig', 
 'Suff',  // Suff:
